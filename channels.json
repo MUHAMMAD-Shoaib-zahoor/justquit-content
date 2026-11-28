@@ -1,6 +1,484 @@
 {
  "acceptUnknownLanguage": true,
  "channels": [
-  {"name": "EXAMPLE (delete this line, then add your own)", "handle": "@ExampleChannel", "path": "both", "tags": ["urge"], "minAge": 13, "active": false}
+  {
+   "name": "HealthyGamerGG",
+   "channelId": "UClHVl2N3jPEbkNJVx-ItQIQ",
+   "path": "both",
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Addiction Mindset",
+   "channelId": "UCo7wg51AMdcnMj2slikt1Sw",
+   "path": "both",
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Dr Julie",
+   "channelId": "UCl8TEoIOnMq_5ntJOYMq-Zg",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Centers for Disease Control and Prevention (CDC)",
+   "channelId": "UCiMg06DjcUk5FRiM3g5sqoQ",
+   "path": "both",
+   "tags": [
+    "smoking"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Therapy in a Nutshell",
+   "channelId": "UCpuqYFKLkcEryEieomiAv3Q",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Dr. Tracey Marks",
+   "channelId": "UCL2QpphEeZFYwk6-WXD6hpA",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Pocket Breath Coach - Luke Horton",
+   "channelId": "UCAc9_Ug_adJvcKJhAIUqhIQ",
+   "path": "both",
+   "tags": [
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Dr. Trish Leigh",
+   "channelId": "UC2UjsmTlsL1IhqiRt2oKvXA",
+   "path": "both",
+   "tags": [
+    "porn",
+    "masturbation"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Abhasa - Mental Health",
+   "channelId": "UC8TikOjFoYElzb8ILaXTyfg",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "TherapyToThePoint",
+   "channelId": "UC7tL1NmQ-wx9XuPrAj9spFg",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "American Addiction Centers",
+   "channelId": "UCoFHJn0HUsV6KXsmik8WVHw",
+   "path": "both",
+   "tags": [
+    "smoking",
+    "alcohol"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Psych2Go",
+   "channelId": "UCkJEpR7JmS36tajD34Gp4VA",
+   "path": "both",
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Dr Praveen Tripathi Psychiatry",
+   "channelId": "UCSlTJnomY7jbqSdpaP3NKjA",
+   "path": "both",
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "AmenClinics",
+   "channelId": "UCdHz-vi0JIugmscU_CkUxUQ",
+   "path": "both",
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Anxiety Fitness",
+   "channelId": "UCHhc1ZH-RoeQU1kC0zSH9mQ",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "alcohol"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Micheline Maalouf",
+   "channelId": "UCuzO6brMrOG-aW74V2-f0wg",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Kati Morton",
+   "channelId": "UCzBYOHyEEzlkRdDOSobbpvw",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "MedCircle",
+   "channelId": "UCyGOloOIJWt8NlE4tnejQeA",
+   "path": "both",
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Game Quitters",
+   "channelId": "UCTbbu5C5sq9VStQD2gvIN_g",
+   "path": "both",
+   "tags": [
+    "gaming"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "The Grove Recovery Community",
+   "channelId": "UC-Z6Y_xGrqD-uH0eSqGjFUw",
+   "path": "both",
+   "tags": [
+    "smoking",
+    "gaming"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Emma L Kinsey",
+   "channelId": "UCB96mOzP8X2qF337R6A-Wyw",
+   "path": "both",
+   "tags": [
+    "alcohol"
+   ],
+   "minAge": 18
+  },
+  {
+   "name": "Jay Shetty Podcast",
+   "channelId": "UCbk_QsfaFZG6PdQeCvaYXJQ",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Headspace",
+   "channelId": "UC3JhfsgFPLSLNEROQCdj-GQ",
+   "path": "both",
+   "tags": [
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Self-Help Toons",
+   "channelId": "UC4SXMLUeOr9D2r870wtXNQw",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Jesse Katches",
+   "channelId": "UCKEUZMZypDOUtEWrwm_WFww",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "alcohol"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Understood",
+   "channelId": "UCbXMoF3-74hj2lhLCIp3C-A",
+   "path": "both",
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "The Tapping Solution",
+   "channelId": "UCF5ihzEexpCOluB2AA9oh2Q",
+   "path": "both",
+   "tags": [
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Daily Presence",
+   "channelId": "UC7z_V9aKC-tWfCMgwOGUl1w",
+   "path": "both",
+   "tags": [
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Kojo Sarfo, DNP",
+   "channelId": "UCVKems7KyqcdPDpq2hciKYg",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Psychology Delhi | OCD TREATMENT",
+   "channelId": "UCy7NJBPAEslhIkyo1a7e-fQ",
+   "path": "both",
+   "tags": [
+    "masturbation",
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Dr. Yokesh Arul",
+   "channelId": "UCbon_s4MrUDNXXzjE87feFQ",
+   "path": "both",
+   "tags": [
+    "alcohol",
+    "anxiety"
+   ],
+   "minAge": 18
+  },
+  {
+   "name": "Psych Hub",
+   "channelId": "UC_zQoiPtBDvsThGroagm3ww",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Dr. Becky Spelman | The Human Pattern",
+   "channelId": "UCMnGGc9JkhR6v5g8z4kDVdQ",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Agrika Khatri",
+   "channelId": "UCNLhucX8-FEAfhb4RWpbAaQ",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "masturbation"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Paige Pradko",
+   "channelId": "UCxe5Wpl9uZkgKMFnvuK9RMw",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "masturbation"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "The Anxiety Guy",
+   "channelId": "UCh6HDKcLwJioBBRSprqfezA",
+   "path": "both",
+   "tags": [
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Dr. Mayank Agrawal",
+   "channelId": "UClhfQIpQRLOcJPyquv7oHUA",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Mel Robbins",
+   "channelId": "UCk2U-Oqn7RXf-ydPqfSxG5g",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Michael Hunter | Neuroscience ",
+   "channelId": "UC3c-Sr5KxgV4TxnOyliXnKg",
+   "path": "both",
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "The Workout Witch",
+   "channelId": "UCjq8zR8uB_FUaOc4oZRgmfw",
+   "path": "both",
+   "tags": [
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "JakeGoodmanMD",
+   "channelId": "UCXu6UurQVWAf8Y8TDEa7FFA",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Dr James Gill",
+   "channelId": "UCApL0DjgL7e1ZmvMM40A9Uw",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Zack D. Films",
+   "channelId": "UCvz84_Q0BbvZThy75mbd-Dg",
+   "path": "both",
+   "tags": [
+    "anxiety",
+    "smoking"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "David Diga Hernandez",
+   "channelId": "UCgtFFXZoUxZy3PE_dyhWDhQ",
+   "path": "islamic",
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Psychologist Dr Ravinder Puri",
+   "channelId": "UC1DCM1iEFroDCfuCKQCuHdw",
+   "path": "both",
+   "tags": [
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Doctor Mike",
+   "channelId": "UC0QHWhjbe5fGJEPz3sVb6nw",
+   "path": "both",
+   "tags": [
+    "smoking",
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "HealthyPlace Mental Health",
+   "channelId": "UC2o0mQb1nupiHbpEaowoVUw",
+   "path": "both",
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Zach's Tech Turf",
+   "channelId": "UCBS1NUWY7oC6FFHaXQy4zAA",
+   "path": "both",
+   "tags": [
+    "gaming"
+   ],
+   "minAge": 13
+  },
+  {
+   "name": "Jak Piggott",
+   "channelId": "UC8HXiFmEzgMHi-DK7Y-QGQQ",
+   "path": "both",
+   "tags": [
+    "porn",
+    "social"
+   ],
+   "minAge": 13
+  }
  ]
 }
