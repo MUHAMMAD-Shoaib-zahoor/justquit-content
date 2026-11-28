@@ -96,11 +96,22 @@ def check(item, blocked, accept_unknown_lang=True, now=None):
     return None
 
 
+def accept_discovered(item, subs, min_views=3000, min_subs=2000):
+    """Extra bar for videos found by topic search (they come from channels nobody listed): enough views, a real channel."""
+    views = int(item.get("statistics", {}).get("viewCount", 0) or 0)
+    if views < min_views:
+        return "views %d" % views
+    if subs is None or subs < min_subs:
+        return "small or hidden channel"
+    return None
+
+
 def make_entry(item, channel, keywords, today, vertical=False):
     sn = item["snippet"]
     title = re.sub(r"\s+", " ", sn.get("title", "").split(" #")[0]).strip()[:100]
     tags = list(dict.fromkeys(list(channel.get("tags", [])) + tag_video(title, sn.get("description", ""), keywords)))[:8]
-    habit = habit_of(tags)
+    habit = habit_of(tags) or channel.get("habit", "")
+    if habit and habit not in tags: tags.append(habit)
     min_age = max(int(channel.get("minAge", 13)), 18 if habit in ADULT_ONLY else 13)
     return {"id": item["id"], "title": title, "channel": sn.get("channelTitle", channel.get("name", "")),
             "durationSec": seconds(item["contentDetails"]["duration"]), "tags": tags, "path": channel.get("path", "both"),
@@ -150,7 +161,7 @@ def api(key, path, **params):
 def details(key, ids):
     out = {}
     for i in range(0, len(ids), 50):
-        r = api(key, "videos", part="snippet,contentDetails,status,liveStreamingDetails", id=",".join(ids[i:i + 50]))
+        r = api(key, "videos", part="snippet,contentDetails,status,liveStreamingDetails,statistics", id=",".join(ids[i:i + 50]))
         for it in r.get("items", []):
             out[it["id"]] = it
     return out
@@ -172,6 +183,7 @@ def is_vertical(video_id, seconds_):
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--discover", type=int, default=0, help="topic searches to run today (100 quota units each, two per query); 0 = none")
     ap.add_argument("--pages", type=int, default=1, help="pages of 50 uploads to read per channel (1 = the newest 50)")
     a = ap.parse_args()
     key = os.environ.get("YT_API_KEY") or sys.exit("Set YT_API_KEY first (see GUIDE.md).")
@@ -224,6 +236,49 @@ def main():
             report.append("%-28s read %-3d new %-3d kept %-3d skipped %d" % (ch.get("name", ch["channelId"])[:28], len(ids), len(fresh), kept, skipped))
     except Quota as q:
         report.append("QUOTA USED UP for today; what was collected so far is saved. " + str(q))
+
+    # ---- topic search over all of YouTube (queries.json): finds channels nobody listed. Rotates through the queries, a few each day. ----
+    state = load("state.json", {"next": 0})
+    queries = load("queries.json", {"queries": []}).get("queries", [])
+    if a.discover and queries:
+        per_channel = {}
+        try:
+            n = a.discover
+            batch = [queries[(state["next"] + i) % len(queries)] for i in range(min(n, len(queries)))]
+            state["next"] = (state["next"] + len(batch)) % len(queries)
+            found = {}                      # video id -> the query that found it
+            for qd in batch:
+                for dur in ("short", "medium"):
+                    r = api(key, "search", part="id", type="video", q=qd["q"], maxResults=50, videoDuration=dur, videoEmbeddable="true",
+                            relevanceLanguage=qd.get("lang", "en"), safeSearch="moderate")
+                    for it in r.get("items", []):
+                        vid = it["id"].get("videoId")
+                        if vid and vid not in known and vid not in hidden: found.setdefault(vid, qd)
+            got = details(key, list(found))
+            subs = {}
+            chans = sorted({it["snippet"]["channelId"] for it in got.values()})
+            for i in range(0, len(chans), 50):
+                for c in api(key, "channels", part="statistics", id=",".join(chans[i:i + 50])).get("items", []):
+                    st = c.get("statistics", {})
+                    subs[c["id"]] = None if st.get("hiddenSubscriberCount") else int(st.get("subscriberCount", 0))
+            kept = skipped = 0
+            for vid, item in got.items():
+                qd = found[vid]; sn = item["snippet"]
+                why = check(item, blocked, True) or accept_discovered(item, subs.get(sn.get("channelId")))
+                t = norm_title(sn.get("title", ""))
+                if why is None and t in titles: why = "duplicate title"
+                if why is None and per_channel.get(sn.get("channelId"), 0) >= 25: why = "channel cap"
+                if why is None:
+                    ch = {"name": sn.get("channelTitle", ""), "path": qd.get("path", "both"), "tags": [], "minAge": qd.get("minAge", 13), "habit": qd.get("habit", "")}
+                    e = make_entry(item, ch, keywords, today, False)
+                    if not e["habit"] and not e["tags"]: why = "no topic"      # nothing in it matches a genre: do not drift
+                if why: skipped += 1; continue
+                new_entries.append(e); known.add(vid); titles.add(t); kept += 1
+                per_channel[sn.get("channelId")] = per_channel.get(sn.get("channelId"), 0) + 1
+            report.append("DISCOVERY: %d queries, found %d, kept %d, skipped %d, from %d channels" % (len(batch), len(found), kept, skipped, len(per_channel)))
+        except Quota as q:
+            report.append("QUOTA USED UP during discovery; what was collected so far is saved. " + str(q))
+        save("state.json", state)
 
     # Shorts check, in parallel and only for short clips (a Short answers /shorts/ID directly). 16 at a time, so thousands finish in minutes.
     from concurrent.futures import ThreadPoolExecutor

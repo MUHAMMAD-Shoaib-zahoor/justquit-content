@@ -58,6 +58,14 @@ class Merge(unittest.TestCase):
     def test_no_duplicate_ids(self):
         m, c = U.merge([self.e("a")], [self.e("a")], {}, set()); self.assertEqual(len(m), 1); self.assertEqual(c["added"], 0)
 
+class Discovery(unittest.TestCase):
+    def it(self, views): d = item(); d["statistics"] = {"viewCount": str(views)}; return d
+    def test_views_and_channel_size(self):
+        self.assertIsNone(U.accept_discovered(self.it(5000), 10000)); self.assertTrue(U.accept_discovered(self.it(100), 10000))
+        self.assertTrue(U.accept_discovered(self.it(5000), 300)); self.assertTrue(U.accept_discovered(self.it(5000), None))
+    def test_query_habit_is_used_when_the_words_do_not_say(self):
+        e = U.make_entry(item(title="A calm talk"), {"path": "islamic", "tags": [], "habit": "porn"}, {}, "d"); self.assertEqual(e["habit"], "porn"); self.assertIn("porn", e["tags"]); self.assertEqual(e["path"], "islamic")
+
 class Misc(unittest.TestCase):
     def test_seconds(self): self.assertEqual(U.seconds("PT1H2M3S"), 3723); self.assertEqual(U.seconds("P0D"), 0); self.assertEqual(U.seconds(None), 0)
     def test_title_norm(self): self.assertEqual(U.norm_title("  Hello,  WORLD!! "), "hello world")

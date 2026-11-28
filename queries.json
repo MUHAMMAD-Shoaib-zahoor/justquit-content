@@ -1,0 +1,844 @@
+{
+ "queries": [
+  {
+   "q": "porn addiction recovery",
+   "habit": "porn",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to quit porn",
+   "habit": "porn",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "porn urges how to handle",
+   "habit": "porn",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "porn and the brain",
+   "habit": "porn",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "stop watching porn tips",
+   "habit": "porn",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "nofap benefits science",
+   "habit": "porn",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "quit porn motivation",
+   "habit": "porn",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "porn addiction therapist explains",
+   "habit": "porn",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "rewire your brain from porn",
+   "habit": "porn",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "urge surfing porn",
+   "habit": "porn",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "relapse prevention porn",
+   "habit": "porn",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "porn and relationships",
+   "habit": "porn",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "compulsive masturbation help",
+   "habit": "masturbation",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to stop masturbating",
+   "habit": "masturbation",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "masturbation addiction recovery",
+   "habit": "masturbation",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "self control urges",
+   "habit": "masturbation",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to stop compulsive habits",
+   "habit": "masturbation",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "shame and self compassion recovery",
+   "habit": "masturbation",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "urge surfing technique",
+   "habit": "masturbation",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "ocd compulsions how to resist",
+   "habit": "masturbation",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "quit smoking tips",
+   "habit": "smoking",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "nicotine craving how to beat",
+   "habit": "smoking",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to quit smoking for good",
+   "habit": "smoking",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "smoking withdrawal what to expect",
+   "habit": "smoking",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "quit vaping tips",
+   "habit": "smoking",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to stop vaping",
+   "habit": "smoking",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "cravings last how long smoking",
+   "habit": "smoking",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "quit smoking motivation",
+   "habit": "smoking",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "smoking triggers how to handle",
+   "habit": "smoking",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "nicotine addiction doctor explains",
+   "habit": "smoking",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "gaming addiction help",
+   "habit": "gaming",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to stop playing video games so much",
+   "habit": "gaming",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "quit gaming tips",
+   "habit": "gaming",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "game addiction recovery",
+   "habit": "gaming",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "gaming habits balance",
+   "habit": "gaming",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "gaming disorder explained",
+   "habit": "gaming",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "rage quit anger gaming",
+   "habit": "gaming",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "gaming and sleep",
+   "habit": "gaming",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "doomscrolling how to stop",
+   "habit": "social",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "phone addiction tips",
+   "habit": "social",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "reduce screen time",
+   "habit": "social",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "social media detox",
+   "habit": "social",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "digital minimalism",
+   "habit": "social",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "stop wasting time on phone",
+   "habit": "social",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "social media addiction brain",
+   "habit": "social",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "instagram addiction how to quit",
+   "habit": "social",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "tiktok addiction how to stop",
+   "habit": "social",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "dopamine detox phone",
+   "habit": "social",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "quit drinking tips",
+   "habit": "alcohol",
+   "path": "both",
+   "lang": "en",
+   "minAge": 18
+  },
+  {
+   "q": "alcohol cravings how to handle",
+   "habit": "alcohol",
+   "path": "both",
+   "lang": "en",
+   "minAge": 18
+  },
+  {
+   "q": "sober curious benefits",
+   "habit": "alcohol",
+   "path": "both",
+   "lang": "en",
+   "minAge": 18
+  },
+  {
+   "q": "alcohol free life",
+   "habit": "alcohol",
+   "path": "both",
+   "lang": "en",
+   "minAge": 18
+  },
+  {
+   "q": "stop drinking doctor advice",
+   "habit": "alcohol",
+   "path": "both",
+   "lang": "en",
+   "minAge": 18
+  },
+  {
+   "q": "alcohol and anxiety",
+   "habit": "alcohol",
+   "path": "both",
+   "lang": "en",
+   "minAge": 18
+  },
+  {
+   "q": "how to quit alcohol",
+   "habit": "alcohol",
+   "path": "both",
+   "lang": "en",
+   "minAge": 18
+  },
+  {
+   "q": "first 30 days sober",
+   "habit": "alcohol",
+   "path": "both",
+   "lang": "en",
+   "minAge": 18
+  },
+  {
+   "q": "anger management techniques",
+   "habit": "anger",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to control anger",
+   "habit": "anger",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "calm down when angry",
+   "habit": "anger",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "anger regulation psychologist",
+   "habit": "anger",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "stop losing temper",
+   "habit": "anger",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "anger triggers",
+   "habit": "anger",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "anger and shame",
+   "habit": "anger",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "cooling down technique anger",
+   "habit": "anger",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "anxiety relief technique",
+   "habit": "anxiety",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "panic attack what to do",
+   "habit": "anxiety",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "grounding exercise anxiety",
+   "habit": "anxiety",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "stop overthinking",
+   "habit": "anxiety",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "breathing exercise calm anxiety",
+   "habit": "anxiety",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "calm your nervous system",
+   "habit": "anxiety",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "worry thoughts cbt",
+   "habit": "anxiety",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "box breathing",
+   "habit": "anxiety",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "depression small steps",
+   "habit": "depression",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "low mood what helps",
+   "habit": "depression",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "behavioral activation depression",
+   "habit": "depression",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to cope with depression",
+   "habit": "depression",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "getting out of a slump",
+   "habit": "depression",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "cbt low mood",
+   "habit": "depression",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "self compassion low mood",
+   "habit": "depression",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "motivation when depressed",
+   "habit": "depression",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "urge surfing",
+   "habit": "",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to build self discipline",
+   "habit": "",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "dopamine and habits explained",
+   "habit": "",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "habit loop cue craving response",
+   "habit": "",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "why willpower fails",
+   "habit": "",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to sleep better routine",
+   "habit": "",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "evening routine for better sleep",
+   "habit": "",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "stress relief short exercise",
+   "habit": "",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to stop procrastinating",
+   "habit": "",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "self control psychology",
+   "habit": "",
+   "path": "both",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to quit porn islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "overcoming desires islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to protect your gaze islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "tawbah after sin islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "islamic way to quit masturbation",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "sabr and self control islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to leave sins habit islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "lowering the gaze benefits",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "nafs and desires islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "never despair of mercy of allah",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "islamic self control ramadan habits",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "dua for strength against temptation",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "istighfar benefits",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "fajr routine motivation",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "overcoming bad habits islam",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "patience sabr islamic reminder",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "protect yourself from addiction islam",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "importance of tawbah reminder",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "gunah se tauba kaise karen",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "ur",
+   "minAge": 13
+  },
+  {
+   "q": "nazar ki hifazat urdu bayan",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "ur",
+   "minAge": 13
+  },
+  {
+   "q": "buri aadat se kaise bachein islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "ur",
+   "minAge": 13
+  },
+  {
+   "q": "nafs ko control kaise karen",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "ur",
+   "minAge": 13
+  },
+  {
+   "q": "nashe se tauba urdu bayan",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "ur",
+   "minAge": 13
+  },
+  {
+   "q": "porn addiction se kaise bahar aaye",
+   "habit": "porn",
+   "path": "both",
+   "lang": "hi",
+   "minAge": 13
+  },
+  {
+   "q": "masturbation chhodne ke tarike",
+   "habit": "porn",
+   "path": "both",
+   "lang": "hi",
+   "minAge": 13
+  },
+  {
+   "q": "buri aadat kaise chhode",
+   "habit": "porn",
+   "path": "both",
+   "lang": "hi",
+   "minAge": 13
+  },
+  {
+   "q": "mobile addiction kaise chhode",
+   "habit": "porn",
+   "path": "both",
+   "lang": "hi",
+   "minAge": 13
+  },
+  {
+   "q": "nasha chhodne ke tarike",
+   "habit": "porn",
+   "path": "both",
+   "lang": "hi",
+   "minAge": 13
+  },
+  {
+   "q": "gussa kaise control kare",
+   "habit": "porn",
+   "path": "both",
+   "lang": "hi",
+   "minAge": 13
+  },
+  {
+   "q": "anxiety kaise door kare hindi",
+   "habit": "porn",
+   "path": "both",
+   "lang": "hi",
+   "minAge": 13
+  }
+ ]
+}
