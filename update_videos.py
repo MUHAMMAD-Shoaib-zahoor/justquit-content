@@ -219,12 +219,18 @@ def main():
                 if why is None and vid in hidden: why = "hidden"
                 if why:
                     skipped += 1; continue
-                d = seconds(item["contentDetails"]["duration"])
-                e = make_entry(item, ch, keywords, today, is_vertical(vid, d))
+                e = make_entry(item, ch, keywords, today, False)
                 new_entries.append(e); known.add(vid); titles.add(t); kept += 1
             report.append("%-28s read %-3d new %-3d kept %-3d skipped %d" % (ch.get("name", ch["channelId"])[:28], len(ids), len(fresh), kept, skipped))
     except Quota as q:
         report.append("QUOTA USED UP for today; what was collected so far is saved. " + str(q))
+
+    # Shorts check, in parallel and only for short clips (a Short answers /shorts/ID directly). 16 at a time, so thousands finish in minutes.
+    from concurrent.futures import ThreadPoolExecutor
+    todo = [e for e in new_entries if e["durationSec"] <= 180]
+    with ThreadPoolExecutor(16) as ex:
+        for e, flag in zip(todo, ex.map(lambda e: is_vertical(e["id"], e["durationSec"]), todo)):
+            e["vertical"] = flag
 
     # re-check everything already listed (gone / private / no longer embeddable become active:false)
     alive = {}

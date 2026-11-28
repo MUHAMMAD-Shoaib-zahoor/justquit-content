@@ -35,5 +35,6 @@ jobs:
             echo "No changes."
           else
             git commit -m "Update videos $(date -u +%Y-%m-%d)"
+            git pull --rebase -X theirs -q
             git push
           fi
