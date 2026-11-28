@@ -66,6 +66,10 @@ class Discovery(unittest.TestCase):
     def test_query_habit_is_used_when_the_words_do_not_say(self):
         e = U.make_entry(item(title="A calm talk"), {"path": "islamic", "tags": [], "habit": "porn"}, {}, "d"); self.assertEqual(e["habit"], "porn"); self.assertIn("porn", e["tags"]); self.assertEqual(e["path"], "islamic")
 
+class Symbols(unittest.TestCase):
+    def test_percent_off_after_a_number(self):
+        r = U.blocked_regex(["% off", "scam"]); self.assertTrue(r.search("get 70% off today")); self.assertFalse(r.search("scamper")); self.assertTrue(r.search("a SCAM!"))
+
 class Topic(unittest.TestCase):
     def test_topic_words(self):
         self.assertTrue(U.topic_match(item(title="How to make tawbah"), ["tawbah", "sabr"])); self.assertTrue(U.topic_match(item(desc="about SABR and more"), ["sabr"]))

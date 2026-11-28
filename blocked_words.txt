@@ -46,17 +46,12 @@ cat > keywords.json <<'E'
 }
 % off
 register today
-join us
-workshop
 masterclass
 enroll
 giveaway
 discount code
-sponsored
 palestine
 gaza
 halloween
 world cup
 fifa
-election
-politics

@@ -46,10 +46,13 @@ def seconds(iso):
 
 
 def blocked_regex(words):
+    """Whole words or phrases. A word that starts or ends with a symbol (like "% off") needs no word edge on that side."""
     words = [w.strip() for w in words if w.strip() and not w.strip().startswith("#")]
     if not words:
         return None
-    return re.compile(r"(?<!\w)(" + "|".join(re.escape(w) for w in words) + r")(?!\w)", re.I)
+    def one(w):
+        return (r"(?<!\w)" if w[0].isalnum() else "") + re.escape(w) + (r"(?!\w)" if w[-1].isalnum() else "")
+    return re.compile("(" + "|".join(one(w) for w in words) + ")", re.I)
 
 
 def norm_title(t):
