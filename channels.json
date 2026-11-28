@@ -384,15 +384,6 @@
    "minAge": 13
   },
   {
-   "name": "The Workout Witch",
-   "channelId": "UCjq8zR8uB_FUaOc4oZRgmfw",
-   "path": "both",
-   "tags": [
-    "anxiety"
-   ],
-   "minAge": 13
-  },
-  {
    "name": "JakeGoodmanMD",
    "channelId": "UCXu6UurQVWAf8Y8TDEa7FFA",
    "path": "both",
@@ -409,26 +400,6 @@
    "tags": [
     "anxiety",
     "depression"
-   ],
-   "minAge": 13
-  },
-  {
-   "name": "Zack D. Films",
-   "channelId": "UCvz84_Q0BbvZThy75mbd-Dg",
-   "path": "both",
-   "tags": [
-    "anxiety",
-    "smoking"
-   ],
-   "minAge": 13
-  },
-  {
-   "name": "David Diga Hernandez",
-   "channelId": "UCgtFFXZoUxZy3PE_dyhWDhQ",
-   "path": "islamic",
-   "tags": [
-    "depression",
-    "anxiety"
    ],
    "minAge": 13
   },
@@ -458,25 +429,6 @@
    "tags": [
     "depression",
     "anxiety"
-   ],
-   "minAge": 13
-  },
-  {
-   "name": "Zach's Tech Turf",
-   "channelId": "UCBS1NUWY7oC6FFHaXQy4zAA",
-   "path": "both",
-   "tags": [
-    "gaming"
-   ],
-   "minAge": 13
-  },
-  {
-   "name": "Jak Piggott",
-   "channelId": "UC8HXiFmEzgMHi-DK7Y-QGQQ",
-   "path": "both",
-   "tags": [
-    "porn",
-    "social"
    ],
    "minAge": 13
   }
