@@ -1,6 +1,167 @@
 {
  "queries": [
   {
+   "q": "how to quit porn islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "overcoming desires islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to protect your gaze islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "tawbah after sin islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "islamic way to quit masturbation",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "sabr and self control islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "how to leave sins habit islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "lowering the gaze benefits",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "nafs and desires islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "never despair of mercy of allah",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "islamic self control ramadan habits",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "dua for strength against temptation",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "istighfar benefits",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "fajr routine motivation",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "overcoming bad habits islam",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "patience sabr islamic reminder",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "protect yourself from addiction islam",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "importance of tawbah reminder",
+   "habit": "",
+   "path": "islamic",
+   "lang": "en",
+   "minAge": 13
+  },
+  {
+   "q": "gunah se tauba kaise karen",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "ur",
+   "minAge": 13
+  },
+  {
+   "q": "nazar ki hifazat urdu bayan",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "ur",
+   "minAge": 13
+  },
+  {
+   "q": "buri aadat se kaise bachein islam",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "ur",
+   "minAge": 13
+  },
+  {
+   "q": "nafs ko control kaise karen",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "ur",
+   "minAge": 13
+  },
+  {
+   "q": "nashe se tauba urdu bayan",
+   "habit": "porn",
+   "path": "islamic",
+   "lang": "ur",
+   "minAge": 13
+  },
+  {
    "q": "porn addiction recovery",
    "habit": "porn",
    "path": "both",
@@ -107,35 +268,35 @@
   },
   {
    "q": "self control urges",
-   "habit": "masturbation",
+   "habit": "",
    "path": "both",
    "lang": "en",
    "minAge": 13
   },
   {
    "q": "how to stop compulsive habits",
-   "habit": "masturbation",
+   "habit": "",
    "path": "both",
    "lang": "en",
    "minAge": 13
   },
   {
    "q": "shame and self compassion recovery",
-   "habit": "masturbation",
+   "habit": "",
    "path": "both",
    "lang": "en",
    "minAge": 13
   },
   {
    "q": "urge surfing technique",
-   "habit": "masturbation",
+   "habit": "",
    "path": "both",
    "lang": "en",
    "minAge": 13
   },
   {
    "q": "ocd compulsions how to resist",
-   "habit": "masturbation",
+   "habit": "",
    "path": "both",
    "lang": "en",
    "minAge": 13
@@ -628,167 +789,6 @@
    "habit": "",
    "path": "both",
    "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "how to quit porn islam",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "overcoming desires islam",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "how to protect your gaze islam",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "tawbah after sin islam",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "islamic way to quit masturbation",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "sabr and self control islam",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "how to leave sins habit islam",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "lowering the gaze benefits",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "nafs and desires islam",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "never despair of mercy of allah",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "islamic self control ramadan habits",
-   "habit": "",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "dua for strength against temptation",
-   "habit": "",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "istighfar benefits",
-   "habit": "",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "fajr routine motivation",
-   "habit": "",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "overcoming bad habits islam",
-   "habit": "",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "patience sabr islamic reminder",
-   "habit": "",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "protect yourself from addiction islam",
-   "habit": "",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "importance of tawbah reminder",
-   "habit": "",
-   "path": "islamic",
-   "lang": "en",
-   "minAge": 13
-  },
-  {
-   "q": "gunah se tauba kaise karen",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "ur",
-   "minAge": 13
-  },
-  {
-   "q": "nazar ki hifazat urdu bayan",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "ur",
-   "minAge": 13
-  },
-  {
-   "q": "buri aadat se kaise bachein islam",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "ur",
-   "minAge": 13
-  },
-  {
-   "q": "nafs ko control kaise karen",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "ur",
-   "minAge": 13
-  },
-  {
-   "q": "nashe se tauba urdu bayan",
-   "habit": "porn",
-   "path": "islamic",
-   "lang": "ur",
    "minAge": 13
   },
   {
