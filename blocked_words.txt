@@ -1,0 +1,46 @@
+# One word or phrase per line. A video is skipped if any of these appears in its title or description. Lines starting with # are ignored.
+cure
+miracle
+guaranteed
+you won't believe
+shocking
+doctors hate
+exposed
+scam
+nsfw
+xxx
+onlyfans
+porn star
+pornstar
+sex tape
+nude
+naked
+hookup
+dating tips
+pickup
+get any girl
+manifest
+jackpot
+betting tips
+casino
+e
+cat > keywords.json <<'E'
+{
+ "porn": ["porn", "pornography", "nofap", "no fap", "explicit content", "adult content"],
+ "masturbation": ["masturbat", "self-pleasure", "compulsive sexual"],
+ "smoking": ["smoking", "quit smoking", "cigarette", "nicotine", "vaping", "vape"],
+ "gaming": ["gaming addiction", "video game", "gaming", "gamer"],
+ "social": ["social media", "doomscroll", "scrolling", "screen time", "phone addiction", "instagram", "tiktok", "digital detox"],
+ "alcohol": ["alcohol", "drinking", "sober", "hangover"],
+ "anger": ["anger", "angry", "rage", "temper"],
+ "anxiety": ["anxiety", "anxious", "panic", "worry", "overthinking"],
+ "depression": ["depression", "low mood", "depressed", "hopeless"],
+ "urge": ["urge", "craving", "cravings", "urge surfing", "temptation"],
+ "sleep": ["sleep", "insomnia", "bedtime", "night routine"],
+ "stress": ["stress", "overwhelm", "burnout"],
+ "shame": ["shame", "guilt", "self-compassion", "self compassion", "kindness to yourself"],
+ "loneliness": ["lonely", "loneliness", "connection", "isolation"],
+ "boredom": ["boredom", "bored", "free time"],
+ "faith": ["allah", "islam", "islamic", "quran", "dua", "tawbah", "prayer", "salah", "iman", "sabr"],
+ "habit": ["habit", "habits", "routine", "discipline", "self control", "self-control"]
+}

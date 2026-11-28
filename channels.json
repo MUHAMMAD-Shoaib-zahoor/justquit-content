@@ -1,0 +1,6 @@
+{
+ "acceptUnknownLanguage": true,
+ "channels": [
+  {"name": "EXAMPLE (delete this line, then add your own)", "handle": "@ExampleChannel", "path": "both", "tags": ["urge"], "minAge": 13, "active": false}
+ ]
+}
