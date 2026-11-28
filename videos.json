@@ -1486,7 +1486,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -1694,7 +1694,7 @@
    "minAge": 13,
    "habit": "social",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -3040,7 +3040,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -3340,7 +3340,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -3681,7 +3681,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -4431,7 +4431,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -5389,7 +5389,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -6463,7 +6463,7 @@
    "minAge": 13,
    "habit": "anger",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -6508,7 +6508,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -6763,7 +6763,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -6988,7 +6988,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -7481,7 +7481,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -7826,7 +7826,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -8141,7 +8141,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -8816,7 +8816,7 @@
    "minAge": 13,
    "habit": "social",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -8876,7 +8876,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -8996,7 +8996,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -9819,7 +9819,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -10462,7 +10462,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -11030,7 +11030,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -12164,7 +12164,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -12344,7 +12344,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -12537,7 +12537,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -12552,7 +12552,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -12732,7 +12732,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -14200,7 +14200,7 @@
    "minAge": 13,
    "habit": "anger",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -14440,7 +14440,7 @@
    "minAge": 13,
    "habit": "social",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -14455,7 +14455,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -14635,7 +14635,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -14755,7 +14755,7 @@
    "minAge": 13,
    "habit": "anger",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -15895,7 +15895,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -15910,7 +15910,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -16195,7 +16195,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -16465,7 +16465,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -16690,7 +16690,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -18737,7 +18737,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -22582,7 +22582,7 @@
    "minAge": 13,
    "habit": "anger",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -22597,7 +22597,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -22837,7 +22837,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -23148,7 +23148,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -24393,7 +24393,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -24888,7 +24888,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -24993,7 +24993,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -26234,7 +26234,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -26605,7 +26605,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -27355,7 +27355,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -28493,7 +28493,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -28673,7 +28673,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -29417,7 +29417,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -29627,7 +29627,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -30013,7 +30013,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -31003,7 +31003,7 @@
    "minAge": 13,
    "habit": "anger",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -31123,7 +31123,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -32428,7 +32428,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -32891,7 +32891,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -35148,7 +35148,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -35862,7 +35862,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -36012,7 +36012,7 @@
    "minAge": 13,
    "habit": "anger",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -36237,7 +36237,7 @@
    "minAge": 13,
    "habit": "social",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -37047,7 +37047,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -37422,7 +37422,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -38292,7 +38292,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -38337,7 +38337,7 @@
    "minAge": 13,
    "habit": "anger",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -38607,7 +38607,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -38832,7 +38832,7 @@
    "minAge": 13,
    "habit": "social",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -38935,7 +38935,7 @@
    "minAge": 13,
    "habit": "social",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -38965,7 +38965,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -39908,7 +39908,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -40118,7 +40118,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -40298,7 +40298,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -40373,7 +40373,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -40808,7 +40808,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -41211,7 +41211,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -41972,7 +41972,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -42268,7 +42268,7 @@
    "minAge": 13,
    "habit": "social",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -42926,7 +42926,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -43256,7 +43256,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -43751,7 +43751,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -46300,7 +46300,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -46724,7 +46724,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -46771,7 +46771,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -47273,7 +47273,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -47651,7 +47651,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -48073,7 +48073,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -48462,7 +48462,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -48509,7 +48509,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -48557,7 +48557,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -49010,7 +49010,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -49119,7 +49119,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -49372,7 +49372,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -49465,7 +49465,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -50471,7 +50471,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -50677,7 +50677,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -50894,7 +50894,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -51054,7 +51054,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -51398,7 +51398,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -51556,7 +51556,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -52181,7 +52181,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -52213,7 +52213,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -52401,7 +52401,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -52654,7 +52654,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -52733,7 +52733,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -53680,7 +53680,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -53804,7 +53804,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -53820,7 +53820,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -53898,7 +53898,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -54008,7 +54008,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -54260,7 +54260,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -54690,7 +54690,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -54879,7 +54879,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -55367,7 +55367,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -55399,7 +55399,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -57339,7 +57339,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -57468,6 +57468,21 @@
    "vertical": false
   },
   {
+   "id": "s9ZK-VSJ4zk",
+   "title": "From Shepherd to Global Legacy",
+   "channel": "The Productive Muslim Company",
+   "durationSec": 60,
+   "tags": [
+    "faith"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "",
+   "addedAt": "2026-11-28",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "s9UzV_FncuQ",
    "title": "How ADHD Challenges My Healing from Verbal Abuse | HealthyPlace",
    "channel": "HealthyPlace Mental Health",
@@ -57543,7 +57558,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -58221,7 +58236,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -58252,7 +58267,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -58549,7 +58564,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -58690,7 +58705,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -58894,7 +58909,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -59144,7 +59159,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -59256,7 +59271,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -59555,7 +59570,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -59730,7 +59745,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -60046,7 +60061,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -60578,7 +60593,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -60625,7 +60640,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -60702,7 +60717,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -61047,7 +61062,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -61567,7 +61582,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -61978,7 +61993,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -62654,7 +62669,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -63184,7 +63199,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -63402,7 +63417,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -63418,7 +63433,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -63746,7 +63761,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -64676,7 +64691,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -65101,7 +65116,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -65787,7 +65802,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -65803,7 +65818,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -65944,7 +65959,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -66781,7 +66796,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -66908,7 +66923,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -66939,7 +66954,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -67097,7 +67112,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -67583,7 +67598,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -67754,7 +67769,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -68100,7 +68115,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -68278,6 +68293,21 @@
    "vertical": true
   },
   {
+   "id": "kiYH4f3tAWo",
+   "title": "13 years waiting for GTA 6, but time with family has no respawn. 💔 Remember what truly matters. 📖",
+   "channel": "Mufti Menk",
+   "durationSec": 108,
+   "tags": [
+    "faith"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "",
+   "addedAt": "2026-11-28",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "kgOZudCfyPs",
    "title": "Identity First, Habits Second",
    "channel": "The Productive Muslim Company",
@@ -68335,7 +68365,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -69299,7 +69329,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -69470,7 +69500,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -70587,7 +70617,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -70619,7 +70649,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -71044,7 +71074,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -71168,7 +71198,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -71183,7 +71213,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -71791,7 +71821,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -71899,7 +71929,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -72169,7 +72199,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -73656,7 +73686,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -73688,7 +73718,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -73860,7 +73890,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -74080,7 +74110,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -75319,7 +75349,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -75397,7 +75427,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -75523,7 +75553,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -76291,7 +76321,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -76921,7 +76951,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -78456,7 +78486,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -78487,7 +78517,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -78689,7 +78719,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -78984,7 +79014,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -79236,7 +79266,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -79610,7 +79640,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -79703,7 +79733,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -79829,7 +79859,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -80019,7 +80049,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -80631,7 +80661,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -80754,7 +80784,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -81334,7 +81364,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -81380,7 +81410,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -81598,7 +81628,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -82491,7 +82521,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -82507,7 +82537,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -82711,7 +82741,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -83261,7 +83291,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -83652,7 +83682,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -83841,7 +83871,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -84125,7 +84155,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -84484,7 +84514,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -85127,7 +85157,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -85328,7 +85358,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -85535,7 +85565,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -85895,7 +85925,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -85943,7 +85973,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -86797,7 +86827,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -87048,7 +87078,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -87095,7 +87125,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -87127,7 +87157,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -87190,7 +87220,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -87662,7 +87692,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -87694,7 +87724,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -87710,7 +87740,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -87930,7 +87960,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -88010,7 +88040,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -88087,7 +88117,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -88151,7 +88181,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -88167,7 +88197,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -88276,7 +88306,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -88401,7 +88431,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -89669,7 +89699,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -90469,7 +90499,7 @@
    "minAge": 13,
    "habit": "social",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -90956,7 +90986,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -90972,7 +91002,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -91790,7 +91820,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -92403,7 +92433,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -92795,7 +92825,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -93045,7 +93075,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -93077,7 +93107,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -93250,7 +93280,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -93296,7 +93326,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -93721,7 +93751,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -94349,7 +94379,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -94365,7 +94395,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -94460,7 +94490,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -94809,7 +94839,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -94872,7 +94902,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -94950,7 +94980,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -95501,7 +95531,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -95643,7 +95673,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -95658,7 +95688,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -96297,7 +96327,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -96531,7 +96561,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -96577,7 +96607,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -96938,7 +96968,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -97897,7 +97927,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -98008,7 +98038,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -98196,7 +98226,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -98242,7 +98272,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -98637,7 +98667,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -98748,7 +98778,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -98780,7 +98810,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -98811,7 +98841,7 @@
    "minAge": 13,
    "habit": "social",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -99498,7 +99528,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -99607,7 +99637,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -99702,7 +99732,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -99904,7 +99934,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -100141,7 +100171,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -100316,7 +100346,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -100441,7 +100471,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -100803,7 +100833,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -101323,7 +101353,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -102124,7 +102154,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -102564,7 +102594,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -103037,7 +103067,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -103991,7 +104021,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -104289,7 +104319,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -104524,7 +104554,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -104792,7 +104822,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -105504,7 +105534,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -106506,7 +106536,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -106598,7 +106628,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -107740,7 +107770,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -108025,7 +108055,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -108168,7 +108198,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -108417,7 +108447,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -108464,7 +108494,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -108496,7 +108526,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -108653,7 +108683,7 @@
    "minAge": 13,
    "habit": "social",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -108998,7 +109028,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -111190,7 +111220,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -111363,7 +111393,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -111410,7 +111440,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -111502,7 +111532,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -111945,7 +111975,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -112416,7 +112446,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -112464,7 +112494,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -112732,7 +112762,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -113468,7 +113498,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -113515,7 +113545,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -113830,7 +113860,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -114335,7 +114365,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -114367,7 +114397,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -114493,7 +114523,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -115274,7 +115304,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -115337,7 +115367,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -115713,7 +115743,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -115728,7 +115758,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -116355,7 +116385,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -116450,7 +116480,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -116512,7 +116542,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -116543,7 +116573,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -116589,7 +116619,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -116636,7 +116666,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -116981,7 +117011,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -117811,7 +117841,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -118045,7 +118075,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -119313,7 +119343,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -119607,7 +119637,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -119699,7 +119729,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -119979,7 +120009,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -120026,7 +120056,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -120121,7 +120151,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -120232,7 +120262,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -120420,7 +120450,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -120452,7 +120482,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -120752,7 +120782,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -121033,7 +121063,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -121376,7 +121406,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -121877,7 +121907,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -121907,7 +121937,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -122141,7 +122171,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -122379,7 +122409,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -122630,7 +122660,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -122737,7 +122767,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -122785,7 +122815,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -122801,7 +122831,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -123050,7 +123080,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -123508,7 +123538,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -123617,7 +123647,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -123726,7 +123756,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -123742,7 +123772,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -124986,7 +125016,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -125536,7 +125566,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -125864,7 +125894,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -125880,7 +125910,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -125992,7 +126022,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -126367,7 +126397,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -128003,7 +128033,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -129296,7 +129326,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -129375,7 +129405,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -129800,7 +129830,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -129815,7 +129845,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -129847,7 +129877,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -130127,7 +130157,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -130522,7 +130552,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -130648,7 +130678,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -130821,7 +130851,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -131278,7 +131308,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -131577,7 +131607,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -132168,7 +132198,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -132920,7 +132950,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -133028,7 +133058,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -133215,7 +133245,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -133514,7 +133544,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -133671,7 +133701,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -133734,7 +133764,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -134501,7 +134531,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -135001,7 +135031,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -135095,7 +135125,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -135143,7 +135173,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -135933,7 +135963,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -136185,7 +136215,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -136497,7 +136527,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -137156,7 +137186,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -137483,7 +137513,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -137514,7 +137544,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -137840,7 +137870,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -137951,7 +137981,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -138107,7 +138137,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -138264,7 +138294,7 @@
    "minAge": 13,
    "habit": "smoking",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -138626,7 +138656,7 @@
    "minAge": 13,
    "habit": "",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -139147,7 +139177,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
