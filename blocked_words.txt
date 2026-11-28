@@ -44,3 +44,19 @@ cat > keywords.json <<'E'
  "faith": ["allah", "islam", "islamic", "quran", "dua", "tawbah", "prayer", "salah", "iman", "sabr"],
  "habit": ["habit", "habits", "routine", "discipline", "self control", "self-control"]
 }
+% off
+register today
+join us
+workshop
+masterclass
+enroll
+giveaway
+discount code
+sponsored
+palestine
+gaza
+halloween
+world cup
+fifa
+election
+politics
