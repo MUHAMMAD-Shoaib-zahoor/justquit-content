@@ -51,6 +51,13 @@ Repo > **Actions** > **Update videos** > **Run workflow** > **Run workflow**.
 In the app: open the video, tap the three dots, **Hide this video**. It hides on that phone and is saved in Settings > Hidden videos, where you can copy the list.
 To hide it for everyone: open `overrides.json`, and put its id in the list, like `{"hide": ["AbCdEfGhIjK"]}` (the id is the 11 letters after `v=` in the YouTube link). Commit. It will never come back.
 
+### Add a search topic (finds videos from ANY channel on YouTube)
+Besides your channel list, the robot searches YouTube by topic every day, using `queries.json`. Each line is one search:
+`{"q": "how to quit porn", "habit": "porn", "path": "both", "lang": "en", "minAge": 13}`
+- `q`: what to search. `habit`: porn, masturbation, smoking, gaming, social, alcohol, anger, anxiety, depression (or "" for general topics like sleep or urge).
+- `path`: `islamic`, `general` or `both`. `lang`: `en`, `ur` or `hi`. `minAge`: 13 or 18.
+Add a line, remove a line, commit. It runs a few searches a day and goes round all of them (about 120 searches, 30 a day). Found videos must have 3,000+ views and come from a channel with 2,000+ subscribers, and pass every check below.
+
 ## 3. What the robot checks for each video
 Public and allowed to embed. 1 to 20 minutes. Not live and not a premiere. Language English, Urdu, Hindi or Arabic (or not stated). No blocked word. Not a duplicate. Then it adds tags (urge, sleep, anger, anxiety, faith, smoking, gaming, scrolling and so on) from the words in the title and description.
 Every day it also re-checks the videos already listed: if one is deleted, made private or stops allowing embedding, it is marked `"active": false` (it is never deleted from the file).
@@ -58,4 +65,4 @@ Every day it also re-checks the videos already listed: if one is deleted, made p
 ## 4. If something goes wrong
 - **Red cross on a run:** open it, read the last lines. "Set YT_API_KEY" means step 1B is missing. "YouTube refused" usually means the key is restricted wrongly or the API is not enabled.
 - **A channel gave nothing:** check its `handle` spelling (the report says `NOT FOUND`).
-- **Quota:** the free limit is 10,000 units a day. A normal run costs under 200.
+- **Quota:** the free limit is 10,000 units a day. A normal run costs about 6,300 (30 topic searches use 6,000 of it). Two big runs on the same day can use it all up; the robot then stops safely and carries on tomorrow.
