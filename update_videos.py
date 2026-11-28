@@ -106,6 +106,13 @@ def accept_discovered(item, subs, min_views=3000, min_subs=2000):
     return None
 
 
+def topic_match(item, words):
+    """For big general channels (lecturers, podcasts): keep a video only if its title or the start of its description mentions one of these words."""
+    sn = item.get("snippet", {})
+    text = (sn.get("title", "") + " " + (sn.get("description", "") or "")[:600]).lower()
+    return any(re.search(r"(?<!\w)" + re.escape(w.lower()), text) for w in words)
+
+
 def make_entry(item, channel, keywords, today, vertical=False):
     sn = item["snippet"]
     title = re.sub(r"\s+", " ", sn.get("title", "").split(" #")[0]).strip()[:100]
@@ -148,7 +155,7 @@ def api(key, path, **params):
             return json.load(urllib.request.urlopen(url, timeout=30))
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf8", "ignore")
-            if e.code == 403 and "quota" in body.lower():
+            if e.code in (403, 429) and "quota" in body.lower():
                 raise Quota(body[:200])
             if e.code in (400, 403, 404):
                 raise SystemExit("YouTube refused the request (%d): %s" % (e.code, body[:300]))
@@ -226,6 +233,7 @@ def main():
             kept = skipped = 0
             for vid, item in details(key, fresh).items():
                 why = check(item, blocked, accept_unknown)
+                if why is None and ch.get("topicWords") and not topic_match(item, ch["topicWords"]): why = "off topic"
                 t = norm_title(item["snippet"].get("title", ""))
                 if why is None and t in titles: why = "duplicate title"
                 if why is None and vid in hidden: why = "hidden"

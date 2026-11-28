@@ -66,6 +66,11 @@ class Discovery(unittest.TestCase):
     def test_query_habit_is_used_when_the_words_do_not_say(self):
         e = U.make_entry(item(title="A calm talk"), {"path": "islamic", "tags": [], "habit": "porn"}, {}, "d"); self.assertEqual(e["habit"], "porn"); self.assertIn("porn", e["tags"]); self.assertEqual(e["path"], "islamic")
 
+class Topic(unittest.TestCase):
+    def test_topic_words(self):
+        self.assertTrue(U.topic_match(item(title="How to make tawbah"), ["tawbah", "sabr"])); self.assertTrue(U.topic_match(item(desc="about SABR and more"), ["sabr"]))
+        self.assertFalse(U.topic_match(item(title="Tafsir of Surah Kahf"), ["tawbah", "sabr"]))
+
 class Misc(unittest.TestCase):
     def test_seconds(self): self.assertEqual(U.seconds("PT1H2M3S"), 3723); self.assertEqual(U.seconds("P0D"), 0); self.assertEqual(U.seconds(None), 0)
     def test_title_norm(self): self.assertEqual(U.norm_title("  Hello,  WORLD!! "), "hello world")
