@@ -2,6 +2,1503 @@
  "version": 1,
  "videos": [
   {
+   "id": "z7AH8ATmE3U",
+   "title": "Eliminating WEED cravings 101",
+   "channel": "Addiction Mindset",
+   "durationSec": 168,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "x8YCyWmJ9yk",
+   "title": "Weed withdrawal tip: managing cravings",
+   "channel": "Addiction Mindset",
+   "durationSec": 449,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "vgVDqIQeLLc",
+   "title": "The Best Method To Quit Smoking And Quit Vaping (without nicotine withdrawal misery)",
+   "channel": "Addiction Mindset",
+   "durationSec": 365,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "vIGxHH6gWYM",
+   "title": "I Quit Competitive Games For Casual Games",
+   "channel": "thunda",
+   "durationSec": 999,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "uvjtMqjIkMU",
+   "title": "Stop Overthinking & Play Better In Games!",
+   "channel": "By Any Means Basketball",
+   "durationSec": 739,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "uNpLRiduF8c",
+   "title": "What’s Inside Zyn Nicotine Pouches? We Tested Six Flavors. | WSJ",
+   "channel": "The Wall Street Journal",
+   "durationSec": 495,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "uNT9WISmQPY",
+   "title": "9 BIG MISTAKES That Can Change Your GTA 6 ENDING",
+   "channel": "Ombri Files",
+   "durationSec": 1194,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tj4ow-Xt1B8",
+   "title": "I haven't played these RARE arcade games in over 25 YEARS!",
+   "channel": "S1ckH4ndsRBN",
+   "durationSec": 647,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tDsPQ8BpUxs",
+   "title": "Field Epidemiology Training Program (FETP) Intermediate Graduation - Spanish",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 203,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "t-mZ3wKbeuY",
+   "title": "Three reasons why gaming IS good for your mental health - BBC",
+   "channel": "BBC",
+   "durationSec": 286,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "skFkSxmNDJ8",
+   "title": "Nicotine Causes Anxiety!!",
+   "channel": "Addiction Mindset",
+   "durationSec": 581,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "r9oUUxginCE",
+   "title": "How to Negotiate When You're Introverted | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 130,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "qtUW2GGAKF4",
+   "title": "How To Quit Smoking Weed In 4 Steps",
+   "channel": "Addiction Mindset",
+   "durationSec": 602,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "pLXfVGo5J5w",
+   "title": "Stop Collecting Video Games & Declutter Your Life Now!",
+   "channel": "Mr. Wright Way ",
+   "durationSec": 91,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "orajjlLrTk4",
+   "title": "Can Breathing Exercises Actually Stop Anxiety?",
+   "channel": "HealthyGamerGG",
+   "durationSec": 100,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "oVK4PAwT9fc",
+   "title": "The Bitter Reality Of Video Game Addiction",
+   "channel": "Downward Thrust",
+   "durationSec": 669,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mxcpvzKRH68",
+   "title": "7 Players Who Just Suddenly Stopped Being Injury Prone",
+   "channel": "Goal 90",
+   "durationSec": 550,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mpGWx52v8xI",
+   "title": "What To Do After A Relapse",
+   "channel": "Kohdi Rvyne",
+   "durationSec": 60,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "lrGUXePESE8",
+   "title": "Field Epidemiology Training Program (FETP) Frontline Graduation - English",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 211,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "lclyf-9iHT8",
+   "title": "Risperidone tablets 2 mg. Sizodon md 0.5 mg tablet in hindi. Risdone liquid. Sizodon ls tablet.",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 395,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "jzRxJiw1R10",
+   "title": "Field Epidemiology Training Program (FETP) Advanced Graduation - Spanish",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 243,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "judKbn3CUe8",
+   "title": "Why YOU Can't Quit Vaping (EX VAPER)",
+   "channel": "Addiction Mindset",
+   "durationSec": 637,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "izdHEtvfNKI",
+   "title": "10 Months Later... I'M FINALLY PULLING FOR VARESA!",
+   "channel": "Sydsettia",
+   "durationSec": 975,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "iumhLObpIKE",
+   "title": "The Psychological Trick To Handle Disrespect (Without Saying A Word)",
+   "channel": "Abhasa - Mental Health",
+   "durationSec": 396,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "iPF8ov4KQtM",
+   "title": "Calming 7-7 Breathing Exercise | Inhale 7, Exhale 7",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 589,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "i9LbvqDFs24",
+   "title": "If You're Over 30, Quit Vaping ASAP",
+   "channel": "Addiction Mindset",
+   "durationSec": 1000,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "gF6JZTJcrQI",
+   "title": "7 Signs Your Son Is Addicted to Gaming",
+   "channel": "Cam Adair | Game Quitters",
+   "durationSec": 820,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "fMx_ENZvZW8",
+   "title": "Bienvenue au Programme de formation en epidemiologie de terrain (FETP)",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 141,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "fBWxerA0ef8",
+   "title": "She Smoked About Two Packs of Cigarettes a Day for 60 Years… And Quit",
+   "channel": "Ochsner Health",
+   "durationSec": 109,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "e5DxD6Tuxxw",
+   "title": "Alcoholism - causes, symptoms, diagnosis, treatment, pathology",
+   "channel": "Osmosis from Elsevier",
+   "durationSec": 885,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "dk5FNquNR90",
+   "title": "Why OCD acts Stronger when you Try to Recover by Psychologist Ayush & Sradha Chandra",
+   "channel": "Psychology Delhi | OCD TREATMENT",
+   "durationSec": 163,
+   "tags": [
+    "masturbation",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "dLVzwNp9GMY",
+   "title": "ADHD & Autism (AuDHD): Why Stimulants Work Differently (and What to Try Instead)",
+   "channel": "Dr. Rege",
+   "durationSec": 579,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "d2y2ZrLTDjk",
+   "title": "How to have fun in life again",
+   "channel": "HealthyGamerGG",
+   "durationSec": 115,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "cuHrwMe18dI",
+   "title": "How and When to use Bupropion? (Wellbutrin, Zyban) - Medical Doctor Explains",
+   "channel": "HOW TO MEDICATE",
+   "durationSec": 334,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "bx8FbPOAuwY",
+   "title": "Weed delays emotional processing 3 ways..",
+   "channel": "Addiction Mindset",
+   "durationSec": 130,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "bg0QAH_ACpw",
+   "title": "Stop Leveling the Hard Way in WoW Forever",
+   "channel": "NOHITJEROME",
+   "durationSec": 774,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "aUnGwvl2Hjs",
+   "title": "Dr. K Diagnoses Game of Thrones Characters (Part 2)",
+   "channel": "HealthyGamerGG",
+   "durationSec": 122,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "aGlVtNXLMmA",
+   "title": "Rage Quit - The Impossible Game Level Pack: Level 2 | Rooster Teeth",
+   "channel": "Rooster Teeth",
+   "durationSec": 241,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "_-ZFw3t5sjg",
+   "title": "Bienvenidos al Programa de Entrenamiento de Epidemiologia de Campo (FETP)",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 141,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ZdRqBEJngTA",
+   "title": "Quit Nicotine Forever (Mindset Motivation) *Never Relapse*",
+   "channel": "Addiction Mindset",
+   "durationSec": 462,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "YNuEdWFeikw",
+   "title": "How to help a friend or family member with a Gambling Addiction | Problem Gambling",
+   "channel": "Doctor O'Donovan",
+   "durationSec": 394,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Xv0WTeo97bI",
+   "title": "Quit SMOKING Weed & DRINKING Motivation! (Jordan Peterson, Wes Watson, David Goggins)",
+   "channel": "Addiction Mindset",
+   "durationSec": 774,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "XM1uk4VYWc4",
+   "title": "BGMI Streamers Rage Quit Moments / Streamers Super Angry moments",
+   "channel": "FAUL Moments",
+   "durationSec": 597,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "XELvwC6bv4g",
+   "title": "Do your medications bring out your autism more? 👀",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 63,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "W16nD1FRHUA",
+   "title": "What Happens When You Stop Vaping?",
+   "channel": "Addiction Mindset",
+   "durationSec": 572,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "TfLCYRenA8Y",
+   "title": "Why Give Up Smoking?",
+   "channel": "DocUnlock",
+   "durationSec": 464,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "TM2HN9VxIDM",
+   "title": "How long does it take to heal from weed addiction?",
+   "channel": "Addiction Mindset",
+   "durationSec": 462,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "TGypma-DuJw",
+   "title": "Quitting Weed Timeline (What To Expect)",
+   "channel": "Addiction Mindset",
+   "durationSec": 700,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "RZ5LH634W8s",
+   "title": "How an Addicted Brain Works",
+   "channel": "Yale Medicine",
+   "durationSec": 233,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "RZ1BvnGib5g",
+   "title": "How to Quit Nicotine - My Experience with Quitting",
+   "channel": "Coach Dom",
+   "durationSec": 301,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "RWP3biVvJk4",
+   "title": "Field Epidemiology Training Program (FETP) Intermediate Graduation - French",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 203,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "RP_RUfVuZxc",
+   "title": "72 hours of Nicotine Withdrawal!!",
+   "channel": "Addiction Mindset",
+   "durationSec": 517,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "R6RLP-Js2dc",
+   "title": "10 Simple Habits to Make Better Games",
+   "channel": "Andrew Chambers",
+   "durationSec": 799,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "R634ytgt7fw",
+   "title": "Why You Can Focus on Video Games (and How to Hack it)",
+   "channel": "How to ADHD",
+   "durationSec": 301,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "R3tDqI_5sh8",
+   "title": "Fortnite Chapter 8 Season 1 OFFICIAL REVEAL!",
+   "channel": "PUNK'D SIDE",
+   "durationSec": 1012,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Qy-evtbKxNg",
+   "title": "Abolish Weed & Nicotine Cravings In Three Steps",
+   "channel": "Addiction Mindset",
+   "durationSec": 355,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Qv5CwA3MVJ0",
+   "title": "10 Games With INFINITE Replayability We Can't STOP PLAYING",
+   "channel": "gameranx",
+   "durationSec": 838,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "QSi1zbLbXAs",
+   "title": "The Silent Addiction | Patrick Chester | TEDxSpokane",
+   "channel": "TEDx Talks",
+   "durationSec": 750,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "QMHP3JXAXqg",
+   "title": "DEPRESSION after *quitting* smoking WEED.",
+   "channel": "Addiction Mindset",
+   "durationSec": 567,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "OP7LHQ74FM0",
+   "title": "OCD की दवा असर करने में कितना समय लेती है? | OCD Treatment, SSRI Dosage & Recovery",
+   "channel": "Dr Praveen Tripathi Psychiatry",
+   "durationSec": 63,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "OGes6Mn7bF4",
+   "title": "How to quit smoking marijuana and vaping in two minutes (or less)",
+   "channel": "Addiction Mindset",
+   "durationSec": 131,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Ne2_8SrNo_g",
+   "title": "Field Epidemiology Training Program (FETP) Advanced Graduation - French",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 240,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "NZvgjfJE7Pk",
+   "title": "The 7 Levels of Nicotine Addiction",
+   "channel": "L3G1TDC",
+   "durationSec": 234,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "N4BEo4JPOr4",
+   "title": "4 Mistakes I Made Quitting Vaping! (Avoid These)",
+   "channel": "Addiction Mindset",
+   "durationSec": 488,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "N0IYc-leYFg",
+   "title": "Is Vaping Worse Than Smoking?",
+   "channel": "AsapSCIENCE",
+   "durationSec": 346,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Mq0u62Y1gRU",
+   "title": "Field Epidemiology Training Program (FETP) Mentor - English",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 220,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Mb5XUYHoTBs",
+   "title": "This is the last video you'll need on quitting p*rn, ever...",
+   "channel": "Teekay",
+   "durationSec": 627,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Kyng7n0FcRo",
+   "title": "Nicotine withdrwal and managing brain fog after quitting vaping.",
+   "channel": "Addiction Mindset",
+   "durationSec": 669,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "KYO3_mSne68",
+   "title": "Smosh stars Angela Giarratana and Shayne Topp will find and defeat God | Shelf Quest",
+   "channel": "Polygon",
+   "durationSec": 1162,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "KQdt1PS_Emo",
+   "title": "Meth Withdrawal — Why It Takes 6 Months to Feel Normal Again",
+   "channel": "MedHeads",
+   "durationSec": 380,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "JGqy36AaEu0",
+   "title": "Field Epidemiology Training Program (FETP) Mentor - Spanish",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 220,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "HQPwpV--7NI",
+   "title": "Doctor explains Raynaud's disease and syndrome | Causes, prevention and treatment",
+   "channel": "Doctor O'Donovan",
+   "durationSec": 436,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "HNjRVrlfigs",
+   "title": "Rage Quit - The Impossible Game Level Pack: Level 3 | Rooster Teeth",
+   "channel": "Rooster Teeth",
+   "durationSec": 479,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "HKfoKGnrbZc",
+   "title": "If AI Has Made You Want to Quit Making Games, Watch This",
+   "channel": "Indie Game Joe",
+   "durationSec": 580,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "HHwMzlsuI-c",
+   "title": "Open Ended vs Close Ended Problem Solving | Episode 011 Video Game Addiction",
+   "channel": "HealthyGamerGG",
+   "durationSec": 714,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "H94PnPY8khg",
+   "title": "How to quit vaping cold turkey *NEW 2021 METHOD*",
+   "channel": "Addiction Mindset",
+   "durationSec": 403,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ExmysQAAgz0",
+   "title": "Quitting Smoking Weed And Vaping: Day One (12 must do things)",
+   "channel": "Addiction Mindset",
+   "durationSec": 765,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Ebtn5lx8xms",
+   "title": "Commit to quit tobacco",
+   "channel": "World Health Organization (WHO)",
+   "durationSec": 104,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "DUtf_1VoWRY",
+   "title": "GTA 6 - Why MILLIONS OF GAMERS Can't Stop Playing",
+   "channel": "GamingBolt",
+   "durationSec": 548,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "CbKxSrJfMWk",
+   "title": "Field Epidemiology Training Program (FETP) Advanced Graduation - English",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 250,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "BWl2LAZQDg8",
+   "title": "How I Used My Gaming Addiction To Make $26.9M Online",
+   "channel": "Charlie Morgan",
+   "durationSec": 965,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Adt8Kky7Vnw",
+   "title": "How to Create a Positive Self-Talk When Quitting Smoking | Stop Self-Sabotage",
+   "channel": "CBQ Method - Health & Wellness",
+   "durationSec": 754,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "9R3Ll2zV5XQ",
+   "title": "Desvenlafaxine extended release tablets 50 mg. D veniz 50 mg tablet in hindi.",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 309,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8JZv7Cn47r4",
+   "title": "Is quitting vaping as hard as quitting cigarettes?",
+   "channel": "9NEWS",
+   "durationSec": 290,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "75d_29QWELk",
+   "title": "Change Your Life – One Tiny Step at a Time",
+   "channel": "Kurzgesagt – In a Nutshell",
+   "durationSec": 691,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "6Amiyn01bdk",
+   "title": "Field Epidemiology Training Program (FETP) Mentor - French",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 220,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5b8gaCh9UqA",
+   "title": "HOW to avoid WEED relapse \"TRIGGERS\" and stop CRAVINGS!",
+   "channel": "Addiction Mindset",
+   "durationSec": 1013,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5HSPnxLd9to",
+   "title": "if you need motivation to quit weed, watch this.",
+   "channel": "Addiction Mindset",
+   "durationSec": 1120,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5Ed_u8cEfmY",
+   "title": "10 Crazy Benefits Of Quitting Vaping! (it's worth it)",
+   "channel": "Addiction Mindset",
+   "durationSec": 955,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "4ib0SseIuJE",
+   "title": "Don't Ever Quit Vaping On *This* Day Of The Week!!",
+   "channel": "Addiction Mindset",
+   "durationSec": 414,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "4fYjyhvONLo",
+   "title": "Field Epidemiology Training Program (FETP) Intermediate Graduation - English",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 203,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3S0vkmwx2oM",
+   "title": "Stop Forcing Yourself to Finish Games",
+   "channel": "Critical Pixels",
+   "durationSec": 608,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3G8GDrKIx2g",
+   "title": "TOP Ten *THC* WITHDRAWAL SYMPTOMS (2021 Update)",
+   "channel": "Addiction Mindset",
+   "durationSec": 824,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "2w4pyHaEAn4",
+   "title": "Quitting Vaping And Dealing With Relapse",
+   "channel": "Addiction Mindset",
+   "durationSec": 786,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "2G4L94bs65Q",
+   "title": "Dating, Burnout, and the Reality of Being Neurodivergent (Q&A in Chandler, AZ)",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 729,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "1QWun7siK8Y",
+   "title": "Field Epidemiology Training Program (FETP) Frontline Graduation - French",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 208,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "1NJ_2NuwCoM",
+   "title": "Science of PUBG मोबाइल Game Addiction & Treatment in Hindi Analysis by Dr Rajiv Psychiatrist -Part 1",
+   "channel": "ABeautifulMindClinic",
+   "durationSec": 708,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "14q1KN2kh1Y",
+   "title": "Stop Trying to Beat Your Gaming Backlog (It Doesn’t Work)",
+   "channel": "Shredded Otaku",
+   "durationSec": 676,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "0TL2Vh7goJc",
+   "title": "Quit Smoking Advice - Allen Carr",
+   "channel": "Olly s",
+   "durationSec": 342,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-11-30",
+   "active": true,
+   "vertical": false
+  },
+  {
    "id": "zzUpUEzG_68",
    "title": "TWICE(트와이스 トゥワイス) - Alcohol-Free (Music Bank) | KBS WORLD TV 210618",
    "channel": "KBS WORLD TV",
@@ -5870,7 +7367,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -11886,7 +13383,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -21499,7 +22996,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -27710,7 +29207,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -35147,7 +36644,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -49456,7 +50953,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -63776,7 +65273,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -127477,7 +128974,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
