@@ -3860,6 +3860,22 @@
    "vertical": false
   },
   {
+   "id": "aPLFU3_qkLY",
+   "title": "\"The Happiness Trap\". Send this to someone in healthcare who needs to hear this today.",
+   "channel": "JakeGoodmanMD",
+   "durationSec": 123,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-01",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "aFIpQLYMGXY",
    "title": "New study warns about impact of TikTok on adolescents l GMA",
    "channel": "Good Morning America",
@@ -9522,7 +9538,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-12-01",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
