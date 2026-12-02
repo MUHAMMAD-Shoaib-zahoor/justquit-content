@@ -2,6 +2,100 @@
  "version": 1,
  "videos": [
   {
+   "id": "uSiyUmtR0TA",
+   "title": "8 Signs of Emotional Intelligence (Ranked)",
+   "channel": "TherapyToThePoint",
+   "durationSec": 119,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "lU0H7LJYAmE",
+   "title": "Calming 4-4-8 Breathing Method",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 289,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "WMiG12Yd9gE",
+   "title": "Dr. K Diagnoses Game of Thrones Characters (Part 4)",
+   "channel": "HealthyGamerGG",
+   "durationSec": 115,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "OMlOg7Wy88E",
+   "title": "9 Steps to Write Your Book",
+   "channel": "The Productive Muslim Company",
+   "durationSec": 118,
+   "tags": [
+    "faith"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "",
+   "addedAt": "2026-12-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "MyV-Q7yLUJw",
+   "title": "The Hard Truth of Long Term Love!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 82,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "KAiPerMaOCw",
+   "title": "6 Signs Your Relationship Is Super Healthy!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 89,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-02",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "zvGSjougglQ",
    "title": "The truth about alcohol and anxiety.",
    "channel": "Doctor Ali Mattu",
@@ -16938,7 +17032,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": false,
+   "active": true,
    "vertical": false
   },
   {
@@ -22954,7 +23048,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": false,
+   "active": true,
    "vertical": false
   },
   {
@@ -32567,7 +32661,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": false,
+   "active": true,
    "vertical": false
   },
   {
@@ -38778,7 +38872,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": false,
+   "active": true,
    "vertical": false
   },
   {
@@ -46215,7 +46309,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": false,
+   "active": true,
    "vertical": false
   },
   {
@@ -60524,7 +60618,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": false,
+   "active": true,
    "vertical": false
   },
   {
@@ -138545,7 +138639,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": false,
+   "active": true,
    "vertical": false
   },
   {
