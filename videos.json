@@ -2,6 +2,212 @@
  "version": 1,
  "videos": [
   {
+   "id": "y_ccIwpzPgk",
+   "title": "Power Move To Stop Money Worries!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 93,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-04",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "vL6bqp1e9F8",
+   "title": "The Silent Language of Powerful People (The Neuroscience of Resilience)",
+   "channel": "Abhasa - Mental Health",
+   "durationSec": 309,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-04",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "sWM5bnqfcN4",
+   "title": "Box Breathing at 3.5 Seconds | For When 4 Seconds Feels Too Slow",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 589,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-04",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ocmvU-3QhUQ",
+   "title": "Why \"Just Lift Bro\" Actually Works",
+   "channel": "HealthyGamerGG",
+   "durationSec": 96,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-04",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "nzSjGAmLGh8",
+   "title": "Hallowed Be Thy Name: How Reverence Can Transform Your Brain and Your Life | Dr. Daniel Amen",
+   "channel": "AmenClinics",
+   "durationSec": 917,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-04",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "gGxzLqCC1PM",
+   "title": "The Most Common Thing About Mental Illness",
+   "channel": "HealthyGamerGG",
+   "durationSec": 82,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-04",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "fdorlAzADSc",
+   "title": "Your Midlife Wife Is Wonder-Woman!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 138,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-04",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "dcQm1zwhlJE",
+   "title": "Venlafaxine prolonged release capsules 75 mg in hindi. Veniz xr 37.5 uses in hindi.",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 394,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-04",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "SQiw0z-de50",
+   "title": "The Truth About Multivitamins | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 107,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-04",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "KzW0AdUzcYI",
+   "title": "6 Habits That Worsen Your Anxiety",
+   "channel": "TherapyToThePoint",
+   "durationSec": 150,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-04",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "JfPuOmicOCw",
+   "title": "सांस लेने की वो गलती जो Anxiety को बढ़ा देती है | 3 Best Breathing Exercises",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 170,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-04",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "GkRWPTvRlyg",
+   "title": "Stop Worry! 60-Second Brain Reset",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 100,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-04",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Fe4OMMm0pOE",
+   "title": "How I break the anxiety cycle",
+   "channel": "Anxiety Fitness",
+   "durationSec": 70,
+   "tags": [
+    "anxiety",
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-04",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "zpRGBnFwe4Q",
    "title": "The Mercy of Allah compared to His punishment from Quran - Ml Sulaiman Katani",
    "channel": "Islam24",
@@ -196,7 +402,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-12-03",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -8152,7 +8358,7 @@
    "minAge": 13,
    "habit": "social",
    "addedAt": "2026-12-01",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -20323,7 +20529,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
