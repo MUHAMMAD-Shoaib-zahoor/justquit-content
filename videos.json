@@ -2,6 +2,117 @@
  "version": 1,
  "videos": [
   {
+   "id": "udO_B9sV-B8",
+   "title": "Should you tell your boss you have ADHD? | Experts Answer",
+   "channel": "Understood",
+   "durationSec": 77,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-06",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "s4uqYbo_LsU",
+   "title": "Calming Breathing Exercise with Crystal Bowls and Forest Ambience",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 599,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-06",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "PusYQl64dN8",
+   "title": "How You Find Motivation Without Needing Discipline",
+   "channel": "HealthyGamerGG",
+   "durationSec": 95,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-06",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "N-AW9nrcomc",
+   "title": "Why You Sometimes Wish You Could Just Disappear",
+   "channel": "Psych2Go",
+   "durationSec": 556,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-06",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "J13Q_sV0zMk",
+   "title": "Doxepin hydrochloride capsules ip 25 mg in hindi. Doxepin hydrochloride capsules ip 10 mg.",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 70,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-06",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "IkO4Q-KjLe8",
+   "title": "The 6 Words That Changed My Life | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 102,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-06",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "1ZosHF_cKWU",
+   "title": "Why Does Hitting Rock Bottom Feel Necessary",
+   "channel": "HealthyGamerGG",
+   "durationSec": 147,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-06",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "z3u7RWcgD_o",
    "title": "Is masturbation allowed in Islam? | Junaid Akram Clips",
    "channel": "Junaid Akram Clips",
