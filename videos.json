@@ -2,6 +2,211 @@
  "version": 1,
  "videos": [
   {
+   "id": "tct36hZM6hQ",
+   "title": "Mirtazapine 7.5 mg tablet. Mirtazapine mouth dissolving tablets 15 mg. Mirtaz 7.5 mg. Mirtaz 15 mg.",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 223,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-07",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "rqCAzzaX_hY",
+   "title": "Smoking weed to tolerate crappy weather…",
+   "channel": "Addiction Mindset",
+   "durationSec": 102,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-07",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "pKwKaZ7GAFo",
+   "title": "Neuroscience Hack to Stop Being Annoyed!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 75,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-07",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "lNTYNeEGBwU",
+   "title": "Activate Your Vagus Nerve With This 4-4-6-2 Breathing Exercise",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 289,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-07",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "jw1pj3noznU",
+   "title": "4-6 Breathing Exercise with Crystal Bowls and Waterfall",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 601,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-07",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ecmYGoU6CFg",
+   "title": "Your Brain on Hope: The Life-Changing Power of Prayer I Dr. Daniel Amen",
+   "channel": "AmenClinics",
+   "durationSec": 1071,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-07",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "bcI-a_wPF08",
+   "title": "Why Smart People Go Along With Bad Ideas",
+   "channel": "TherapyToThePoint",
+   "durationSec": 78,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-07",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "TZFg2bEMSjQ",
+   "title": "If you feel anxious at night…",
+   "channel": "Jesse Katches",
+   "durationSec": 111,
+   "tags": [
+    "anxiety",
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-07",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "THl1h7OQ98w",
+   "title": "Sirf udaasi nahi, ye Postpartum Depression hai | Delivery ke baad ke warning signs",
+   "channel": "Dr Praveen Tripathi Psychiatry",
+   "durationSec": 89,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-07",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "OEO2B6n22_E",
+   "title": "Isolation and Terminal Uniqueness",
+   "channel": "HealthyGamerGG",
+   "durationSec": 113,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-07",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "CtTLRD12UsI",
+   "title": "The Uncomfortable Truth About Child Actors",
+   "channel": "HealthyGamerGG",
+   "durationSec": 94,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-07",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "2DFLyS-UFtI",
+   "title": "क्या आप खाने के समय ये गलती कर रहे हैं?",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 77,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-07",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "146eZfCY0Ic",
+   "title": "How to Taper Off Xanax Safely",
+   "channel": "American Addiction Centers",
+   "durationSec": 84,
+   "tags": [
+    "smoking",
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-07",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "udO_B9sV-B8",
    "title": "Should you tell your boss you have ADHD? | Experts Answer",
    "channel": "Understood",
@@ -15572,7 +15777,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -25041,7 +25246,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
