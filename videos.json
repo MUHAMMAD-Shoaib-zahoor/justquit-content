@@ -2059,6 +2059,22 @@
    "vertical": false
   },
   {
+   "id": "iSbs9vONyjw",
+   "title": "Never Let a Gracious Impulse Pass | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 133,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "iRZxIpbojIs",
    "title": "बुरी आदतों कैसे छोड़े - संदीप महेश्वरी how to remove our wrong habits by Sandeep Maheshwari",
    "channel": "Tech gupshup",
@@ -3273,6 +3289,22 @@
    "addedAt": "2026-12-08",
    "active": true,
    "vertical": false
+  },
+  {
+   "id": "_CKiCK5S67Y",
+   "title": "Five Levels of Boundaries",
+   "channel": "Therapy in a Nutshell",
+   "durationSec": 94,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
   },
   {
    "id": "_A0udZPwHxs",
@@ -4820,6 +4852,22 @@
    "vertical": false
   },
   {
+   "id": "Mf25RcvWIjM",
+   "title": "Why People Get Stuck Finding Their Purpose",
+   "channel": "HealthyGamerGG",
+   "durationSec": 100,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "MOkip7IamH0",
    "title": "Living with Bipolar Disorder: Signs, Symptoms & Everyday Life",
    "channel": "Sprouts",
@@ -4848,6 +4896,22 @@
    "addedAt": "2026-12-08",
    "active": true,
    "vertical": false
+  },
+  {
+   "id": "MOgQsXC1km4",
+   "title": "The True Story Behind a Popular Episode of The Bear | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 109,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
   },
   {
    "id": "M8ZZadV9ilo",
@@ -5135,6 +5199,21 @@
    "vertical": false
   },
   {
+   "id": "JyRYiSTxukk",
+   "title": "गुस्सा 6 सेकंड में गायब | दिमाग़ की वो गलती जो कोई नहीं बताता | Anger Control in Hindi | Dr Puri",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 579,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
    "id": "Jxxi9R9uPZs",
    "title": "किसी भी बुरी आदत को कैसे छोड़े ? ।। AVADH OJHA SIR.",
    "channel": "Motivation line",
@@ -5190,6 +5269,22 @@
    "path": "both",
    "minAge": 13,
    "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "JYc4slYo9IQ",
+   "title": "She Said ChatGPT Diagnosed Her With Autism (Q&A in Baton Rouge, LA)",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 268,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
    "addedAt": "2026-12-08",
    "active": true,
    "vertical": false
@@ -5418,6 +5513,22 @@
    "addedAt": "2026-12-08",
    "active": true,
    "vertical": false
+  },
+  {
+   "id": "HncQp7wD12Q",
+   "title": "Why Is It So Hard to Give Up Alcohol?",
+   "channel": "American Addiction Centers",
+   "durationSec": 63,
+   "tags": [
+    "smoking",
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
   },
   {
    "id": "Hg4NBaRLrHI",
@@ -6543,6 +6654,22 @@
    "addedAt": "2026-12-08",
    "active": true,
    "vertical": true
+  },
+  {
+   "id": "7U2AF240PSs",
+   "title": "Struggling With Your Mental Health? See What You've Been Missing",
+   "channel": "AmenClinics",
+   "durationSec": 177,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
   },
   {
    "id": "7Tk0TCOQ8tE",
@@ -36997,7 +37124,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": false,
+   "active": true,
    "vertical": false
   },
   {
