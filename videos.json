@@ -2,6 +2,231 @@
  "version": 1,
  "videos": [
   {
+   "id": "zq07gbFLCAs",
+   "title": "Guided Box Breathing - 5 Minute Meditation (5-5-5-5)",
+   "channel": "Feeling Healing",
+   "durationSec": 328,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "zTULzF_1w3M",
+   "title": "The Prophet ﷺ Taught Us How to Stop Overthinking | Abu Bakr Zoud",
+   "channel": "Abu Bakr Zoud",
+   "durationSec": 87,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "z6MdpJf2Jjk",
+   "title": "★Autonomic Nervous System Booster★ (Deep Healing Music) (w/ Rose Quartz Healing)",
+   "channel": "Quadible Integrity - Healing Frequency Music",
+   "durationSec": 364,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "z-IR48Mb3W0",
+   "title": "What is depression? - Helen M. Farrell",
+   "channel": "TED-Ed",
+   "durationSec": 269,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "yzcuWJYIbjI",
+   "title": "God Is In Control: Stop Overthinking | Christian Motivation",
+   "channel": "ELEVATE",
+   "durationSec": 739,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "yqa5I8XwcFk",
+   "title": "12 HABITS FOR ACTUALLY getting out of a slump & reigniting your spark again ( this will help you! )",
+   "channel": "saeshell",
+   "durationSec": 939,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "yo1pJ_D-H3M",
+   "title": "Positive Affirmations for Self Love, Self Esteem, Confidence 💫",
+   "channel": "Lavendaire",
+   "durationSec": 871,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "yk80DkmFLF8",
+   "title": "Explaining the Vicious Cycle of Depression (CBT Clinical Demonstration)",
+   "channel": "Centre for Clinical Interventions",
+   "durationSec": 624,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "yQWHWJGqY8c",
+   "title": "Anxiety खत्म करने का सबसे आसान तरीका @ANURAGRISHI",
+   "channel": "Anurag Rishi Wellness",
+   "durationSec": 382,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "yQCKFQNeCeQ",
+   "title": "How to Control Anger | Gusse Par Control Kaise Kare ? By Shaikh Muhammad Munir Qamar",
+   "channel": "International Islamic Research Center",
+   "durationSec": 118,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "yOvFrJttcLU",
+   "title": "Cognitive Behavioural Therapy (CBT) for Anxiety | Dr Keith Gaynor | Inspire Hope",
+   "channel": "Connect Mental Health",
+   "durationSec": 1128,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "yJG3giOd1Mk",
+   "title": "stop overthinking this",
+   "channel": "Sisyphus 55",
+   "durationSec": 567,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "y9tD8Q-ROps",
+   "title": "मुझे छोटी-छोटी बातों पर बहुत गुस्सा आता है गुस्से पर कैसे Control करूँ ? Bhajan Marg",
+   "channel": "Bhajan Marg",
+   "durationSec": 198,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "y69Hzi32VcM",
+   "title": "जब चिंता बार-बार आए, ये Trick आज़माएँ | Anxiety Relief Psychology Technique in Hindi",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 427,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "y0aL1n2SODc",
+   "title": "Box Breathing Technique and Exercise | 5 Minute | Use For Meditation, Anxiety, Or Sleep | 4 4 4 4",
+   "channel": "Sandstone Care",
+   "durationSec": 306,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
    "id": "xuUaA3eAhas",
    "title": "The laughter exercise that can lower your cortisol",
    "channel": "Jesse Katches",
@@ -18,6 +243,1461 @@
    "vertical": true
   },
   {
+   "id": "xlpbf8sTz4I",
+   "title": "What Causes My Slump and How Do I Get Out Of It? — Advice for Athletes During the Coronavirus Crisis",
+   "channel": "Competitive Advantage / Dr. Alan Goldberg",
+   "durationSec": 431,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "xgYRkEWhqTQ",
+   "title": "A CBT Model of HEALTH ANXIETY (Hypochondriasis)",
+   "channel": "Dr. Rami Nader",
+   "durationSec": 836,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "xVM51xcwYQA",
+   "title": "Depression Tips: How To Be Motivated When You Are Depressed, Sad, Or Bored (MHM Ep.18)",
+   "channel": "Dr. Chris Sovey (HealthyConsumer)",
+   "durationSec": 604,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "xRxT9cOKiM8",
+   "title": "10-Minute Meditation For Depression | Goodful",
+   "channel": "Goodful",
+   "durationSec": 619,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "xOizoSZuYXA",
+   "title": "15-Min Guided Meditation to Ease Depression & Release Tension",
+   "channel": "The Calm Path",
+   "durationSec": 992,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "x2bOuPTdvmg",
+   "title": "God wants to get you out of that slump!",
+   "channel": "Angel Opara",
+   "durationSec": 915,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "wXCeYgHLJdo",
+   "title": "The vicious cycle of low mood",
+   "channel": "East London NHS Foundation Trust ",
+   "durationSec": 346,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "wBO6pHNzm74",
+   "title": "Morning Anxiety का पक्का इलाज: 5 Scientific Methods by Dr Puri",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 441,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "vtXQrdsVysg",
+   "title": "Box Breathing Exercises | Longer Exhale to Reduce Stress and Anxiety | TAKE A DEEP BREATH",
+   "channel": "Mike Maher | TAKE A DEEP BREATH",
+   "durationSec": 601,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "vjtIx_GkeC0",
+   "title": "बुरी आदतों की लत को कैसे छोड़ें? | How to quit addiction to bad habits? | Muni Pramansagar Ji",
+   "channel": "Best of Shanka Samadhan",
+   "durationSec": 209,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "vgp_gqBiWHA",
+   "title": "Get Motivated Out of an Academic Slump With Me (bc i have work to do...!!)",
+   "channel": "UnJaded Jade",
+   "durationSec": 590,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "vOGl3mgfcyg",
+   "title": "Why Try Box Breathing When You Feel Overwhelmed?",
+   "channel": "Travis Goodman",
+   "durationSec": 240,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "vO9jauOlU34",
+   "title": "Turn Depression Around | Sadhguru",
+   "channel": "Sadhguru",
+   "durationSec": 62,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "vNjnpCua5O4",
+   "title": "Silent Wisdom — अपने गुस्से पर Control करना सीखो। || Osho HIndi Speech ||",
+   "channel": "Silent Wisdom",
+   "durationSec": 537,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "vKbbq11jukE",
+   "title": "how to reset your nervous system for $0",
+   "channel": "art of anna",
+   "durationSec": 554,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "v7F4P45I7Xo",
+   "title": "Advanced Box Breathing | Stop Panic Attacks | TAKE A DEEP BREATH | Breathing Exercises | Navy Seal",
+   "channel": "Mike Maher | TAKE A DEEP BREATH",
+   "durationSec": 897,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "v44q0CO4HLA",
+   "title": "Deep Nervous System Reset Hypnosis | Heal the Gut, Quiet the Mind, Nourish the Soul",
+   "channel": "Wendy Jones | Guided Meditations",
+   "durationSec": 784,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "v-w-vSvi-24",
+   "title": "Mindful Breathing for Anxiety",
+   "channel": "University of California Television (UCTV)",
+   "durationSec": 247,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "uxa8OI1PcDg",
+   "title": "How to REGULATE your nervous system, if you're OVERWHELMED and STRESSED | Science-Proof",
+   "channel": "Dr Faye Bate",
+   "durationSec": 1156,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "un1x19DCzpA",
+   "title": "Why You Can’t Stop Overthinking (It’s Not What You Think)",
+   "channel": "TherapyToThePoint",
+   "durationSec": 730,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ummIQOQFHZA",
+   "title": "Square Breathing (Box Breathing) - Coping Skills for Kids",
+   "channel": "Ann & Robert H. Lurie Children's Hospital of Chicago",
+   "durationSec": 94,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "uiqOgnSHUCQ",
+   "title": "6 Ways to Cope With Depression",
+   "channel": "Organized Chaos - Audrey",
+   "durationSec": 101,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "uVwpmwl6XJU",
+   "title": "गुस्सा कैसे कंट्रोल करें | Motivational speech in Hindi | how to control anger | New Life",
+   "channel": "NEW LIFE",
+   "durationSec": 733,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "uLNPE4s2FjE",
+   "title": "मोबाइल की लत | How to Get Rid of Smartphone Addiction? How to Stop Mobile Addiction? Motivational",
+   "channel": "JeetFix",
+   "durationSec": 484,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "uKigm4NP7ko",
+   "title": "How to Cope When Everything's Awful and You're Not Okay",
+   "channel": "How to ADHD",
+   "durationSec": 299,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "uGkbBUZBQig",
+   "title": "Mobile Addiction Kaise Dur Kare? || Mufti Tariq Masood ||",
+   "channel": "Abubakar Al-Hindi",
+   "durationSec": 298,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "u-T0GOqqFPU",
+   "title": "गुस्से को शांत करना सीखे | How to control your anger Best Motivational speech inspirational speech",
+   "channel": "Deepak Daiya",
+   "durationSec": 290,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tyrHndf4IGw",
+   "title": "बुरी आदत को कैसे छोड़ें | Motivational speech | How to get rid of Addiction | New Life",
+   "channel": "NEW LIFE",
+   "durationSec": 334,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tq_yyMVax_c",
+   "title": "CBT Role-Play – Complete Session – Low Self-Confidence at Work – Part 1",
+   "channel": "Dr. Todd Grande",
+   "durationSec": 373,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tpR7zCOy6v4",
+   "title": "How to control your ANGER ! Gussa bohot badi problem hai ! think like a monk part 3",
+   "channel": "SeeKen",
+   "durationSec": 666,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tjCdGdgx2OU",
+   "title": "Exercises to STOP OVERTHINKING | 10 Minute Daily Routines",
+   "channel": "Brain Education TV",
+   "durationSec": 712,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tiV_aByvPRw",
+   "title": "Beat Stress & Anxiety FAST with This Simple Trick",
+   "channel": "SWASTH JIWAN BY JAIRAM YOGA",
+   "durationSec": 74,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "tfkhkFwCtxs",
+   "title": "Reframe Unhelpful Thoughts",
+   "channel": "Every Mind Matters",
+   "durationSec": 102,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tXACVIl8JaA",
+   "title": "Recognising low mood: Insights from NHS Psychologist",
+   "channel": "NHS 24",
+   "durationSec": 173,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tSVixoFj4Ew",
+   "title": "6 Ways to Get Out of a Reading Slump",
+   "channel": "Life on Books",
+   "durationSec": 587,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tJQRsIbD110",
+   "title": "Depression Explained (Major Depressive Disorder)",
+   "channel": "Rhesus Medicine",
+   "durationSec": 482,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tBGvOmUhhq4",
+   "title": "This Is Not The End - Inspiring Speech On Depression & Mental Health",
+   "channel": "Fearless Soul",
+   "durationSec": 311,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "t944EQAYiIw",
+   "title": "CBT Therapy Session for Anxiety: First Session | Session 1, Part 1 of 4",
+   "channel": "Dr Judith Johnson",
+   "durationSec": 622,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "t0UjWK4FBx4",
+   "title": "मोबाइल की लत | Emotional MOTIVATIONAL Video by JeetFix, Smartphone Addiction Motivation for Students",
+   "channel": "JeetFix",
+   "durationSec": 496,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "sucihvmPjlU",
+   "title": "How to Control Anger | Anger Management | Ghusse ka Ilaj | Ghusse se Kaise Bache | Soban Attari",
+   "channel": "Soban Attari",
+   "durationSec": 155,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "sorMd2ZHWM8",
+   "title": "On living with depression and suicidal feelings | Sami Moukaddem | TEDxLAU",
+   "channel": "TEDx Talks",
+   "durationSec": 1113,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "sn8UME5kik4",
+   "title": "7 Things to Say to Someone With Depression",
+   "channel": "Psych2Go",
+   "durationSec": 265,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "shJ-Ido91rM",
+   "title": "Understanding Depression: What Teens and Young Adults Should Know",
+   "channel": "The Children's Hospital of Philadelphia",
+   "durationSec": 298,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "sVfG1SazPs8",
+   "title": "Gussa aur Jazbaat ko kaise qaabu me rakhey.. How to control emotions by Late Dr Israr Ahmed Rh.A",
+   "channel": "Islamic Videos",
+   "durationSec": 606,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "sTnTD2zK3UQ",
+   "title": "Reduce Depression by Doing Things You Love",
+   "channel": "UCSF Dept. of Psychiatry and Behavioral Sciences",
+   "durationSec": 345,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "sTZQ1ye9vRM",
+   "title": "This Breathing Exercise Reset My Nervous System",
+   "channel": "Neil Tranter | The Buteyko Method",
+   "durationSec": 1071,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "sFROKdDywXM",
+   "title": "बच्चो की मोबाइल की आदत को कैसे कम करे | 8 Ways To Reduce Mobile Addiction | Amit Jain",
+   "channel": "Marks Badhao",
+   "durationSec": 326,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "sDrakgSYvzc",
+   "title": "CBT Role-Play - Behavioral Activation and Depression",
+   "channel": "Dr. Todd Grande",
+   "durationSec": 1139,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "sAdLo5oFsZA",
+   "title": "ये Video देखने के बाद आप गुस्सा करना छोड़ देंगे | How to Control Anger | Rj Kartik Story",
+   "channel": "Rj Kartik",
+   "durationSec": 415,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "rpHy6hzNDI4",
+   "title": "Reset Your Nervous System in 30 Seconds | Dr Alan Mandell, DC",
+   "channel": "motivationaldoc",
+   "durationSec": 321,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "rPXuhXndOZc",
+   "title": "The Neuroscience of Breath: How to Use Breathing to Control Emotions",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 544,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "rPGe0l1eUqE",
+   "title": "How to Control Your Anger By Soban Attari | Anger Management | Gussa Par Kabu Karne Ka Asan Tarika",
+   "channel": "Soban Attari",
+   "durationSec": 180,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "rCqKlI3lArI",
+   "title": "Self-Compassion Practice for Burnout | When You Have Been Caring Too Much (11 min)",
+   "channel": "Mikey ",
+   "durationSec": 657,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "rCOkMeC-g1U",
+   "title": "The",
+   "channel": "Dr. Kristin Neff",
+   "durationSec": 123,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "rAAFVtar-oo",
+   "title": "Cognitive and Behavioral Techniques in the Treatment of Depression",
+   "channel": "Beck Institute for Cognitive Behavior Therapy",
+   "durationSec": 446,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "qyeA5jw8j5M",
+   "title": "Reset your nervous system with Chinese grandma tai chi moves",
+   "channel": "Stretch And Grow",
+   "durationSec": 71,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "qvtLrm750wM",
+   "title": "Stop Worrying with CBT for Anxiety",
+   "channel": "Self-Help Toons",
+   "durationSec": 266,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "qv1afUOxfwU",
+   "title": "GET OVER DEPRESSION - Motivational video (ft. Elliott Hulse)",
+   "channel": "Chispa Motivation",
+   "durationSec": 258,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "qnfHp978JfE",
+   "title": "HEALTH ANXIETY || बड़ी बीमारी के डर चिंता भय को खुद से ठीक करें। || Dr Kumar Education Clinic",
+   "channel": "Dr Kumar Education Clinic",
+   "durationSec": 569,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "qllw8WjDq00",
+   "title": "ऐसे दूर होगी बच्चों की Mobile Addiction | Happy Life Astro | Dr. Yogesh Sharma",
+   "channel": "Happy Life Astro",
+   "durationSec": 64,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "qfrpO9PsGC0",
+   "title": "You Can Deal With Depression Right Away!!",
+   "channel": "Kati Morton",
+   "durationSec": 531,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "qebtgtA4_Wk",
+   "title": "Self-help for depression 1: Introduction",
+   "channel": "Magnus Nordmo",
+   "durationSec": 682,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "qUGV5MYPKrQ",
+   "title": "How to Stop Overthinking (And Start Trusting Yourself)",
+   "channel": "Sandeep Swadia",
+   "durationSec": 878,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "qMHF5d6R7l0",
+   "title": "Positive Affirmations for Inner Child Healing 💓 Self Love, Compassion, Safety",
+   "channel": "Lavendaire",
+   "durationSec": 1084,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "qC6L0rik97A",
+   "title": "Books that will get you OUT of a reading slump!",
+   "channel": "ProbablyOffReading",
+   "durationSec": 142,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "q6aAQgXauQw",
+   "title": "What is Cognitive Behavioral Therapy?",
+   "channel": "Psych Hub",
+   "durationSec": 235,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "puoddnGTAJk",
+   "title": "How to Deal with Negative Emotions - Distress Tolerance",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 546,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "pjueNkh0Bl8",
+   "title": "काश भारत का हर व्यक्ति एक बार इस वीडियो को देख ले | Mobile Phone Addiction By Deepak Daiya",
+   "channel": "Deepak Daiya",
+   "durationSec": 366,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "pYN0GAkP_wk",
+   "title": "बुरी आदत कैसे छोड़ें? सिर्फ ध्यान से नहीं होगा!",
+   "channel": "Yogi Arunananda Muni",
+   "durationSec": 97,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "pGXr_P2u_UU",
+   "title": "3 Habits That Turn a Bad Mood Around in 60 Seconds",
+   "channel": "The Success Paradox",
+   "durationSec": 792,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "pDirSKhaIQY",
+   "title": "How to get out of your mid-year slump (& reset for the next 6 months)",
+   "channel": "Grace Beverley",
+   "durationSec": 694,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "p08Jv3hTmao",
+   "title": "बात-बात पर क्रोध आ जाता है क्या करूँ ? Shri Hit Premanand Govind Sharan Ji Maharaj",
+   "channel": "Bhajan Marg",
+   "durationSec": 768,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "osTKtvdCF4o",
+   "title": "The Secret to Breaking Depression’s Grip",
+   "channel": "Dr. Josef",
+   "durationSec": 130,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ooIZV-bVX1A",
+   "title": "मोबाइल की लत | Mobile Phone Addiction By Mister Proton",
+   "channel": "Mister Proton",
+   "durationSec": 480,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ocTzzZJVx7s",
+   "title": "चिंता दूर करने के 4 तरीके | Ways to Deal with Anxiety | Mental Health | Sadhguru Hindi",
+   "channel": "Sadhguru Hindi",
+   "durationSec": 418,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "oYHRIjTCOdc",
+   "title": "#shorts चिंता के 7 लक्षण",
+   "channel": "My Expert Doctor Hindi",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "oWJuIkzjbPc",
+   "title": "What is Anxious Depression?",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 438,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "oI1lz3O1zYI",
+   "title": "Box Breathing Technique and Exercise | 3 Minute | Use For Meditation, Anxiety, Or Sleep | 4 4 4 4",
+   "channel": "Sandstone Care",
+   "durationSec": 194,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "oGqu_U0EI8c",
+   "title": "10 Things You Can Do To Stop Overthinking",
+   "channel": "Psych2Go",
+   "durationSec": 438,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "o6vs5o2pMAw",
+   "title": "Just Do This One Thing If Someone Is Angry: BK Shivani",
+   "channel": "BKShivani",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "o6cXhznvG_8",
+   "title": "How to control Anger And abusive Behaviour, गुस्सा Control करने का सही तरीका",
+   "channel": "DrKtv",
+   "durationSec": 544,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "o2_WBdYPWoY",
+   "title": "घबराहट या मानसिक बेचैनी महसूस करने पर क्या करें | Dealing with Anxiety (Hindi)",
+   "channel": "Mental Health with Sonali",
+   "durationSec": 313,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "njESlZa2b10",
+   "title": "How to get stuff done when you are depressed | Jessica Gimeno | TEDxPilsenWomen",
+   "channel": "TEDx Talks",
+   "durationSec": 921,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "nayxDsD9Gr0",
+   "title": "Ketogenic Therapy Helped Sarah Overcome Depression in Weeks",
+   "channel": "Metabolic Mind",
+   "durationSec": 117,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "nSIPDE-gRS0",
+   "title": "5 Steps to Stop Overthinking Forever",
+   "channel": "The Inspire Path",
+   "durationSec": 271,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "nOcJ6V_wByY",
+   "title": "fear of death, Death Anxiety को कैसे ठीक करे",
+   "channel": "DrKtv",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "nLPvyij0XMA",
+   "title": "How to Practice Self-Compassion",
+   "channel": "Child Mind Institute",
+   "durationSec": 147,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "nHc9PAFhQn8",
+   "title": "तनाव से छुटकारा कैसे पाएं? | Freedom from Stress | Sadhguru Hindi",
+   "channel": "Sadhguru Hindi",
+   "durationSec": 337,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "nB_HHNoT8f8",
+   "title": "How I Cured My Phone Addiction",
+   "channel": "Chadtag",
+   "durationSec": 1133,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mxGVynAZ4Bs",
+   "title": "कैसे पाये अपनी बुरी आदतों से छुटकारा | best powerful motivation in hindi by MD Motivation",
+   "channel": "MD Motivation [ Motivation Ki Aag ]",
+   "durationSec": 248,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mqtxri8KBVo",
+   "title": "गुस्सा कैसे कंट्रोल करें without medicine | 1 scientific technique",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 110,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "mVqZ6zkDL9w",
+   "title": "Mood Changes during Perimenopause",
+   "channel": "MenopauseSociety",
+   "durationSec": 372,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mN37bk3C7PA",
+   "title": "बिना दवाई Anxiety जड़ से पूरी तरह से छु मंतर बस ये एक काम करे by drkanhaiya",
+   "channel": "DrKtv",
+   "durationSec": 634,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mHlgcxE49fI",
+   "title": "The Psychology Of Anger Control | 4 Dark Technique 💀",
+   "channel": "Darkful Mind",
+   "durationSec": 647,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "m1RGFegL83c",
+   "title": "Overthinking Kaise Dur Kare? Proven Tips to Stop Negative Thoughts by Vijender Sir",
+   "channel": "Vijender Masijeevi",
+   "durationSec": 751,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ljUB3BgESSg",
+   "title": "How to Get Rid of Bad Habits? PRACTICAL METHODS",
+   "channel": "Soban Attari Shorts",
+   "durationSec": 815,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "laeYq51SYA0",
+   "title": "How to Deal With Intrusive Thoughts",
+   "channel": "Mark Freeman",
+   "durationSec": 175,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
    "id": "lYBUMiwNjkM",
    "title": "9 Hard Truths That Are the Keys to Your Freedom!",
    "channel": "Michael Hunter | Neuroscience ",
@@ -29,6 +1709,1026 @@
    "path": "both",
    "minAge": 13,
    "habit": "anger",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "lSXEsg3h0zY",
+   "title": "5 Metacognitive Therapy Exercises to Stop Overthinking",
+   "channel": "Shang Olsen | Metacognition & Mental Health",
+   "durationSec": 413,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "lOIDcQ8hGhw",
+   "title": "Anxiety Ka Ilaj | CBT for Anxiety in Hindi",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 1142,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "lGAX6zx-tLY",
+   "title": "5 Old-fashioned Biblical Habits CALM Your Nervous System!",
+   "channel": "Steve Larson",
+   "durationSec": 817,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "l7DdzmtYW00",
+   "title": "Anxiety Disorder (चिंता विकार) क्या है? इस बीमारी को कैसे पहचाने? जाने लक्षण और इलाज |Dr Ratika |1MG",
+   "channel": "Tata 1mg",
+   "durationSec": 580,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "l4NYyVquCAI",
+   "title": "#shorts बीपी और चिंता कम करे",
+   "channel": "My Expert Doctor Hindi",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "kuWdijfJehw",
+   "title": "गुस्सा कैसे नियंत्रित करें?🤔 Dr Vikas Divyakirti | IAS Hub | DRISHTI IAS",
+   "channel": "IAS Hub",
+   "durationSec": 310,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "kkjG9m6jQwA",
+   "title": "Gussa Kaise Control Kare? || Peer Ajmal Raza Qadri Bayan@MuhammdAjmalRazaQadriOfficial|Bayan",
+   "channel": "Haqaniyat Deen",
+   "durationSec": 517,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "kkiQXbJwt68",
+   "title": "How to Stop a Panic or Anxiety Attack - Deep Breathing Technique",
+   "channel": "Ben Poetic",
+   "durationSec": 377,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "kisoH2TXlzY",
+   "title": "गुस्सा Control कैसे करें ?",
+   "channel": "Graho ki Baat",
+   "durationSec": 161,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "kej6viU2czE",
+   "title": "कोई भी लत से आजादी पाने का Proven तरीका - Napoleon Hill",
+   "channel": "Napoleon Hill Mantra",
+   "durationSec": 1197,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "kV_WPArQ7jA",
+   "title": "God Is In Control: Stop Overthinking | Bible Unlocked",
+   "channel": "Bible Unlocked",
+   "durationSec": 1028,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "kSZKIupBUuc",
+   "title": "Breathing Techniques to Reduce Stress and Anxiety — Dr. Andrew Huberman on the Physiological Sigh",
+   "channel": "Tim Ferriss",
+   "durationSec": 288,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "k772LQ2WLso",
+   "title": "Bad Habits कैसे छोड़ें? Gautam Buddha teachings.",
+   "channel": "Hum Jeetenge Meditation",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "k25QB3D9Uss",
+   "title": "If you're feeling lonely, depressed, sad, or anxious WATCH THIS!!!",
+   "channel": "Motivation2Study",
+   "durationSec": 779,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "k1KIU9Z0nBE",
+   "title": "Breathing Exercise To Improve Focus & Willpower",
+   "channel": "Mike Maher | TAKE A DEEP BREATH",
+   "durationSec": 301,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "k0_CEzOKqWc",
+   "title": "How to Manage SOCIAL Anxiety | Tips for Overcoming Fear and Isolation",
+   "channel": "Psychiatry By Dr Ali Mufti",
+   "durationSec": 509,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "jg8pyhkcNqQ",
+   "title": "7 दिन में Stress, Anxiety और Depression दूर करें इन 4 नेचुरल जड़ी बूटियों से | Stress Relieving Herbs",
+   "channel": "Healthy Hamesha",
+   "durationSec": 628,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "jbCz5UMMloU",
+   "title": "Can your child not stay without a mobile phone? | Child Mobile Addiction | Dr Rohit Gupta",
+   "channel": "Dr. (Prof.) Rohit Gupta ",
+   "durationSec": 74,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "jS_bHAFSigw",
+   "title": "How to PULL Yourself Out of A Rut FAST",
+   "channel": "Clark Kegley",
+   "durationSec": 784,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "jMl73_lW5HY",
+   "title": "It took me 3 years to beat overthinking. I'll tell you how to in 5 steps",
+   "channel": "Clark Kegley",
+   "durationSec": 1096,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "jAGJ58pLu5s",
+   "title": "Let God get you out of the slump this time.",
+   "channel": "Angel Opara",
+   "durationSec": 859,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "j-1n3KJR1I8",
+   "title": "Breathing Exercises to Relax or Fall Asleep Fast | 478 Mindfulness Breathing | TAKE A DEEP BREATH",
+   "channel": "Mike Maher | TAKE A DEEP BREATH",
+   "durationSec": 341,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "idx3Y-glAc8",
+   "title": "बुरी आदतों को कैसे छोड़ें - Buri Aadato Ko Kaise Chode - Monica Gupta",
+   "channel": "Monica Gupta",
+   "durationSec": 606,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "iRZxIpbojIs",
+   "title": "बुरी आदतों कैसे छोड़े - संदीप महेश्वरी how to remove our wrong habits by Sandeep Maheshwari",
+   "channel": "Tech gupshup",
+   "durationSec": 967,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "i8pKTF3aiXQ",
+   "title": "मोबाइल की लत कैसे छोड़े | पहचाने Mobile Addiction के लक्षण | Social Media Addiction HINDI",
+   "channel": "ThyDoc Health",
+   "durationSec": 460,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "i8IlvIi8DaM",
+   "title": "How to Stop Overthinking: Focus on What You Can Control | Dr. Andrew Huberman & Raj Shamani",
+   "channel": "Huberman Protocols",
+   "durationSec": 262,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "i0_xPq_xJz0",
+   "title": "How to stop overthinking | Overthinking ka ilaj | silence your mind | dr ali mufti psychiatrist",
+   "channel": "Psychiatry By Dr Ali Mufti",
+   "durationSec": 671,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "i02qVGl_K-g",
+   "title": "गुस्से से छुटकारा पाने के 3 बेहतरीन उपाय | Mental Health | Motivational Speech | Anger Control",
+   "channel": "The Yoga Institute Hindi",
+   "durationSec": 323,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "hx1S761Osaw",
+   "title": "गुस्सा तुरंत शांत करना हो तो ये करे | how to control anger | anger management | Dr Prashant Gohil",
+   "channel": "Dr Prashant Gohil - Psychiatrist",
+   "durationSec": 379,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "huRhvRYCG8I",
+   "title": "HOW TO QUICKLY GET OUT OF A RUT | recovering from burnout | regaining motivation",
+   "channel": "alessya farrugia",
+   "durationSec": 872,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "hpfcMXTj_Ao",
+   "title": "❥ stop overthinking subliminal ~ 𝙡𝙞𝙨𝙩𝙚𝙣 𝙤𝙣𝙘𝙚 // 𝐏𝐎𝐖𝐄𝐑𝐅𝐔𝐋 𝐀𝐅𝐅𝐈𝐑𝐌𝐀𝐓𝐈𝐎𝐍𝐒",
+   "channel": "lucid subs",
+   "durationSec": 61,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "hYK6Y9kkPrg",
+   "title": "This is How You Can Counteract Negative Thoughts (Morning Routine)",
+   "channel": "HealthyGamerGG",
+   "durationSec": 986,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "hHFEL63eyCo",
+   "title": "Vagus Nerve Reset Meditation | Somatic Practice for Deep Nervous System Renewal",
+   "channel": "Wendy Jones | Guided Meditations",
+   "durationSec": 973,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "hEpBWippEZY",
+   "title": "How To Get Out Of A Study Slump (and WIN) | Dr Anuj Pachhel",
+   "channel": "Dr. Anuj Pachhel",
+   "durationSec": 939,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "h2SjnJPoVh4",
+   "title": "Anxiety Meditation in Hindi l Anxiety ke Liye Meditation l Dr Kashika Jain",
+   "channel": "KJ Talks",
+   "durationSec": 796,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "h14s4hJsuqY",
+   "title": "गुस्सा बहुत आता है, कैसे करें गुस्से को Control ?",
+   "channel": "Yog Guru Deepak Sharma",
+   "durationSec": 61,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "gyfmW27ph7U",
+   "title": "Psychologist explains Behavioural Activation for Depression in 60 seconds",
+   "channel": "Dr Danielle Crane",
+   "durationSec": 60,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "gujzizCVxh4",
+   "title": "Box Breathing Explained - Why Is Box Breathing So Effective? - Benefits of Box Breathing Technique",
+   "channel": "BE Light TT",
+   "durationSec": 328,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "guJYIp1JY5M",
+   "title": "CBT Self Help for Generalised Anxiety Disorder & Worry",
+   "channel": "getselfhelp",
+   "durationSec": 256,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "gpZxbK7VpOU",
+   "title": "Mind to Mind - Deborah: Self compassion",
+   "channel": "Scottish Government",
+   "durationSec": 147,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "glzFZUHAi6I",
+   "title": "90% छात्र बर्बाद हो रहे हैं! Mobile Addiction से बाहर कैसे आएं? | Suman Suryavanshi",
+   "channel": "Ocean Gurukuls – Suman Mam",
+   "durationSec": 875,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "gkcBZzRA25g",
+   "title": "4 7 8 Breathing Exercise | 5 Minutes | Technique With Counter Timer | Paced Breathing Exercise | DBT",
+   "channel": "Sandstone Care",
+   "durationSec": 322,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ga-MniJxQz8",
+   "title": "Overcome Depression & Anxiety - Motivational Video - World Mental Health Day",
+   "channel": "Fearless Soul",
+   "durationSec": 422,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "gVtaA8u4SFs",
+   "title": "5 Minute Vagus Nerve Reset | Stop Anxiety Fast",
+   "channel": "Breathe With Sandy",
+   "durationSec": 582,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "gREGkp3jTJY",
+   "title": "Gussa Kaise Control Karein? | Breath Counting Trick for Anger Management",
+   "channel": "Apka Apna Vikaas",
+   "durationSec": 82,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "gJICWxli4tY",
+   "title": "GETTING OUT OF A SLUMP🧺 || how to get back into a routine",
+   "channel": "lay luv",
+   "durationSec": 793,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "g-BY9w2IoFc",
+   "title": "How to Stop Overthinking - Everyone Knows It, But Most Apply It Wrong",
+   "channel": "Apex Psychology",
+   "durationSec": 990,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "fyI9yjN3DZc",
+   "title": "N.L.P Technique To Break Any Addiction or Bad Habits",
+   "channel": "Saurabh Gandhi",
+   "durationSec": 61,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "fngvFJTiey0",
+   "title": "How to Stop Worrying About Sleep (Tips for Sleep Anxiety)",
+   "channel": "Doc Arvind Bhateja (Doc AB)",
+   "durationSec": 67,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "fcXxk8UBFk4",
+   "title": "Mobile Addiction से परेशान हूँ - कैसे छोड़ू || Shri Hit Premanand Govind Sharan Ji Maharaj",
+   "channel": "Sadhan Path",
+   "durationSec": 927,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "fYoh4KZmZQM",
+   "title": "बुरी आदत को कैसे छोड़ें ? Buri Aadat Ko Kaise Chhode ? Asang Dev Ji Maharaj | Sukhad Satsang",
+   "channel": "Sukhad Bhajan",
+   "durationSec": 772,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "fJg-M0Qu0Ac",
+   "title": "how to get out of a reading slump (and stop doomscrolling)",
+   "channel": "kaylee",
+   "durationSec": 1110,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "fJVmb1c6qZc",
+   "title": "How To Stop Overthinking And Calm Your Mind - Stoic Philosophy",
+   "channel": "INSPIRED MIND",
+   "durationSec": 283,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "f8KyPUp2Lxc",
+   "title": "The Power of Doing: How Behavioral Activation Improves Your Mental Health",
+   "channel": "Dr. Liv",
+   "durationSec": 189,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "f7NyUZWQZ4o",
+   "title": "Reset your nervous system in less than 60 seconds with ASMR Reiki#reiki",
+   "channel": "Reiki Fairy",
+   "durationSec": 88,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ekKG8h8XakI",
+   "title": "Reset Your Nervous System in 5 Minutes",
+   "channel": "Breathe With Sandy",
+   "durationSec": 526,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "eXcHMDSEk0c",
+   "title": "Why Your Nervous System Won't Regulate (until you do this)",
+   "channel": "Maggie Sterling",
+   "durationSec": 465,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "eLuZg8cKYq4",
+   "title": "How to overcome depression using the Bible",
+   "channel": "Johnny Chang",
+   "durationSec": 83,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "eAK14VoY7C0",
+   "title": "How to deal with Depression and Anxiety? By Sandeep Maheshwari I Hindi",
+   "channel": "Sandeep Maheshwari",
+   "durationSec": 1190,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "e6-_t4cG8yw",
+   "title": "Screentime और Mobile Phone Addiction को कम करने के लिए अपनाएं ये तरीके | (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "durationSec": 325,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "e34RLRquy_g",
+   "title": "Soles of the Feet | Self-Compassion Practice Guided by Dr. Kristin Neff",
+   "channel": "Dr. Kristin Neff",
+   "durationSec": 235,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "dycydzo0rqM",
+   "title": "बुरी आदतें कैसे छोड़ें और अच्छी आदतें कैसे बनाएं | Change Habits, Change Life | Socialpedia7",
+   "channel": "LifePathshala",
+   "durationSec": 117,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "da_rucdkSM4",
+   "title": "How to Get Rid of Bad Habits - [HINDI] - बुरी आदतों से कैसे छुटकारा पाएं",
+   "channel": "Om Swami",
+   "durationSec": 666,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "dXjUEA570aE",
+   "title": "How to Control your Anger & Tolerate theirs?: Part 1: Subtitles English: BK Shivani",
+   "channel": "BKShivani",
+   "durationSec": 1109,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "dMIz3Y_cTBo",
+   "title": "Can you do this?",
+   "channel": "Nevern | Psychologist",
+   "durationSec": 101,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "dIyZkpF8XlU",
+   "title": "Gussa Ane Par Har Insan Ye Gunah Karta Hai ? // Gussa Control Kaise Kare Mufti Salman Azhari",
+   "channel": "Sunniyat Network",
+   "durationSec": 528,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "d96akWDnx0w",
+   "title": "OVERCOME DEPRESSION - Powerful Motivational Speech Video (Featuring Dr. Jessica Houston)",
+   "channel": "Motiversity",
+   "durationSec": 584,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "d4LOztikXAY",
+   "title": "गुस्सा पी जाईये ! Gusse par Control karna sekhe | A M Qasmi",
+   "channel": "AMislamiczone",
+   "durationSec": 177,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
    "addedAt": "2026-12-08",
    "active": true,
    "vertical": true
@@ -50,6 +2750,4581 @@
    "vertical": true
   },
   {
+   "id": "cs9ckUeINlA",
+   "title": "Box Breathing…The 1 Habit That Will Change Your Life! Dr. Mandell",
+   "channel": "motivationaldoc",
+   "durationSec": 270,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "cnJnqDs-3Yo",
+   "title": "Aaj Se Har Buri Aadat Chhoot Jayegi | Krishna Wisdom in Hindi",
+   "channel": "Dhyanantra",
+   "durationSec": 1081,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "cjQgTVWgvF4",
+   "title": "Decode: Smartphone आपको बूढ़ा बना रहा है? | Sudhir Chaudhary | Phone Addiction | Screen Time | Reels",
+   "channel": "DD News",
+   "durationSec": 486,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "chfn56MtFOc",
+   "title": "5 Signs Depression Is Killing Your Motivation",
+   "channel": "Psych2Go",
+   "durationSec": 265,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "c_gqTkwiGys",
+   "title": "6 Ways To Cope With High Functioning Depression",
+   "channel": "Psych2Go",
+   "durationSec": 277,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "cYxGwIx90HE",
+   "title": "GIVE UP! The SURPRISING First Step in Overcoming Depression",
+   "channel": "Dr. Rami Nader",
+   "durationSec": 885,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "cY56wnMkCQc",
+   "title": "Reset the vagus nerve at home, easy and fast!",
+   "channel": "Bodhi Traditional Chinese Medicine and Acupuncture",
+   "durationSec": 60,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "cOOd-wlMMRg",
+   "title": "Square Breathing – Guided",
+   "channel": "UAB Student Affairs",
+   "durationSec": 189,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "cN8OuCKD6IA",
+   "title": "Fastest Method to Remove Phone Addiction 🤯| मोबाइल की लत?| Practical Solutions|",
+   "channel": "ExpHub - Prashant Kirad",
+   "durationSec": 959,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "c753Zw9Wloc",
+   "title": "Guided Box Breathing with Theta-Waves To Wind-Down",
+   "channel": "Kitaro Waga",
+   "durationSec": 416,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "c4HJ6gWtvIs",
+   "title": "बहुत घबराहट होती है?",
+   "channel": "Anubhav Jain",
+   "durationSec": 1021,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "blwV6rnvDk8",
+   "title": "Depression: Understanding Intense Moods and Getting Treatment | Stanford",
+   "channel": "Stanford Center for Health Education",
+   "durationSec": 474,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "b_wu3fLTPGo",
+   "title": "फोन और Reels की लत कैसे छोड़ें? Brain Rot का पूरा Solution | Rahul Sinha",
+   "channel": "Rahul Sinha",
+   "durationSec": 611,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "b_jy3Hy0QHM",
+   "title": "how to quickly get out of a slump *this will motivate you* 💫 aesthetic + productive vlog",
+   "channel": "Rebecca Jay",
+   "durationSec": 636,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "bV2qrykQF1U",
+   "title": "Anxiety / घबराहट से बचने का उपाय | Arogyadev | Yogachary Rajeev | Corporate Yoga Expert",
+   "channel": "Arogyadev",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "bTTyG2rEo7M",
+   "title": "How I Ended Phone Distractions In My Life | Stop Phone Addiction Right Now | Gaurav Kaushal",
+   "channel": "Gaurav Kaushal",
+   "durationSec": 1134,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "bLIzWXX1FnM",
+   "title": "Stop Mobile Addiction (अभी के अभी) | Fix The Root Cause",
+   "channel": "Saurabh Gandhi",
+   "durationSec": 646,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "bJIdtIRbGMI",
+   "title": "Getting out of a slump (full vid on other app)",
+   "channel": "Maya Kate",
+   "durationSec": 181,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "bChYIjlc1tA",
+   "title": "Anxiety Kya Hai Aur Iska Ilaj Kya hai? | Dr. Waseem",
+   "channel": "Dr Waseem",
+   "durationSec": 776,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "bBrJ6nodBPY",
+   "title": "A guided meditation to calm your mind & nervous system",
+   "channel": "Saka Essentials ",
+   "durationSec": 753,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "b9mX6wpjGoQ",
+   "title": "Stress और Anxiety से मुक्ति के 3 तरीके | Acharya Prashant | Satya Jano",
+   "channel": "सत्य जानो - Satya Jano",
+   "durationSec": 809,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "aaR0Gk1F7vo",
+   "title": "DAMAGE CONTROL AFTER DEPRESSION: cleaning my depression apartment🧼",
+   "channel": "rated ramos",
+   "durationSec": 103,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "a_KspPaXwmA",
+   "title": "Getting Out of a Reading Slump...(it worked)",
+   "channel": "Haley Pham",
+   "durationSec": 1133,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "aXebd1jm-Uc",
+   "title": "Anxiety जीवन मे कभी ना होगी Powerful Seed तकनीक बस इतना सा कर लो",
+   "channel": "DrKtv",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "aPYmZOhJF5Q",
+   "title": "Guided Box Breathing - 5 Minute Meditation (4-4-4-4)",
+   "channel": "Feeling Healing",
+   "durationSec": 326,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "aOTuZZSamGk",
+   "title": "how to *actually* get out of a slump & get your spark back",
+   "channel": "Sarah Jolie",
+   "durationSec": 913,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "aNXKjGFUlMs",
+   "title": "take a deep breath",
+   "channel": "Calm",
+   "durationSec": 180,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "aLRW4H2WHVc",
+   "title": "Can't Stop Overthinking? Here's How to Calm Your Mind! 🧠 | Soban Attari Shorts",
+   "channel": "Soban Attari Shorts",
+   "durationSec": 383,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "a95Grg_F15Q",
+   "title": "Anxiety को Permanant मिटाने का ये तरीका हैं",
+   "channel": "DrKtv",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "_re6AX3Mi4s",
+   "title": "Lift Depression With These 3 Prescriptions- Without-Pills | Susan Heitler | TEDxWilmington",
+   "channel": "TEDx Talks",
+   "durationSec": 961,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "_kxUjdbtfH0",
+   "title": "getting out of a *SAD* slump: finding motivation (again), prioritizing self care, & life chats",
+   "channel": "mikayla mags",
+   "durationSec": 1011,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "_Vus92sNoCg",
+   "title": "CBT for Anxiety: How To Stop Worrying",
+   "channel": "Self-Help Toons",
+   "durationSec": 264,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "_VaexyZSHuA",
+   "title": "How to Help Someone with Depression - What Actually Helped Me!",
+   "channel": "Scott Ste Marie",
+   "durationSec": 433,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "_OsvaMAH2Fw",
+   "title": "How To Pull Yourself Out Of A Bad Mood - Tim Ferriss",
+   "channel": "Chris Williamson",
+   "durationSec": 520,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "_ICREZm9CtE",
+   "title": "BEFORE YOU OVERTHINK, WATCH THIS (2026)",
+   "channel": "Prince Ea",
+   "durationSec": 253,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "_A0udZPwHxs",
+   "title": "5 Minute Breathing Technique To Reduce Stress & Anxiety",
+   "channel": "Mike Maher | TAKE A DEEP BREATH",
+   "durationSec": 391,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Zy006WE5oiQ",
+   "title": "What is anxiety? How anxiety disorder can be cured | خیالات پرکیسےقابوپایاجائے",
+   "channel": "Dr Waseem",
+   "durationSec": 483,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ZwMlHkWKDwM",
+   "title": "Depressive and Bipolar Disorders: Crash Course Psychology",
+   "channel": "CrashCourse",
+   "durationSec": 600,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ZouU3BYLjNM",
+   "title": "How To Break Mobile Phone Addiction: Soban Attari - Reduce Screen Time",
+   "channel": "Soban Attari",
+   "durationSec": 480,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ZcYoma31I-U",
+   "title": "how to get out of a slump: tips to find motivation & get your life back together",
+   "channel": "LenaLifts",
+   "durationSec": 871,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ZKiQsPqIUvQ",
+   "title": "छोटी छोटी बातों पर बड़ी बीमारी होने का डर Health Anxiety को 100% जड़ से मिटाने का सबसे सही तरीका",
+   "channel": "DrKtv",
+   "durationSec": 1147,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ZDP5XKUfI1g",
+   "title": "How I Cope With Depression and OCD: Gemma’s story | Being Gail Porter | BBC Scotland",
+   "channel": "BBC Scotland",
+   "durationSec": 263,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ZCVm4RD4fRw",
+   "title": "How to Control Anger? | Gussa Control Kaise Kare? | Krishna Wisdom for Peace & Self Control",
+   "channel": "Krishyukti_19",
+   "durationSec": 1097,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Z67zzuY6DFw",
+   "title": "बच्चों की मोबाइल की लत कैसे छुड़ाएं? | Mobile Addiction in Kids | Parenting Tips | Jeena Sikho HiiMS",
+   "channel": "HIIMS",
+   "durationSec": 117,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Z5cj8T1XWrU",
+   "title": "DEPRESSION MOTIVATION - Fight Depression and NEVER Give Up!",
+   "channel": "Scott Ste Marie",
+   "durationSec": 609,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Z2k3T3lNiVQ",
+   "title": "Why You Catastrophize and How To Stop It",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 670,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Z0U84S4CCD8",
+   "title": "How to Control Anger | Gussa kaise control kare | Gussa karna kam kaise kare | Psychology",
+   "channel": "Neeraj Joshi Talks",
+   "durationSec": 429,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "YxzP1U5ZUvY",
+   "title": "How to Deal with Anxiety and Start Living a Happy Life | Jesse GIUNTA RAFEH | TEDxSouthLakeTahoe",
+   "channel": "TEDx Talks",
+   "durationSec": 1012,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Yl8y6tfCdQg",
+   "title": "Brandon's Trick For Getting Out Of A Slump In Pool",
+   "channel": "BrandonBilliardGuy",
+   "durationSec": 138,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "YcTSWvr60M0",
+   "title": "Reels और Shorts में समय नहीं जाएगा. Practical Tips to Stop Scrolling.",
+   "channel": "Hum Jeetenge",
+   "durationSec": 587,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "YUJJ_-7cQl0",
+   "title": "EP 100 - How To Stop Overthinking !",
+   "channel": "Shimon Davis",
+   "durationSec": 799,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "YMOuB8JNyjY",
+   "title": "My Nervous System Started Healing When I Did Nothing",
+   "channel": "Maryl De Milo | The Art Of Spiritual Formation",
+   "durationSec": 1014,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "YJXS7YbeItA",
+   "title": "GETTING OUT OF A SLUMP *being productive and getting things done*",
+   "channel": "ava rae",
+   "durationSec": 538,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Y9A5wuTtblw",
+   "title": "Daily Routine To Fight Off Depression",
+   "channel": "Psych2Go",
+   "durationSec": 623,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Y7ZBwe6xj9Q",
+   "title": "How To Stop Overthinking And Take Action",
+   "channel": "Leon Hendrix",
+   "durationSec": 961,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "XvoTgs-kJPc",
+   "title": "बुरी से बुरी आदत कैसे छोड़े | how to break bad habits",
+   "channel": "Yogi Varunanand",
+   "durationSec": 577,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "XghbyzfXelQ",
+   "title": "how to get out of a slump (with God)",
+   "channel": "camille elise",
+   "durationSec": 825,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "XWIJmGlosDs",
+   "title": "how to calm your nervous system before bed (for $0)",
+   "channel": "art of anna",
+   "durationSec": 683,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "XH2tF8oB3cw",
+   "title": "Case study clinical example: First session with a client with symptoms of social anxiety (CBT model)",
+   "channel": "Dr Judith Johnson",
+   "durationSec": 722,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "X7ZOQIVUmyQ",
+   "title": "How to cope with long winter nights and seasonal depression | BBC News",
+   "channel": "BBC News",
+   "durationSec": 303,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "X6nS2u3UwtM",
+   "title": "क्रोध पर कैसे काबू पाएँ? || आचार्य प्रशांत (2018)",
+   "channel": "आचार्य प्रशान्त - Acharya Prashant",
+   "durationSec": 625,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "WxMvmbc9fFs",
+   "title": "PART 1: GUIDED BREATHING for ANXIETY & CALM | Box Breathing Technique | DissociaDID",
+   "channel": "DissociaDID",
+   "durationSec": 316,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "WeI9HWK4Xl8",
+   "title": "Self-help for depression 2: Behavioural Activation",
+   "channel": "Magnus Nordmo",
+   "durationSec": 518,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "WWloIAQpMcQ",
+   "title": "How to cope with anxiety | Olivia Remes | TEDxUHasselt",
+   "channel": "TEDx Talks",
+   "durationSec": 916,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "WVP6J0znbP0",
+   "title": "Get Rid Of Anxiety & Stress With This Miraculous Leaf!",
+   "channel": "Healthy Hamesha",
+   "durationSec": 428,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "WMHn0ZiEzOM",
+   "title": "4 Ways to Overcome Social Anxiety",
+   "channel": "Saurabh Gandhi",
+   "durationSec": 510,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "WIbLmmcdLFs",
+   "title": "How to Change your Life in 21 Days Challenge (🧠 Change HABITS)",
+   "channel": "CoolMitra",
+   "durationSec": 840,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "W3hMmZQAdhw",
+   "title": "CBT for Social Anxiety Disorder: Using downward arrow and thought challenging techniques",
+   "channel": "Dr Judith Johnson",
+   "durationSec": 564,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Vzcg2r98p7g",
+   "title": "How to Clean and Declutter When You're Depressed and Unmotivated (Cleaning with Depression)",
+   "channel": "Nena Lavonne, Psy.M.",
+   "durationSec": 424,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "VfvFE4rKn3c",
+   "title": "Minor Depression versus Major Depression - How To Tell The Difference",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 664,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "VWnpHvclLfg",
+   "title": "Box Breathing Exercise | 4 breaths per min | TAKE A DEEP BREATH",
+   "channel": "Mike Maher | TAKE A DEEP BREATH",
+   "durationSec": 381,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "VUjiXcfKBn8",
+   "title": "10 Minute Guided Breathing Meditation",
+   "channel": "Great Meditation",
+   "durationSec": 616,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "VR3yNAh7ynk",
+   "title": "Coping Skills to Manage Depression and Anxiety",
+   "channel": "Soaring Families Counseling",
+   "durationSec": 416,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "VQL15uSAeRU",
+   "title": "5 Simple Steps to Stop Overthinking | Buddhism In English",
+   "channel": "Buddhism",
+   "durationSec": 522,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "V6hZ8NRwO7U",
+   "title": "The Anxiety/Depression Diet: This Will Help",
+   "channel": "KenDBerryMD",
+   "durationSec": 375,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "V-NreUJgoJs",
+   "title": "Gussa Control Kaise Kare? | श्री कृष्ण ने बताया गुस्से का असली कारण |",
+   "channel": "Vedantara",
+   "durationSec": 1144,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "UsnJvYq-2BM",
+   "title": "Stress और Anxiety कैसे खतम करे? (in Hindi)",
+   "channel": "Tata 1mg",
+   "durationSec": 382,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "UsK8L3VA3VU",
+   "title": "10 min Yoga for Depression & Low Energy | Gentle, Uplifting Practice",
+   "channel": "SarahBethYoga",
+   "durationSec": 738,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "UeM8hKSNQIk",
+   "title": "This 15-Minute Story Helped Me Stop Overthinking | A Story About Finding Peace | Wali Tales",
+   "channel": "Wali Tales",
+   "durationSec": 912,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "UWTzVuXQ6-k",
+   "title": "Overthinking 4: Social Anxiety: \"Why Did I Say That?!\"",
+   "channel": "Therapy in a Nutshell",
+   "durationSec": 686,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "UTqMi7f9Ls8",
+   "title": "ये वीडियो आपकी बुरी 😈 आदतों को छुड़वा देगा | By SKT | Shashish Kumar Tiwari",
+   "channel": "SKT Official: Business & Motivation",
+   "durationSec": 571,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "UT572CCueIs",
+   "title": "6 Steps to Get UNSTUCK From DEPRESSION: Depression Skills 4",
+   "channel": "Dr. Rami Nader",
+   "durationSec": 943,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "URVhXA8qlRM",
+   "title": "How To Stop Overthinking? 3 Simple & Effective Ways To Stop Too Much Thinking- Dr.P.Sivakumar -Tamil",
+   "channel": "Dr.Siva's Hale & Healthy",
+   "durationSec": 520,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "UK3evBQkeEU",
+   "title": "Buteyko Breathing - Breathe Light, Slow & Deep | Guided Exercise for Anxiety & Brain Fog",
+   "channel": "Neil Tranter | The Buteyko Method",
+   "durationSec": 556,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "UC6HUrneIWI",
+   "title": "Box Breathing | The Breathing Exercise Used By Navy SEALs",
+   "channel": "GrowthMindset",
+   "durationSec": 301,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Tq7iFu2my7s",
+   "title": "locking in after a slump 📎 | college week in my life",
+   "channel": "chloe bote",
+   "durationSec": 694,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "TmU624VOYmw",
+   "title": "इस योग आसन से दूर होगी Stress , Anxiety, insomnia की बीमारी | Yoga for Stress | Acharya Manish ji",
+   "channel": "Acharya Manish Ji",
+   "durationSec": 89,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "TfBz7_oIe1Y",
+   "title": "How Can I Overcome My Anxiety & Fear?: Part 1: Subtitles English: BK Shivani",
+   "channel": "BKShivani",
+   "durationSec": 999,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "TeXiJxX3mbY",
+   "title": "YouTube Addiction | How I Overcome Phone Addiction 🔥 | मोबाइल की लत",
+   "channel": "Manisha Marwaha",
+   "durationSec": 808,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "TZ98bi5OvYw",
+   "title": "Getting Out of A Rut | Tips from a PhD in Psychology",
+   "channel": "Slice of Light",
+   "durationSec": 838,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "TH9dQJQmuls",
+   "title": "How To Get Out Of A Mental Rut - Dr K HealthyGamer",
+   "channel": "Chris Williamson",
+   "durationSec": 796,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Sxddnugwu-8",
+   "title": "Yoga For Depression - Yoga With Adriene",
+   "channel": "Yoga With Adriene",
+   "durationSec": 945,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Slb7u9RRrbY",
+   "title": "मोबाइल की लत | Mobile phone addiction | Powerful Motivational Video Mobile ki lat ko kaise dur kare",
+   "channel": "Aditya Kumar",
+   "durationSec": 253,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Si9AxvwQ_Jo",
+   "title": "जीवन को बर्बाद कर देने वाली आदतों को ख़त्म करने का तरीका HOW TO OVERCOME ADDICTIONS & BAD HABITS?",
+   "channel": "Anubhav Jain",
+   "durationSec": 774,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "SLzkjsNyhwI",
+   "title": "how to stop overthinking | Choose yourself",
+   "channel": "Profound Pondering",
+   "durationSec": 989,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "SApOxZ7BMwE",
+   "title": "The Hidden Weapon Against Depression: Behavioral Activation Explained",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 499,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "S5GI5AyjYJI",
+   "title": "Anxiety को ठीक करने का सबसे तेज तरीका,सुबह उठने पर क्या करे,क्या खाए, Exercises,ध्यान,full day Work",
+   "channel": "DrKtv",
+   "durationSec": 912,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "RzL9rP-SFNE",
+   "title": "अंतर्मन से नकारात्मक कचरा बाहर करने का ताकतवर तरीका",
+   "channel": "DrKtv",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Rt08wzTYKHg",
+   "title": "4-4-4-4 Breathing Exercise | Box Breathing for Calm and Focus",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 305,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "RsOwK_zN8qI",
+   "title": "Reducing Avoidance with Cognitive Behavior Therapy (CBT) for Anxiety",
+   "channel": "The Recovery Village Drug and Alcohol Rehab",
+   "durationSec": 357,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "RZz7I5OPqDQ",
+   "title": "HIDDEN: What it feels like to have severe depression",
+   "channel": "Dr Liz O'Riordan",
+   "durationSec": 116,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "RT1Iu58BHqU",
+   "title": "How play can heal your nervous system | Jessica Maguire BHSci, MPhysio | TEDxByronBayWomen",
+   "channel": "TEDx Talks",
+   "durationSec": 808,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "RA22fQIwYs0",
+   "title": "Mobile Addiction ko Chorne ke 10 Tareqe | मोबाईल की लत छोड़ने के 10 आसान तरीके | A M Qasmi",
+   "channel": "AMislamiczone",
+   "durationSec": 1076,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "R4BqL6ZUXtc",
+   "title": "One Incredible Breathing Exercise for Instant Relief of Pain & Stress",
+   "channel": "Will Harlow – Over-Fifties Specialist Physio",
+   "durationSec": 384,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "QVc5gCjnpI8",
+   "title": "(No Ads) 10-Minute Nervous System Meditation : Feel Calm & Safe Again",
+   "channel": "Dr Alex Howard",
+   "durationSec": 606,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "QT2KNvzovHM",
+   "title": "Jordan Peterson: Advice For People With Depression",
+   "channel": "Motivation Madness",
+   "durationSec": 698,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "QRRrrdde1T0",
+   "title": "What Do You Need to Hear Right Now? Finding Comfort Within Yourself",
+   "channel": "Dr. Kristin Neff",
+   "durationSec": 120,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Q4UG3PMSk6k",
+   "title": "BOX BREATHING Technique | Feel Calm",
+   "channel": "Thriver: The Mental Fitness Gym",
+   "durationSec": 181,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Q2lpAru7bfE",
+   "title": "बुद्ध से सीखे,अपनी बुरी आदतो को कैसे छोडे?How to be addiction free?",
+   "channel": "Happiness is my Intention",
+   "durationSec": 292,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Pzci4D5PHlk",
+   "title": "SUPERCHARGE Activity Scheduling (CBT Clinical Tip)",
+   "channel": "ChristinePadesky",
+   "durationSec": 541,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "PrwO9VPW_y4",
+   "title": "1 मिनट में गुस्सा खत्म कैसे करें? | Anger Control Tips in Hindi",
+   "channel": "Spotlight with Pawan Kamboj",
+   "durationSec": 72,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "PqG0zzqJfAI",
+   "title": "गुस्सा ख़त्म करने के सटीक तरीके | AMAZING TIPS TO KILL YOUR ANGER | ANGER MANAGEMENT BY ANUBHAV JAIN",
+   "channel": "Anubhav Jain",
+   "durationSec": 773,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Pfbnc-u8Ta4",
+   "title": "How to control your ANGER? By Sandeep Maheshwari",
+   "channel": "Sandeep Maheshwari",
+   "durationSec": 766,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Pcd-mAto1BY",
+   "title": "How to Study with Depression | Depressed Student Motivation",
+   "channel": "Ana Mascara",
+   "durationSec": 560,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "PYDDoBpNLCw",
+   "title": "GHABRAHAT ka Ilaj Without Medicine | Natural Anxiety Relief Tips & Deep Breathing",
+   "channel": "Psychiatry By Dr Ali Mufti",
+   "durationSec": 663,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "PK4oBTkSB6I",
+   "title": "Stop Phone Addiction (आज ही) | How to Stop Phone Addiction | 5 Easy Tricks (Hindi)",
+   "channel": "Rewirs",
+   "durationSec": 334,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "PJgtBchQhIs",
+   "title": "Anxiety Kya Hoti Hai In Urdu - Anxiety Symptoms Treatment - Bechain Kyun Hoti Hai - Anxiety Ka Ilaj",
+   "channel": "oladoc - Find The Best Doctors",
+   "durationSec": 416,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "P3XexOehjPE",
+   "title": "किसी भी बुरी आदत को छोड़ने का सबसे आसान तरीका !!#premanand",
+   "channel": "RADHE RASHMAY ",
+   "durationSec": 61,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "OyzwbJ9jM4I",
+   "title": "The link between ADHD and low self esteem",
+   "channel": "HealthyGamerGG",
+   "durationSec": 63,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Oy3nyOdhplY",
+   "title": "OVERTHINKING STOPS NOW (Watch This Video)",
+   "channel": "Prince Ea",
+   "durationSec": 963,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Ou8rtY_vLtA",
+   "title": "How to Stop Overthinking 🤔 | Paul McKenna Official",
+   "channel": "Paul McKenna",
+   "durationSec": 163,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Opt2Wf-okNs",
+   "title": "अपने गुस्से को कैसे करे कंट्रोल || Khan Sir Motivational video",
+   "channel": "@Khan Sir Patna",
+   "durationSec": 134,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "OozIFgfw_Bo",
+   "title": "🫁 5 Min - Nervous System Reset - A Relaxing Breathwork Practice",
+   "channel": "Movement & Mindfulness with Emma",
+   "durationSec": 291,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "OoAjKD0YgM8",
+   "title": "Stop Mobile Addiction 😢",
+   "channel": "Muzaffar Ruhani",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "OM0Xv0eVGtY",
+   "title": "ADHD and Motivation",
+   "channel": "How to ADHD",
+   "durationSec": 426,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "OIQoIYgAAog",
+   "title": "Buri aadato ko bandish lagane ka amal | Buri aadat chudane ka amal",
+   "channel": "Roohani Ustad",
+   "durationSec": 368,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "O5EtmP9GPK0",
+   "title": "Learning How to Get Out of a Reading Slump",
+   "channel": "Atticus Fina",
+   "durationSec": 623,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "O1dxNCiU92U",
+   "title": "Behavioural Activation (Part 1)",
+   "channel": "University of Derby",
+   "durationSec": 586,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "NrXwo49ALVU",
+   "title": "WILLPOWER & Depression: How to get & stay motivated! | Kati Morton",
+   "channel": "Kati Morton",
+   "durationSec": 262,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Narxii_LIhI",
+   "title": "Health Anxiety vs Ghabrahat | Illness Anxiety Relief Tips Explained",
+   "channel": "Psychiatry By Dr Ali Mufti",
+   "durationSec": 499,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "NZMPqtqlMK0",
+   "title": "10 Tiny Habits To Heal a Hyper Sensitive Nervous System",
+   "channel": "Maggie Sterling",
+   "durationSec": 793,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "N9YT6Q-k-kc",
+   "title": "IBS AND ANXIETY || क्या है संबंध सही जानकारी व पूर्ण इलाज ? || Dr Kumar Education Clinic",
+   "channel": "Dr Kumar Education Clinic",
+   "durationSec": 608,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "N1MMEXe64-8",
+   "title": "getting out of a slump | productive days, finding balance, locking in, + healthy habits",
+   "channel": "sebastian pacheco",
+   "durationSec": 721,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "MxXEvjLGxcI",
+   "title": "Guided Meditation for Self Compassion and Emotional Healing: Cherish yourself",
+   "channel": "The Honest Guys - Meditations - Relaxation",
+   "durationSec": 997,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "MwkbSlrSp_E",
+   "title": "Low Mood - Things You Can Do",
+   "channel": "Every Mind Matters",
+   "durationSec": 245,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "MsK5mQemBgY",
+   "title": "Anxiety, Depression Fear 21 दिन के बाद नहीं रहेगा | Life Happiness Program | Dr.Rupesh Patel ||",
+   "channel": "Alpha Mind Healing",
+   "durationSec": 414,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Mq8SpE93tzQ",
+   "title": "गुस्से को कंट्रोल करना सीखो | Osho Hindi Motivation | क्रोध पर काबू पाने का सबसे आसान तरीका",
+   "channel": "Flashback with naseem",
+   "durationSec": 144,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Mf3OfR3St8o",
+   "title": "How to STOP OVERTHINKING? Just Do This (Biblical Truth)",
+   "channel": "BibleFix",
+   "durationSec": 254,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "MOkip7IamH0",
+   "title": "Living with Bipolar Disorder: Signs, Symptoms & Everyday Life",
+   "channel": "Sprouts",
+   "durationSec": 303,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "MOiaSc38ZeI",
+   "title": "Coping With Depression",
+   "channel": "Veterans Health Administration",
+   "durationSec": 289,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "M8ZZadV9ilo",
+   "title": "What To Do If You're In A Rut - Jocko Willink",
+   "channel": "Jocko Podcast",
+   "durationSec": 493,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "M2-5WJTyhXQ",
+   "title": "HOW TO GET OUT OF A SLUMP 💌 motivation to get your life back on track",
+   "channel": "Sophie DiLoreto",
+   "durationSec": 985,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "M1O_MjMRkPg",
+   "title": "How to do laundry when you're depressed | KC Davis | TEDxMileHigh",
+   "channel": "TEDx Talks",
+   "durationSec": 772,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "LwUyeKUred8",
+   "title": "5 Minute Box Breathing Exercise to Release Stress",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 301,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "LjseVLM-86k",
+   "title": "Nervousness, नींद न आना, Anxiety, Stress और बेचैनी कैसे दूर करें? | Tips & Diet For Stress & Tension",
+   "channel": "Healthy Hamesha",
+   "durationSec": 1045,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "LgbLGowKhG4",
+   "title": "Box Breathing Technique and Exercise | 1 Minute | Use For Meditation, Anxiety, Or Sleep | 4 4 4 4",
+   "channel": "Sandstone Care",
+   "durationSec": 66,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "LMS3K8_5KFA",
+   "title": "Daily Breathwork Routine for improving Focus and Calmness",
+   "channel": "Dr Sid Warrier",
+   "durationSec": 314,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "LImKFC9RMbQ",
+   "title": "Gussa Kaise Control Kare Real story By Mufti Tariq Masood bayan",
+   "channel": "DEENI VIDEOS MTM",
+   "durationSec": 150,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "LCbkGDILd9s",
+   "title": "How to Control Mood Swings Naturally | Yogic & Emotional Healing Tips | Dr Hansaji",
+   "channel": "The Yoga Institute",
+   "durationSec": 583,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "LAC4Te3b73o",
+   "title": "Getting rid of mobile: | urdu | | Prof Dr Javed Iqbal |",
+   "channel": "Professor Dr Javed Iqbal",
+   "durationSec": 262,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "L6TV9QrHh80",
+   "title": "Master stress with Navy Seals' secret: The 4-4-4-4 box breathing technique",
+   "channel": "Kevin Pho, MD",
+   "durationSec": 60,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "L4zFpKpdub8",
+   "title": "Explaining Worry Postponement (CBT Clinical Demonstration)",
+   "channel": "Centre for Clinical Interventions",
+   "durationSec": 1051,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Kx50AxZSqTc",
+   "title": "Gussa ! Control karne ke 5 Tips | गुस्से को काबू में करना सीखें | How to Control your Anger",
+   "channel": "AMislamiczone",
+   "durationSec": 541,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "KmyPMZjxvtk",
+   "title": "getting out of a slump🍓🧖🏻‍♀️✨: a week in my life getting back on track!",
+   "channel": "Vanessa Faga",
+   "durationSec": 944,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "KhEEVIrBeYk",
+   "title": "बच्चों को Phone से कैसे दूर रखें? Social Media Addiction in Kids | @ParikshitJobanputra",
+   "channel": "Parikshit Jobanputra",
+   "durationSec": 62,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "K_vPI2FK3SQ",
+   "title": "Anxiety and Depression: Ways to cope and overcome",
+   "channel": "WPTV News - FL Palm Beaches and Treasure Coast",
+   "durationSec": 291,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "KD0rrJwIJas",
+   "title": "2 Vital CBT Techniques For Depression",
+   "channel": "Mark Tyrrell",
+   "durationSec": 1076,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "K7iE23Nqg58",
+   "title": "SMARTPHONE ADDICTION",
+   "channel": "Anubhav Jain",
+   "durationSec": 541,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "K5AF1KVLZ_E",
+   "title": "Mark Divine: How Box Breathing Can Transform Your Life",
+   "channel": "John \"Gucci\" Foley",
+   "durationSec": 201,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Jxxi9R9uPZs",
+   "title": "किसी भी बुरी आदत को कैसे छोड़े ? ।। AVADH OJHA SIR.",
+   "channel": "Motivation line",
+   "durationSec": 709,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "JrizVmwnZkM",
+   "title": "गुस्सा बहुत आता है, कैसे करे गुस्से को Control ? | India TV Yoga | Swami Ramdev Yoga Tips",
+   "channel": "IndiaTV Yoga",
+   "durationSec": 344,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "JiltntIRQGA",
+   "title": "CBT Self Help for Depression",
+   "channel": "getselfhelp",
+   "durationSec": 279,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "JbN1aXvyAlM",
+   "title": "ANXIETY को जड़ से मिटाने के 3 आसान तरीके",
+   "channel": "DrKtv",
+   "durationSec": 1055,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "JPQ0UBlI_QM",
+   "title": "How to Stop Overthinking and Rumination (6 Practical Tools)",
+   "channel": "Your Anxiety Toolkit",
+   "durationSec": 1001,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "JKUFWK6iSsw",
+   "title": "Case study clinical example: CBT first session, client with symptoms of depression (Gabriella)",
+   "channel": "Dr Judith Johnson",
+   "durationSec": 821,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "JJfYqWSAMCg",
+   "title": "4:6 Breathing Technique To Lower Your Heart Rate & Calm Down",
+   "channel": "Mike Maher | TAKE A DEEP BREATH",
+   "durationSec": 517,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "J5s8G_b9uEI",
+   "title": "Surprising Benefits of BOX BREATHING Nobody Knows About",
+   "channel": "Dr David Jockers",
+   "durationSec": 344,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "J3dxSURUw2o",
+   "title": "Whenever you feel angry, just listen to this story!!",
+   "channel": "Sandeep Maheshwari",
+   "durationSec": 254,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Izy1TgMe-tI",
+   "title": "Learning to Live with Clinical Depression | Angelica Galluzzo | TEDxWesternU",
+   "channel": "TEDx Talks",
+   "durationSec": 857,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Ii53BtHLnGk",
+   "title": "This Is How Depression Feels",
+   "channel": "Psych2Go",
+   "durationSec": 333,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "IdUrixeWbis",
+   "title": "(No Ads) 5 Minute Guided Meditation To Reset Your Nervous System",
+   "channel": "Dr Alex Howard",
+   "durationSec": 328,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "I_j1wMoSxjg",
+   "title": "Taraji P. Henson on Living with Depression and Anxiety | Body Stories | SELF",
+   "channel": "SELF",
+   "durationSec": 459,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "IDPDEKtd2yM",
+   "title": "\"I'm Fine\" - Learning To Live With Depression | Jake Tyler | TEDxBrighton",
+   "channel": "TEDx Talks",
+   "durationSec": 965,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "IBCgiowmh0s",
+   "title": "Anxiety & overthinking Ko Dur Kare - Subconscious Mind Ki Power Se",
+   "channel": "Naagru Vikaas",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "I77hh5I69gA",
+   "title": "Daily Pranayama under 15-Minutes | Breathing Exercises & Yoga | Saurabh Bothra",
+   "channel": "Saurabh Bothra",
+   "durationSec": 809,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "I-SFdhVwrVA",
+   "title": "Five Minute Mindful Breathing",
+   "channel": "Epworth HealthCare",
+   "durationSec": 301,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "I-7kfy1q-kw",
+   "title": "How to Stop Overthinking | Sadhguru Answers | Shemaroo Spiritual Life",
+   "channel": "Shemaroo Spiritual Life",
+   "durationSec": 617,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "HoAokUmWRPo",
+   "title": "20 साल पुरानी Anxiety डिप्रेशन भी हमेशा के लिए ठीक होगा बस इतना कर लो जीवन आनंद से भर जायेगा",
+   "channel": "DrKtv",
+   "durationSec": 642,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Hg4NBaRLrHI",
+   "title": "The Habit Hack 😎",
+   "channel": "Him-eesh Madaan",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "HZSBFDJ8GY4",
+   "title": "Easy Vagus Nerve exercise for Trauma & Calming Your Nervous System",
+   "channel": "Calm with Kyle",
+   "durationSec": 551,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "HXLQLy1c2tU",
+   "title": "5 ONE-MINUTE Habits to Beat DEPRESSION",
+   "channel": "Doctor Ali Mattu",
+   "durationSec": 593,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "HMrBBv7ku_w",
+   "title": "Facing Difficult Emotions with Compassion",
+   "channel": "Dr. Kristin Neff",
+   "durationSec": 145,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "HBVACtJCN3M",
+   "title": "CBT Technique: Behavioral Activation",
+   "channel": "Therapist Aid",
+   "durationSec": 258,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "H6O0xX8jj1E",
+   "title": "Mindfulness in Motion: 4-7-8 breathing for anxiety | Ohio State Medical Center",
+   "channel": "Ohio State Wexner Medical Center",
+   "durationSec": 352,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Glz_582MtMA",
+   "title": "10 तरीके तुम्हारे दिमाग से गुस्सा, चिड़चिड़ापन, FRUSTRATION निकाल कर फ़ेंक देंगे | COOL हो जाओगे| ANGER",
+   "channel": "Anubhav Jain",
+   "durationSec": 481,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Gh6oUiq_UAM",
+   "title": "📱मोबाइल का अत्यधिक उपयोग छोड़ने के लिए,प्रेमानंद महाराज की उपदेश",
+   "channel": "प्रकृति और योग – Nature & Yoga",
+   "durationSec": 61,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "GZzhk9jEkkI",
+   "title": "Box Breathing and Meditation Technique w/ Mark Divine of SealFit - TechniqueWOD",
+   "channel": "Barbell Shrugged",
+   "durationSec": 968,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "GSgFBKQYx1s",
+   "title": "12 Min Calming Breathwork to Regulate Your Nervous System (432Hz)",
+   "channel": "Breathe With Sandy",
+   "durationSec": 1148,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "GSSjXPOG750",
+   "title": "Box Breathing: The Ultimate Relaxation and Meditation Exercise",
+   "channel": "Parsley Health",
+   "durationSec": 197,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "GJennq9a80M",
+   "title": "Severe PMS? It Might Be PMDD - Doctor Discusses Causes, Symptoms & Treatments",
+   "channel": "Dr Sophie GP",
+   "durationSec": 395,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "GIvsZQaMPWo",
+   "title": "तनाव को दूर भगाएं | Freedom From Stress and Anxiety | Sadhguru Hindi",
+   "channel": "Sadhguru Hindi",
+   "durationSec": 227,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "G9I5Zbb25vg",
+   "title": "How to Quit Bad Habits | Hindi Motivational Video by JeetFix | Life Changing Powerful Motivation",
+   "channel": "JeetFix",
+   "durationSec": 204,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "G25IR0c-Hj8",
+   "title": "Box Breathing for Stress - CHI Health",
+   "channel": "CHI Health",
+   "durationSec": 133,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Fms6rWUF8co",
+   "title": "Phone Addiction कैसे छोड़ें? 📱 मैंने ऐसे की पढ़ाई |",
+   "channel": "Dream Desk By Teena ",
+   "durationSec": 487,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "FVPIw2M9YXM",
+   "title": "Gussa Kyun Aata Hai? | गुस्सा शांत करने की होम्योपैथी दवा",
+   "channel": "Paras Homeopathy ",
+   "durationSec": 62,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "FTne2RR7pG4",
+   "title": "Struggling with Low Mood? This video is for You...",
+   "channel": "Newel of Knowledge ",
+   "durationSec": 411,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "FTclSBqwjcE",
+   "title": "Anger Management! | Spiritual Cardiology | Raja Zia ul Haq | Ep.10",
+   "channel": "Youth Club ",
+   "durationSec": 570,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "FPH5CFSmYEU",
+   "title": "Turn off Anxiety in Your Nervous System: 4 Ways to Turn on the Parasympathetic Response",
+   "channel": "Therapy in a Nutshell",
+   "durationSec": 884,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "FJJazKtH_9I",
+   "title": "Box Breathing Exercise | TAKE A DEEP BREATH | Pranayama Series",
+   "channel": "Mike Maher | TAKE A DEEP BREATH",
+   "durationSec": 376,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "FF8gpsffwh0",
+   "title": "3 Ways ADHD Makes You Think About Yourself",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 399,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "FCRphBSvlh4",
+   "title": "Mobile Addiction in Kids: बच्चों की मोबाइल की लत का क्या करें? |Parenting Tips | Expert Advice Hindi",
+   "channel": "Zee News",
+   "durationSec": 118,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "FCD2m2PM0w0",
+   "title": "Calm Your Nervous System: A Guided Vagus Nerve Exercise",
+   "channel": "Calm with Kyle",
+   "durationSec": 1057,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "F5l6LIINkgI",
+   "title": "Box Breathing Exercise | TAKE A DEEP BREATH",
+   "channel": "Mike Maher | TAKE A DEEP BREATH",
+   "durationSec": 350,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "F28MGLlpP90",
+   "title": "15 Minute Deep Breathing Exercise | City of Hope",
+   "channel": "City of Hope",
+   "durationSec": 837,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "EnpeQ5gVSng",
+   "title": "गुस्सा शांत करने का तरीका | How to Control ANGER? Best Hindi Motivational Speech to CALM your ANGER",
+   "channel": "JeetFix",
+   "durationSec": 812,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Ef4o78fxe7Q",
+   "title": "मोबाइल की लत | Mobile phone addiction by Deepak Daiya part-2",
+   "channel": "Deepak Daiya",
+   "durationSec": 288,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "EeeBsxAjBgE",
+   "title": "बुरी आदतें कैसे छोड़ें? || आचार्य प्रशांत (2020)",
+   "channel": "आचार्य प्रशान्त - Acharya Prashant",
+   "durationSec": 224,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "EOe5yu87v44",
+   "title": "How to destroy phone addiction and become highly productive",
+   "channel": "Gangsta Perspectives",
+   "durationSec": 899,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "E6Im__hq8Cc",
+   "title": "10 Tips to Help Manage Low Mood | A Doctor's Guide",
+   "channel": "Doctor O'Donovan",
+   "durationSec": 354,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "E5Igt-xGrZk",
+   "title": "गुस्सा तुम्हें बर्बाद कर रहा है... इसे कंट्रोल करना सीखो | Shree Krishna Speaks",
+   "channel": "Tattvira",
+   "durationSec": 881,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Dg-1dt0t_CE",
+   "title": "Low self-esteem | Talking about mental health - Episode 3",
+   "channel": "Mind, the mental health charity",
+   "durationSec": 197,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "DbDoBzGY3vo",
+   "title": "Breathing Exercises with Guided Meditation | 5 Minutes | TAKE A DEEP BREATH",
+   "channel": "Mike Maher | TAKE A DEEP BREATH",
+   "durationSec": 361,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "DFVhzT9qbiI",
+   "title": "Cyclothymia: The lesser known mood disorder explained",
+   "channel": "The Ottawa Hospital",
+   "durationSec": 236,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "DA0Pbe1Lz-c",
+   "title": "9 Cognitive Distortions that can Cause Anxiety and Depression",
+   "channel": "Mind Known",
+   "durationSec": 331,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "D9qXx_SPOgY",
+   "title": "How To Be Compassionate With Yourself | Why Self-Compassion is the Ultimate Game Changer",
+   "channel": "Charlotte Morabito",
+   "durationSec": 672,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "D8rtbQcywh8",
+   "title": "Mobile Addiction Se Kaise Bache 🤯 | Distraction |Distraction Harsh Reality | Rajwant Sir Motivation",
+   "channel": "PW Disciple",
+   "durationSec": 281,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "D1QKYLcvoU8",
+   "title": "Behavioural Activation Part I (CBT Clinical Demonstration)",
+   "channel": "Centre for Clinical Interventions",
+   "durationSec": 783,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "CwlQxXQga_k",
+   "title": "Mobile तबाह कर देगा 😳 Guidance by Avadh Ojha Sir",
+   "channel": "द्युति Dyuti",
+   "durationSec": 425,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "CpDnwZWJq0U",
+   "title": "Increasing Motivation to Overcome Depression",
+   "channel": "Soaring Families Counseling",
+   "durationSec": 272,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Cg-gUYeXt6I",
+   "title": "Phone ki लत kaise छोड़े 🤯 | 4 Tips For Mobile Addiction 🔥 | Mobile की लत बर्बाद कर देगी 😱",
+   "channel": "iExam",
+   "durationSec": 311,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "CRSvNTiGQYQ",
+   "title": "Parents Alert! Mobile Addiction in Kids & Brain Development Risk | Dr Rohit Gupta",
+   "channel": "Dr. (Prof.) Rohit Gupta ",
+   "durationSec": 89,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "CKAnjZsHTzo",
+   "title": "How to Stop Overthinking in a Relationship",
+   "channel": "Choosing Therapy",
+   "durationSec": 329,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "BwT6bVYQUfU",
+   "title": "गुस्से को काबू करने के 3 गोल्डन तरीके/ 3 golden tips to control your anger in Hindi",
+   "channel": "Dr Praveen Tripathi Psychiatry",
+   "durationSec": 321,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "BTJAjx-AGAo",
+   "title": "How to reset a hypersensitive nervous system",
+   "channel": "Maggie Sterling",
+   "durationSec": 1036,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "BRXenN6Kp8o",
+   "title": "11 Tips To Help With Depression in School",
+   "channel": "Psych2Go",
+   "durationSec": 274,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "BQDvq9byFGc",
+   "title": "Alcohol पीने के बाद Hangover और Anxiety यानी Hangxiety हो तो ऐसे डील करें|Sehat 1067",
+   "channel": "The Lallantop",
+   "durationSec": 637,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "BP1mfyPE34U",
+   "title": "OSHO: क्रोध का त्याग Krodh Ka Tyag",
+   "channel": "OSHO Hindi",
+   "durationSec": 837,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "BNhnfVtbc4k",
+   "title": "Reels Addiction | Mobile Addiction Ek Cancer Se Khatarnak Bimari | Munawar Zama",
+   "channel": "Munawar Zama",
+   "durationSec": 74,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "BCJ3XRJ9OsQ",
+   "title": "Mobile addiction in Kids",
+   "channel": "GYRUS SULCUS",
+   "durationSec": 177,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "BBMtbnMVv5A",
+   "title": "The Secret To A Calm Nervous System (even if nothing has worked)",
+   "channel": "Maggie Sterling",
+   "durationSec": 506,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "BAR08BMELAk",
+   "title": "Treatment for Depression | Child Mind Institute",
+   "channel": "Child Mind Institute",
+   "durationSec": 624,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "B6p_bLl9T0w",
+   "title": "Gandi Aadate Kaise Chhore | How to Quit Bad Habits | Super Hindi Motivational Speech Video",
+   "channel": "JeetFix",
+   "durationSec": 208,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "AwBwPs46TJk",
+   "title": "5 Vagus Nerve Hacks That Work | Nervous System Regulation",
+   "channel": "Dr. Jon Saunders",
+   "durationSec": 383,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "AsDlYnJnohQ",
+   "title": "Rewire Your Brain for Safety | Somatic Meditation for Trauma Healing",
+   "channel": "Wendy Jones | Guided Meditations",
+   "durationSec": 1011,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ApccemGnh78",
+   "title": "How to Get Out of a Despairing Mood",
+   "channel": "The School of Life",
+   "durationSec": 286,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Ad02nwUJ6Tw",
+   "title": "Social Anxiety kya h in Hindi| Fear of expressing in people | Symptoms and Treatment 2021",
+   "channel": "Dr Neha Mehta",
+   "durationSec": 712,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "AKcMj0vV8wY",
+   "title": "#shorts चिंता का कहर रात में ही क्यों?",
+   "channel": "My Expert Doctor Hindi",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "A7tfP1WH3_I",
+   "title": "General Self-Compassion Break | Mindful Practice for Emotional Support Guided by Dr. Kristin Neff",
+   "channel": "Dr. Kristin Neff",
+   "durationSec": 326,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "A6mwQTtH4KI",
+   "title": "Gussa kaise control kare | gussa control karne ka tarika Dr Chanchal Pal | anger management in hindi",
+   "channel": "Dr Chanchal Pal",
+   "durationSec": 932,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "9rAnds_DQac",
+   "title": "how to actually GET OUT OF A SLUMP ( from an anxious girly ) *this will motivate you!!*",
+   "channel": "saeshell",
+   "durationSec": 1129,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "9nhHSY6VOoA",
+   "title": "Box Breathing to Calm Palpitations and Anxiety - Try It with Me",
+   "channel": "The Heart Doctor",
+   "durationSec": 275,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "9QlFcn2y2jk",
+   "title": "GETTING OUT OF A SLUMP | tips for finding motivation, creating healthy habits + workout w/ me",
+   "channel": "nairee kiana",
+   "durationSec": 771,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "9Fp9AW57tYg",
+   "title": "478 Breathing Exercise 10 Minutes",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 601,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8ws-EIvzrls",
+   "title": "Beginner 4-7-8 Breathing Exercise | 10 Minutes Relaxation with Calming Pace | Anxiety Reduction",
+   "channel": "Hands-On Meditation",
+   "durationSec": 645,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8whLySnh8fY",
+   "title": "How To Get Out Of A Gym Slump",
+   "channel": "Mind Pump Show",
+   "durationSec": 672,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8vN08IuParo",
+   "title": "15x More Nasal Nitric Oxide with Humming (Brahmari Pranayama)",
+   "channel": "Mike Maher | TAKE A DEEP BREATH",
+   "durationSec": 547,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8gGq2vKARgA",
+   "title": "3 Techniques to Instantly Calm Your Nervous System (When You're Spiraling)",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 634,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8XmF4GYBUyA",
+   "title": "How to stop overthinking and self doubt",
+   "channel": "Mr No Plan A",
+   "durationSec": 419,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8TTABLdGCKI",
+   "title": "5-Minute Stress Buster | BOX BREATHING Exercises That Work | Saurabh Bothra",
+   "channel": "Saurabh Bothra",
+   "durationSec": 393,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "88un3cZJM2g",
+   "title": "How To Stop Catastrophising: CBT Cognitive Distortions",
+   "channel": "Teresa Lewis | Lewis Psychology",
+   "durationSec": 413,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "859TCiFeKZ8",
+   "title": "My Experience With Depression & How I Overcome It",
+   "channel": "Psych2Go",
+   "durationSec": 524,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8-uMPruTUWc",
+   "title": "Low mood? Depression? A doctor's guide for help and next steps.",
+   "channel": "Dr Sophie GP",
+   "durationSec": 624,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "7gV-4zKjWL8",
+   "title": "Vagus nerve exercise to reduce cortisol.",
+   "channel": "Zacturnerofficial",
+   "durationSec": 89,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "7Tk0TCOQ8tE",
+   "title": "How To STOP OVERTHINKING | Marisa Peer",
+   "channel": "Marisa Peer",
+   "durationSec": 1010,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "7PKnDFp--uY",
+   "title": "गुस्सा कंट्रोल कैसे करे, क्रोध शांत करने के उपाय |",
+   "channel": "KARMFAL",
+   "durationSec": 85,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "7LD8iC4NqXM",
+   "title": "Case study clinical example CBT: First session with a client with symptoms of depression (CBT model)",
+   "channel": "Dr Judith Johnson",
+   "durationSec": 835,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "7Ep5mKuRmAA",
+   "title": "Belly breathing exercise: Calming the body and mind",
+   "channel": "Indiana University School of Medicine",
+   "durationSec": 525,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "7CBfCW67xT8",
+   "title": "How mindfulness changes the emotional life of our brains | Richard J. Davidson | TEDxSanFrancisco",
+   "channel": "TEDx Talks",
+   "durationSec": 1073,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "6voSD3tJ6WE",
+   "title": "How To Get Motivated To Clean When Depressed",
+   "channel": "Live On Purpose TV",
+   "durationSec": 646,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "6q_4CuRhBmU",
+   "title": "3 Simple Tips for Working with Depression",
+   "channel": "Scott Ste Marie",
+   "durationSec": 460,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "6Xou5wVEfls",
+   "title": "Balancing Your Nervous System",
+   "channel": "Dr Joe Dispenza",
+   "durationSec": 224,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "6WVVnyx1FCM",
+   "title": "मोबाइल की लत आपको बर्बाद कर रही हैं जानिए कैसे | बचने का तरीका",
+   "channel": "success tips",
+   "durationSec": 132,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "6JDCCR2UGN0",
+   "title": "How To Stop Child Phone Addiction, Psychiatrist Dr. Samir Parikh Tips In Hindi | Boldsky",
+   "channel": "Boldsky",
+   "durationSec": 149,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "6A0UEv8J2uI",
+   "title": "Self-help for depression 8: Common challenges and FAQ",
+   "channel": "Magnus Nordmo",
+   "durationSec": 573,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "66gH1xmXkzI",
+   "title": "गुस्से पर कैसे काबू पाए | How To Control Anger | Krishna Vani | Krishna Motivational Speech",
+   "channel": "Smile Mantra",
+   "durationSec": 90,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "60pZwCCm46c",
+   "title": "#shorts तनाव के शरीरिक लक्षण",
+   "channel": "My Expert Doctor Hindi",
+   "durationSec": 61,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "5ojP4wQPrtw",
+   "title": "How To Get Out Of A Slump in Rainbow Six Siege",
+   "channel": "Athieno",
+   "durationSec": 964,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5jdM1D6DlEo",
+   "title": "10-min Box Breathing Pranayama Practice - Lucas Rockwood",
+   "channel": "YOGABODY",
+   "durationSec": 670,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5dhlLuqm5qU",
+   "title": "Tools for Practicing Self-Compassion",
+   "channel": "Kripalu",
+   "durationSec": 95,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5d8ypvnCvFU",
+   "title": "How Smart Phone is Changing your Brain ? | Him eesh Madaan",
+   "channel": "Him-eesh Madaan",
+   "durationSec": 812,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5XSVcWekIXY",
+   "title": "How to Reset Your Vagus Nerve...This Will Change Your Life! Dr. Mandell",
+   "channel": "motivationaldoc",
+   "durationSec": 320,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5NaGm0R7gLA",
+   "title": "Reversing the Vicious Cycle of Depression (CBT Clinical Demonstration)",
+   "channel": "Centre for Clinical Interventions",
+   "durationSec": 465,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5HWHLGnUkKw",
+   "title": "Your *YEAR* series ep.11 | get *out* of a slump w me & building discipline",
+   "channel": " Taliyah Joelle ",
+   "durationSec": 1134,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5E3gdpt-_n0",
+   "title": "Gussa Kaise Control Kare 🥺❤️",
+   "channel": "Mustafai Raheel ",
+   "durationSec": 104,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "56qmbIzE3qo",
+   "title": "Mental Health Break",
+   "channel": "Yoga With Adriene",
+   "durationSec": 585,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "56kjjj28K4Y",
+   "title": "Anxiety,Stress & Depression ये लिए प्राणायाम",
+   "channel": "HUMYOG",
+   "durationSec": 90,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "4vxWJUx32Rw",
+   "title": "Be So Calm It Makes People Nervous",
+   "channel": "Leila Hormozi",
+   "durationSec": 852,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "4iC3ol5zFww",
+   "title": "Dr Chris Talks About Depression And Low Self Esteem | This Morning",
+   "channel": "This Morning",
+   "durationSec": 125,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "4S2bTZEP1-s",
+   "title": "कैसे पाये अपनी बुरी आदतों से छुटकारा || buri aadat se kaise bache @DishaOnlineClasses By Sanjay Sir",
+   "channel": "Sanjay sir ka ladla",
+   "durationSec": 922,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3xtuNoWn_-4",
+   "title": "Getting Out Of A Softball Hitting Slump",
+   "channel": "Natasha Watley",
+   "durationSec": 152,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3vh3ezAAr7o",
+   "title": "Mobile में समय बर्बाद करने की आदत से बाहर नहीं निकल पा रहा हूँ ! Bhajan Marg",
+   "channel": "Bhajan Marg",
+   "durationSec": 713,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3r1vz2ML-HI",
+   "title": "Can You Fully Recover From Depression?",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 540,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3gSlCoGqT5k",
+   "title": "Advanced Box Breath: 7-7-7-7",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 589,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3VANmpJqdZI",
+   "title": "How to Quit/Leave bad Habits | THE YOGIC WAY | Anurag Rishi | Break/Stop bad Habits",
+   "channel": "ANURAG RISHI",
+   "durationSec": 913,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3FeJ2A5CaUE",
+   "title": "5 \"Real Action Plan\" To Overcome Your Social Media Addiction | Aditya Raj Kashyap | In Hindi",
+   "channel": "Aditya Raj Kashyap",
+   "durationSec": 1049,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3FbBhGCdsSE",
+   "title": "how to get out of a slump🌷habits you NEED that will change your life🤍",
+   "channel": "Gigi MW",
+   "durationSec": 912,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "39VOfSLDgfg",
+   "title": "The Three Best Herbs To Fight Depression",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 571,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "33Wb76Kq8a8",
+   "title": "What is Behavioral Activation? Does is Help With Depression",
+   "channel": "Practical Psychiatry with Dr. Q",
+   "durationSec": 487,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "2tIiB5Mx-uI",
+   "title": "How People Become Depressed",
+   "channel": "HealthyGamerGG",
+   "durationSec": 61,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "2NZDp0E-HFc",
+   "title": "WHEN YOU FEEL LIKE QUITTING - Best Inspiring Speech on Mental Health",
+   "channel": "Motiversity",
+   "durationSec": 673,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "2HojLhKlJto",
+   "title": "A Neuroscientist Explains How Breathing Impacts the Brain",
+   "channel": "Headspace",
+   "durationSec": 296,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "2FriSddUY84",
+   "title": "Square Breathing Exercise",
+   "channel": "Black Dog Institute",
+   "durationSec": 121,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "291DojaVPTg",
+   "title": "How to Calm a Highly Sensitive Nervous System",
+   "channel": "Pain Free You",
+   "durationSec": 566,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "27UjxV4yBTc",
+   "title": "गुस्से से परेशान? तो यह देखें (Anger Management tips) | Sadhguru Hindi",
+   "channel": "Sadhguru Hindi",
+   "durationSec": 269,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "1Vbo6flw5Wg",
+   "title": "सर प्लीज़ मेरी गन्दी आदत छुड़ा दो 🥲| Bad Habits⚠️",
+   "channel": "PW Emotion",
+   "durationSec": 205,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "1I9ADpXbD6c",
+   "title": "FIGHT DEPRESSION - Powerful Study Motivation [2018] (MUST WATCH!!)",
+   "channel": "Motivation2Study",
+   "durationSec": 903,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "1DanJ1ktn4c",
+   "title": "My Journey Beating Depression, Anxiety, and Low Self Esteem",
+   "channel": "Seconds Out Fight Store",
+   "durationSec": 1108,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "1BfsW3JKSOI",
+   "title": "Meditation For Balancing The Nervous System",
+   "channel": "Yoga With Adriene",
+   "durationSec": 702,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "0QurGdRhteA",
+   "title": "100% गुस्सा शांत होगा इस उपाय से Ft Bhawna Upadhyay",
+   "channel": "Motivation K Marg",
+   "durationSec": 61,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "0FzsE5SGyy4",
+   "title": "vlog | how i get out of a slump, tips that work, feeling overwhelmed, workouts, working & more!",
+   "channel": "Annika",
+   "durationSec": 1191,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "0Co-8ZcN7CY",
+   "title": "What Helped Through Depression",
+   "channel": "vlogbrothers",
+   "durationSec": 254,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "07bfU8NRdqc",
+   "title": "Box Breathing Exercise for Anxiety and Singers",
+   "channel": "Dots Singing",
+   "durationSec": 188,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "-ib_ShVXLnE",
+   "title": "मन बार-बार छोड़ी हुई आदतों की ओर ले जाता है, बहुत परेशान हो जाता हूँ, क्या करूँ ? Bhajan Marg",
+   "channel": "Bhajan Marg",
+   "durationSec": 527,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "-U7tEDXMmfc",
+   "title": "अधिक गुस्सा करने वाले लोग जरूर सुनें। ये वीडियो सुनकर 100% छोड़ दोगे गुस्सा करना।अनिरुद्धाचार्य जी",
+   "channel": "Aniruddhacharya ji",
+   "durationSec": 821,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "-LBCDlTcTxg",
+   "title": "10 Simpler Self Care Tips for Depression",
+   "channel": "Psych2Go",
+   "durationSec": 314,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
    "id": "-HVzuQU59Zg",
    "title": "What’s Survival Mode?",
    "channel": "TherapyToThePoint",
@@ -61,6 +7336,51 @@
    "path": "both",
    "minAge": 13,
    "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "-GXfLY4-d8w",
+   "title": "YOU ARE STRONG - Inspiring Speech On Depression & Mental Health",
+   "channel": "MulliganBrothers",
+   "durationSec": 653,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "-4HvHhXllUY",
+   "title": "Regulate your nervous system",
+   "channel": "The Real Sahana",
+   "durationSec": 61,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "-1FDRvncN0U",
+   "title": "GETTING OUT OF A SLUMP IVY LEAGUE EDITION (the vid cut out)",
+   "channel": "Ava Infante",
+   "durationSec": 61,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
    "addedAt": "2026-12-08",
    "active": true,
    "vertical": true
