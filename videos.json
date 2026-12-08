@@ -2,6 +2,70 @@
  "version": 1,
  "videos": [
   {
+   "id": "xuUaA3eAhas",
+   "title": "The laughter exercise that can lower your cortisol",
+   "channel": "Jesse Katches",
+   "durationSec": 107,
+   "tags": [
+    "anxiety",
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "lYBUMiwNjkM",
+   "title": "9 Hard Truths That Are the Keys to Your Freedom!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 96,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "d4EtyTsi0lI",
+   "title": "The Most Powerful Thing for Improving Your Brain!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 86,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "-HVzuQU59Zg",
+   "title": "What’s Survival Mode?",
+   "channel": "TherapyToThePoint",
+   "durationSec": 72,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-08",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "tct36hZM6hQ",
    "title": "Mirtazapine 7.5 mg tablet. Mirtazapine mouth dissolving tablets 15 mg. Mirtaz 7.5 mg. Mirtaz 15 mg.",
    "channel": "Dr. Mayank Agrawal",
