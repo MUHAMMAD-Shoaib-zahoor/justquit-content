@@ -2,6 +2,244 @@
  "version": 1,
  "videos": [
   {
+   "id": "xVfMQT_l9tk",
+   "title": "Psychology Method to Stop Toxic Family Drama!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 146,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "xEY83uNlTZQ",
+   "title": "Passive Suicidal Ideation (Reuploaded)",
+   "channel": "Psych2Go",
+   "durationSec": 313,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "qA5GNDeTAdA",
+   "title": "Psychology Trick To Stop Looping Thoughts!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 137,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "mPhY54V83uA",
+   "title": "Columbus, I’m looking forward to seeing you at my show Wednesday night!",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 63,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "l6qQxa1oTOk",
+   "title": "How To Make 2027 Your Biggest Comeback?",
+   "channel": "Dr. Yokesh Arul",
+   "durationSec": 80,
+   "tags": [
+    "alcohol",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "jg72Zk_9FYY",
+   "title": "Where are all the neurodivergent people in Ohio?!",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 67,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ZHuaqzDB-uc",
+   "title": "Naltrexone hydrochloride 50 mg in hindi. Naltima 50 mg uses in Hindi.",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 483,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Sv_L7NYTJAg",
+   "title": "Stress Regulation and Children",
+   "channel": "HealthyGamerGG",
+   "durationSec": 107,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "SDAgGHUKRoY",
+   "title": "How to stop Overthinking by Psychologist Ayush Chandra",
+   "channel": "Psychology Delhi | OCD TREATMENT",
+   "durationSec": 106,
+   "tags": [
+    "masturbation",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Nq2UAI8Abjg",
+   "title": "The Hidden ADHD Struggle Behind Perfect Report Cards",
+   "channel": "AmenClinics",
+   "durationSec": 68,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "KPfGIan_1ps",
+   "title": "Lemborexant tablet uses in hindi. Dayvigo 5 mg hindi. Dayvigo 10 mg hindi.",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 272,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "GfElIZG5qhw",
+   "title": "Anger के 3 छुपे हुए कारण",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 95,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "7oyOtXFlXBo",
+   "title": "Slow Your Heart Rate 4-4-8 Breathing",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 593,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "4dXNg4Hd-Js",
+   "title": "Neuroscience Method to Stop Negative Thinking!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 146,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "1FTlvc1zqew",
+   "title": "Silent Treatment, Ghosting, Shutting Down, or No Contact? How to Tell the Difference",
+   "channel": "TherapyToThePoint",
+   "durationSec": 95,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-09",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "zq07gbFLCAs",
    "title": "Guided Box Breathing - 5 Minute Meditation (5-5-5-5)",
    "channel": "Feeling Healing",
@@ -34792,7 +35030,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -59656,7 +59894,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
