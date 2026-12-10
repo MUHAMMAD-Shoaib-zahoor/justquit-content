@@ -2,6 +2,180 @@
  "version": 1,
  "videos": [
   {
+   "id": "qvpaMQSGExs",
+   "title": "Creative Trance",
+   "channel": "Jesse Katches",
+   "durationSec": 108,
+   "tags": [
+    "anxiety",
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-10",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "l6Vr0cNbMyw",
+   "title": "How Bipolar Can Be an Advantage in Creative Fields",
+   "channel": "HealthyGamerGG",
+   "durationSec": 106,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-10",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ifoZeN-B_O8",
+   "title": "AI Saved You Time. So Why Are You More Tired?",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 420,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-10",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "gcFual2ZLdQ",
+   "title": "If You Have Social Anxiety, Watch This | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 99,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-10",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Xgk9Awmb968",
+   "title": "The Physical Pain Nobody Talks About in ADHD",
+   "channel": "HealthyGamerGG",
+   "durationSec": 118,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-10",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Kb6dvmJskJg",
+   "title": "Stand Up for Yourself Without Guilt or Conflict — DBT FAST Skills",
+   "channel": "Self-Help Toons",
+   "durationSec": 280,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-10",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "D2-ACbnQLVQ",
+   "title": "What Is Life Like After Quitting Alcohol",
+   "channel": "American Addiction Centers",
+   "durationSec": 148,
+   "tags": [
+    "smoking",
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-10",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "82Z0TDoaRK4",
+   "title": "Is it ADHD, autism, or both? | Experts Answer",
+   "channel": "Understood",
+   "durationSec": 98,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-10",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "2oPtpVkrTm8",
+   "title": "Give Me 18 Minutes and I'll Save You 10 Years of Mistakes",
+   "channel": "Jay Shetty Podcast",
+   "durationSec": 1139,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-10",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "2Y3d1yaQZvE",
+   "title": "Health Anxiety and the Obsession With Rare Diseases (Is This You?)",
+   "channel": "The Anxiety Guy",
+   "durationSec": 628,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-10",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "26_FMGgMzXU",
+   "title": "Calming 3-3-3-3 Breathing Timer (Box Breathing)",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 181,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-10",
+   "active": true,
+   "vertical": false
+  },
+  {
    "id": "xVfMQT_l9tk",
    "title": "Psychology Method to Stop Toxic Family Drama!",
    "channel": "Michael Hunter | Neuroscience ",
@@ -31301,7 +31475,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -49309,7 +49483,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -63165,7 +63339,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -64215,7 +64389,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -112975,7 +113149,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
