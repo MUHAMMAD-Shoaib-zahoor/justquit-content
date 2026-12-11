@@ -2,6 +2,1324 @@
  "version": 1,
  "videos": [
   {
+   "id": "yZAUIXmiNbQ",
+   "title": "6 Signs You're Addicted to Masturbation",
+   "channel": "Psych2Go",
+   "durationSec": 341,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "yQ95TvbzvR4",
+   "title": "Video games ruined my life.",
+   "channel": "chulde",
+   "durationSec": 307,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "yO_vS6uEqdE",
+   "title": "I MADE THEM FIGHT IN A BROWSER GAME...",
+   "channel": "NobodyNamedTy",
+   "durationSec": 614,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "yM2bZMSe1q0",
+   "title": "Alcohol Withdrawal Symptoms, Timeline & Treatment",
+   "channel": "The Recovery Village Drug and Alcohol Rehab",
+   "durationSec": 242,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "x6DUOokXZAo",
+   "title": "What causes dandruff, and how do you get rid of it? - Thomas L. Dawson",
+   "channel": "TED-Ed",
+   "durationSec": 305,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "woh8Jtw9DGI",
+   "title": "Joe Rogan on Cigarette Addiction",
+   "channel": "JRE Clips",
+   "durationSec": 402,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "wNEx5Xbmx4Q",
+   "title": "What is hidradenitis suppurativa?",
+   "channel": "citizensurgeon",
+   "durationSec": 148,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "vma4iis8eTw",
+   "title": "How Magic Mushrooms Could Help Smokers Quit For Good",
+   "channel": "NBC News",
+   "durationSec": 237,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "uZ_jrRWLAaw",
+   "title": "Stop smoking mindfulness technique",
+   "channel": "Belfast Health and Social Care Trust",
+   "durationSec": 570,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tmOVYEd1ut8",
+   "title": "Gaming addiction cases in Singapore up 30%; youths make up 4 in 5 cases",
+   "channel": "CNA",
+   "durationSec": 628,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ptNmRSspubY",
+   "title": "5 Most Addictive Drugs — Why",
+   "channel": "Dr. Rege",
+   "durationSec": 1155,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "pdYvG8WAGnE",
+   "title": "Gastroesophageal reflux disease (GERD) hacks! ￼",
+   "channel": "MedCram - Medical Lectures Explained CLEARLY",
+   "durationSec": 60,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "p-gE4CIcq74",
+   "title": "How To Stop Masturbation Addiction| Every Masturbator Should Watch This | Quit Masturbating Forever",
+   "channel": "Ankur Aghi",
+   "durationSec": 544,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "p-IBTTM8Cqw",
+   "title": "Prepare For Difficult Situations By Coping Ahead",
+   "channel": "Self-Help Toons",
+   "durationSec": 64,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "nrkgnel_62M",
+   "title": "How to Stop Masturbation Addiction | 3 Proven Tips Se Hand Practice Chhode !",
+   "channel": "Dr. Imran Khan",
+   "durationSec": 543,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "nSBMnicechg",
+   "title": "Dad can’t stop son from playing video games😩🤣#funnyshorts",
+   "channel": "EddieM.",
+   "durationSec": 66,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "mgooo2iEmG0",
+   "title": "Rage Quit - Monkey Poo Flinger | Rooster Teeth",
+   "channel": "Rooster Teeth",
+   "durationSec": 489,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mNIJYXju5ow",
+   "title": "Pros And Cons Of Quitting Vaping *Ex Vaper*",
+   "channel": "Addiction Mindset",
+   "durationSec": 1040,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mCjsmRVCSgg",
+   "title": "We Decompiled 95% of Fallout 4 and Put Its Power Armor in New Vegas",
+   "channel": "Momus Digital",
+   "durationSec": 679,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "m7_5GAgraLs",
+   "title": "Alcoholic Neuropathy symptoms in Hindi. Alcoholic neuropathy treatment in Hindi.",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 95,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "j60_zKaZu2k",
+   "title": "What If Your Parents Never Change?",
+   "channel": "TherapyToThePoint",
+   "durationSec": 106,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "in9ubCilsT8",
+   "title": "How I Fixed My Terrible Posture - 5 Habits",
+   "channel": "Bryan Johnson",
+   "durationSec": 335,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "id_DIhzLdaU",
+   "title": "4 Practices that Made My Sewing Better in 2026 (They ARE Coming With Me in 2027!!!)",
+   "channel": "Dine in Creativity",
+   "durationSec": 1037,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "iTBKcI79QZ8",
+   "title": "The \"Creep Effect\" Of Weed Addiction (why I quit)",
+   "channel": "Addiction Mindset",
+   "durationSec": 641,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "htSpReb93EE",
+   "title": "What Roblox Is Really Doing to Your Kid's Brain",
+   "channel": "Cam Adair | Game Quitters",
+   "durationSec": 618,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "h8wIEYeqyzo",
+   "title": "Quit Vaping With Zyn: The Safe Solution?",
+   "channel": "Addiction Mindset",
+   "durationSec": 880,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "h6S0N1GFeao",
+   "title": "Why Is This OLD Razer Blade SO EXPENSIVE?",
+   "channel": "Dawid Does Tech Stuff",
+   "durationSec": 773,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "g96z1P3z5yU",
+   "title": "What causes body odor? - Mel Rosenberg",
+   "channel": "TED-Ed",
+   "durationSec": 269,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "g3Ar4v5K880",
+   "title": "Nicotine Affects the Brain. Nicotine Replacement Therapy (NRT) Can Help You Quit Smoking.",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 248,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "g1uKNP6t28Q",
+   "title": "How to Change the Voice in Your Head | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 102,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "extFfQVmRfc",
+   "title": "Buspirone 5 mg tablet in hindi. Buspin 10 mg uses in hindi.",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 264,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "enrxjyNjG64",
+   "title": "Calming 3-4-5 Breathing Technique",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 301,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "eVzM5s9QvUg",
+   "title": "20 years of Impact: Partnership for Health Protection in Georgia and the Region [Audio Description]",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 699,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "dsTwkX1cdCY",
+   "title": "Addiction: Types, Causes, and Solutions (For Teens)",
+   "channel": "Oasis Mental Health Applications-Thrive Compass",
+   "durationSec": 149,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "dAFrf75MN1w",
+   "title": "20 years of Impact: Partnership for Health Protection in Georgia and the Region",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 460,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ceuCosFsfnA",
+   "title": "How I Quit Vaping (started something even worse)",
+   "channel": "Vincent Green",
+   "durationSec": 805,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "aEklf0UtXcY",
+   "title": "11 healthy habits you NEED to EXIT YOUR LAZY ERA 🌱: how to get your life together & be productive!",
+   "channel": "LenaLifts",
+   "durationSec": 881,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "_8KczjbiWYw",
+   "title": "Video Games खेलने की लत | Gaming Addiction In Hindi | Healthyho",
+   "channel": "Healthyho",
+   "durationSec": 565,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Zuz5ImVvGO8",
+   "title": "MARIJUANA WITHDRAWAL TIMELINE what to expect and how to manage it",
+   "channel": "Addiction Mindset",
+   "durationSec": 916,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Zc6qtYaR2Rw",
+   "title": "8 MINUTES OF GAMER RAGE 215",
+   "channel": "47",
+   "durationSec": 499,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "XVJrl6Fajds",
+   "title": "What to do when your ADHD systems stop working",
+   "channel": "Understood",
+   "durationSec": 62,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "XBg6hxGgyS4",
+   "title": "Understanding COPD - Chronic obstructive pulmonary disease cause, pathophysiology and treatment",
+   "channel": "Armando Hasudungan",
+   "durationSec": 424,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "WPevyofLedI",
+   "title": "Ranking 7 Relationship Green Flags",
+   "channel": "TherapyToThePoint",
+   "durationSec": 131,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "WKfKhxP7lP4",
+   "title": "I Quit Video Games After Realizing This",
+   "channel": "Jerome l Transformation Coach",
+   "durationSec": 69,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "W0GpIMNTPYg",
+   "title": "What causes kidney stones? - Arash Shadman",
+   "channel": "TED-Ed",
+   "durationSec": 315,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "VUpmJo-PLe4",
+   "title": "How Childhood Trauma Accelerates Aging",
+   "channel": "HealthyGamerGG",
+   "durationSec": 94,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "V4kSher0lbA",
+   "title": "नींद नहीं आती? यह एक केमिकल बढ़ाइए – Adenosine | बिना दवा गहरी नींद (Psychologist Dr Puri )",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 529,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "TV1Vcb1dIOA",
+   "title": "Is addiction to online gambling a mental health issue? | ANC",
+   "channel": "ABS-CBN News",
+   "durationSec": 669,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "QaiVFZ7luas",
+   "title": "Masturbation छोड़ने के बाद Nightfall क्यों होता है? | Dr. Neha Explains Truth",
+   "channel": "Dr Neha Mehta",
+   "durationSec": 226,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "QEGcfYora2I",
+   "title": "The Top 5 Benefits From Quitting Vaping",
+   "channel": "Andrew Cipriano",
+   "durationSec": 552,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "O_b-uNEmZfQ",
+   "title": "Rage Quit - Crossy Road",
+   "channel": "Achievement Hunter",
+   "durationSec": 684,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "NqtYZJSGeEY",
+   "title": "The Problem With Weed…",
+   "channel": "HealthyGamerGG",
+   "durationSec": 518,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "M8eEQJj_vJc",
+   "title": "Unblocking Your Nose When All Else Fails",
+   "channel": "Dr Sermed Mezher",
+   "durationSec": 60,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "LzJe2H2lpkQ",
+   "title": "Can 1 Vape = 12 Packs of Cigarettes?? Here’s How!",
+   "channel": "Doctor Youn",
+   "durationSec": 63,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Lx2TtK9IrSY",
+   "title": "5 Types of People Who Always Succeed",
+   "channel": "Abhasa - Mental Health",
+   "durationSec": 85,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "KyDo68f7OnM",
+   "title": "🤣Best of Shin Tae-il (Angry Korean Gamer) Crazy Screaming LOL! Epic Freakouts! Funny Rage Quit Memes",
+   "channel": "Sorin-Marian Vornicu",
+   "durationSec": 320,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Kev24DrNeAk",
+   "title": "EACv2 Is Already Causing Big Changes On Linux",
+   "channel": "Brodie Robertson",
+   "durationSec": 1126,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Ka6Z9kRGLK4",
+   "title": "Rage Quit - Hyphen (Demo) | Rooster Teeth",
+   "channel": "Rooster Teeth",
+   "durationSec": 351,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ISM9OeWs7yw",
+   "title": "The real risks of psychedelics, explained by an expert | Dr. Matthew Johnson",
+   "channel": "Big Think",
+   "durationSec": 312,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "I-iH_ec9ib4",
+   "title": "I Forced Myself To Quit Vaping",
+   "channel": "Scoozy",
+   "durationSec": 490,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Hp_POS-xJNQ",
+   "title": "Rage Quit - Gears of War 3 (HORDE Mode) | Rooster Teeth",
+   "channel": "Rooster Teeth",
+   "durationSec": 237,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "HKR3Gidfz1s",
+   "title": "Top 10 Inflammation Triggers And How To Reduce Them",
+   "channel": "Talking With Docs",
+   "durationSec": 1140,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "H-IF-TcNN2c",
+   "title": "Play Video Games to Rebuild Your Attention Span",
+   "channel": "Dom's Gaming Channel",
+   "durationSec": 864,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Ga6p1SMhrR4",
+   "title": "Bouncing to lower my cortisol",
+   "channel": "Jesse Katches",
+   "durationSec": 102,
+   "tags": [
+    "anxiety",
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Ew38wCn2JH4",
+   "title": "What Treatment For Weed Addiction Is Like",
+   "channel": "American Addiction Centers",
+   "durationSec": 60,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ES9moB8-csM",
+   "title": "5 Mantras For Quitting Smoking Weed",
+   "channel": "Addiction Mindset",
+   "durationSec": 523,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ENc3pIfNImo",
+   "title": "The Link Between Trauma and Ageing",
+   "channel": "HealthyGamerGG",
+   "durationSec": 93,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "EE-L09b2mRQ",
+   "title": "Boys with Autism, ADHD Vulnerable to Game Addiction",
+   "channel": "Newsy Science",
+   "durationSec": 75,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "E4z6QFXrErc",
+   "title": "Why you should stop judging your loved ones 💔",
+   "channel": "AmenClinics",
+   "durationSec": 86,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "D59m_25Bosk",
+   "title": "How to Quit Smoking with Varenicline ?",
+   "channel": "Ask Marley Drug",
+   "durationSec": 270,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "CYEXoxrUGcg",
+   "title": "Masturbation Isn't Destroying You (It's Doing Something Worse)",
+   "channel": "Nishkarsh Sharma",
+   "durationSec": 398,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "AtmUnZVJuDg",
+   "title": "A Simple Gratitude Practice to Start Your Day | 4-Minute Meditation",
+   "channel": "Headspace",
+   "durationSec": 240,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "AE0y2HZ4oLM",
+   "title": "हस्थमैथुन को कैसे रोके? ये नियम जान लो !! // Masturbation // Shri Hit Premanand Ji Maharaj",
+   "channel": "Bhajan Aur Tapasya ",
+   "durationSec": 129,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "9E2SdLD3Kpc",
+   "title": "30 Habits That (Quietly) Changed My Life Forever",
+   "channel": "RelentX",
+   "durationSec": 270,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8sxaWrjyoo0",
+   "title": "What to do if you have a Crohn's disease or ulcerative colitis flare | GI Society",
+   "channel": "Gastrointestinal Society",
+   "durationSec": 306,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "84BmiHxcL6c",
+   "title": "Crack Addiction Video",
+   "channel": "Tree House Recovery",
+   "durationSec": 311,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "6ZKZ-GmgpzQ",
+   "title": "Is addiction a choice? | Big Questions with Gabor Maté",
+   "channel": "Penguin Books UK",
+   "durationSec": 764,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5I0GBInxADs",
+   "title": "Rage Quit - Hide the Fart | Rooster Teeth",
+   "channel": "Rooster Teeth",
+   "durationSec": 248,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "4sYhf6qdrTY",
+   "title": "HOW did Zelda Ocarina of Time & Switch 2 do THIS VS GTA 6?!",
+   "channel": "PlayerEssence",
+   "durationSec": 921,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "4gB9XZaiDcQ",
+   "title": "10 tips from experience to help you stop masturbation /How to stop masturbation/Practical tips",
+   "channel": "Nurses lecture room",
+   "durationSec": 792,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "4ZqPi8Q7oII",
+   "title": "Aortic Aneurysm: What Is It and How Is It Treated?",
+   "channel": "Cleveland Clinic",
+   "durationSec": 337,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3j6fD6CaOd4",
+   "title": "Authentic Relationships Through Gaming | Episode 014 Video Game Addiction",
+   "channel": "HealthyGamerGG",
+   "durationSec": 520,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3ZAXH4koqic",
+   "title": "Marvel Rivals Doctor Doom Early Release + FREE MCU Nightcrawler Costume",
+   "channel": "Sadot The Gamer",
+   "durationSec": 336,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "343ORgL3kIc",
+   "title": "Trauma and Addiction: Crash Course Psychology",
+   "channel": "CrashCourse",
+   "durationSec": 651,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "2yoCtTJftWY",
+   "title": "Gaming Addiction And Porn Addiction: How They Affect Your Brain & Health",
+   "channel": "Dr. Trish Leigh",
+   "durationSec": 448,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "0J3-54YW1BQ",
+   "title": "Before the year ends, make amends",
+   "channel": "Jay Shetty Podcast",
+   "durationSec": 91,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "-NJm4TJ2it0",
+   "title": "What happens during a stroke? - Vaibhav Goswami",
+   "channel": "TED-Ed",
+   "durationSec": 300,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-11",
+   "active": true,
+   "vertical": false
+  },
+  {
    "id": "qvpaMQSGExs",
    "title": "Creative Trance",
    "channel": "Jesse Katches",
@@ -252,7 +1570,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-12-09",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -8420,7 +9738,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-12-05",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
