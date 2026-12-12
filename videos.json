@@ -453,6 +453,22 @@
    "vertical": false
   },
   {
+   "id": "pOPbrS3hlR0",
+   "title": "Alcohol blackout in hindi. Memory loss after alcohol consumption.",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 94,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-12",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "o3A24umyTK4",
    "title": "Couples Therapy with Angry Couples Video",
    "channel": "PsychotherapyNet",
@@ -860,6 +876,22 @@
    "addedAt": "2026-12-12",
    "active": true,
    "vertical": true
+  },
+  {
+   "id": "bUR7b9DVKcI",
+   "title": "Duloxetine gastro resistant tablets ip 20 mg in hindi. Duzela 20 tablet uses.",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 329,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-12",
+   "active": true,
+   "vertical": false
   },
   {
    "id": "aUk89lEqPJQ",
@@ -78381,7 +78413,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
