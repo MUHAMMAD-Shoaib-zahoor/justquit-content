@@ -2,6 +2,166 @@
  "version": 1,
  "videos": [
   {
+   "id": "n12o7dL2TAA",
+   "title": "Why Psychopathy Gets Missed In Women (Lucia From GTA6)",
+   "channel": "HealthyGamerGG",
+   "durationSec": 818,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-13",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mzBCEAKzg90",
+   "title": "Can Your Stress Response Override Guilt?",
+   "channel": "HealthyGamerGG",
+   "durationSec": 151,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-13",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "dd053GrKkrc",
+   "title": "10 Brutal Truths About Life, Psychology, and Mental Health",
+   "channel": "TherapyToThePoint",
+   "durationSec": 662,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-13",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "bdBV_3xZZmQ",
+   "title": "ADHD and emotional regulation: Why your emotions feel so big | Experts Answer",
+   "channel": "Understood",
+   "durationSec": 529,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-13",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "YsNOZmtGZIs",
+   "title": "#1 Green Flag You'll Build Wealth in 2027!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 104,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-13",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "IpsWWviLg5k",
+   "title": "OCD treatment is 💯% possible by psychologist Ayush Chandra",
+   "channel": "Psychology Delhi | OCD TREATMENT",
+   "durationSec": 104,
+   "tags": [
+    "masturbation",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-13",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "H232Le8C8bw",
+   "title": "Psychiatrist Reacts To A GTA VI Gambling Addiction",
+   "channel": "HealthyGamerGG",
+   "durationSec": 82,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-13",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "AcVVu3RWGI8",
+   "title": "7 Things a Solid Man Handles Without Being Asked!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 122,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-13",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "3jaehZpd4hQ",
+   "title": "Why ADHD makes your emotions feel so big | Experts Answer",
+   "channel": "Understood",
+   "durationSec": 62,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-13",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "2AL7iWdoK8Y",
+   "title": "Your Next Year Is Going To Be Your Best Yet!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 81,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-13",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "zUC6g1C8L_I",
    "title": "I quit Social Media, & Became Addicted To Youtube",
    "channel": "Eli.G",
