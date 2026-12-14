@@ -2,6 +2,567 @@
  "version": 1,
  "videos": [
   {
+   "id": "zrBBvuT323k",
+   "title": "Therapist Ranks 10 Small Habits for Better Mental Health",
+   "channel": "TherapyToThePoint",
+   "durationSec": 168,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "z4H829LXd3k",
+   "title": "I quit gaming and it improved my life",
+   "channel": "Robbie Unboxed",
+   "durationSec": 556,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "xFutz-iXoqI",
+   "title": "The Biggest Misconceptions About Creatine | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 134,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "vpUCUxamU8A",
+   "title": "Andrew Huberman on Nicotine, Caffeine, and the Biology of Addiction",
+   "channel": "JRE Clips",
+   "durationSec": 1014,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "urlPKbUARew",
+   "title": "10 Ways Masturbation Addiction Could Be Hurting You Without You Realizing",
+   "channel": "Dr. Trish Leigh",
+   "durationSec": 456,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "u-V-9Gn1x24",
+   "title": "Can my lungs heal from vaping?? (QUIT VAPING FACTS)",
+   "channel": "Addiction Mindset",
+   "durationSec": 467,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "pLwz0zjwzjU",
+   "title": "This Free Addiction is Destroying Minds, Marriages & Manhood in India|Dr.Sunil Jindal",
+   "channel": "Jindal Hospital & Fertility Center",
+   "durationSec": 579,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "oy0ZGz92Roo",
+   "title": "AUTISM & VIDEO GAMES | Dr. Paul",
+   "channel": "paulthomasmd - Dr. Paul",
+   "durationSec": 349,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "lWkJxNutQmQ",
+   "title": "What Happens If You Masturbate For 14 Years?",
+   "channel": "Tharun Kumar",
+   "durationSec": 1123,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "l9VzAFEBsAQ",
+   "title": "Most Effective Ways to Stop No Fap | Comparison",
+   "channel": "Moving Data77",
+   "durationSec": 81,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "k2QFvjiZoCU",
+   "title": "What is Technology Addiction? | APA",
+   "channel": "American Psychiatric Association",
+   "durationSec": 154,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "hRcaJb7oYFE",
+   "title": "Opioid Withdrawal Explained in 10 Minutes",
+   "channel": "Andrew Kim M.D.",
+   "durationSec": 591,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "hLy77m1UXhw",
+   "title": "These CS2 Habits Are Secretly Keeping You Bad",
+   "channel": "21kiyotaka",
+   "durationSec": 778,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "euOMEXF-qBc",
+   "title": "😥🥹game addiction😔😔",
+   "channel": "C4COUPLE",
+   "durationSec": 61,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "XulBKrrRC3k",
+   "title": "Why you're bloated (+ how to fix it)🤰🏻",
+   "channel": "Pick Up Limes",
+   "durationSec": 622,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Xcq4cZTWpmQ",
+   "title": "Grounding 5-1-5-1 Breath for Daily Calm",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 601,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "WcLQBMwmNcA",
+   "title": "#throwback Habits of Happy Productive Muslim Couples: They Fight The Real Enemy",
+   "channel": "The Productive Muslim Company",
+   "durationSec": 80,
+   "tags": [
+    "faith"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "VL89moJysKg",
+   "title": "Here's why you're still coughing and what you can do about it 😷",
+   "channel": "Jeff Yoo, MD | Emergency Physician",
+   "durationSec": 110,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "TMhNaF-ZNHc",
+   "title": "7 Games That Begged You to Stop Playing Them",
+   "channel": "outsidexbox",
+   "durationSec": 999,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "RvTFhkRje20",
+   "title": "If Gaming Doesn't Feel Fun Anymore, Watch This",
+   "channel": "Sean McRae",
+   "durationSec": 488,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "QALLc1jQrOE",
+   "title": "PLEASE Stop Buying These RIP OFF Gaming PCs",
+   "channel": "Linus Tech Tips",
+   "durationSec": 910,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "KDUZH8_KQmg",
+   "title": "Your Penis Has Been Hijacked – by PORN! Masturbation Addiction Explained by Urologist",
+   "channel": "UroChannel",
+   "durationSec": 383,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "JDFod4Wiy1w",
+   "title": "Antidepressants withdrawal effects in Hindi. Depression ki davai achanak band karne se kya hota hai?",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 77,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "HxuSEpopJuc",
+   "title": "HIS GAMING ADDICTION STOPPED WITH HIS WILL POWER AND POSITIVE SELF TALKS",
+   "channel": "The Sparsh Clinic (Adult & Child Healthcare)",
+   "durationSec": 60,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "GxHMDzPXZds",
+   "title": "Why Do People Stop Taking Depression Medicines?",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 89,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "G3toueEBtvg",
+   "title": "Rage Quit - Greg Hastings Paintball 2 | Rooster Teeth",
+   "channel": "Rooster Teeth",
+   "durationSec": 321,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "F5hCKvLmjr4",
+   "title": "P*rn & Masturbation are Destroying Youth - PLEASE STOP!",
+   "channel": "The Social Brains",
+   "durationSec": 927,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ELA7puUQt1I",
+   "title": "Smoking Cessation: The Effect of Immediately vs Gradually Reducing Nicotine in Cigarettes",
+   "channel": "JAMA Network",
+   "durationSec": 259,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Cab8P1LC3PY",
+   "title": "Social media & mental health: 5 steps to healthier habits",
+   "channel": "headspaceAustralia",
+   "durationSec": 223,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8yvNhvGKTOY",
+   "title": "Basketball Habits; Balance and Big Moment Preparation",
+   "channel": "KeysToTheGym",
+   "durationSec": 216,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8j8ysaRsooI",
+   "title": "When Do You Know It's Time To Quit A Gacha Game?",
+   "channel": "Mysidia Gaming",
+   "durationSec": 438,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8d5fzdvzX7U",
+   "title": "Extra Slow Balanced Breathing | 4 Breaths Per Minute",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 601,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "71Dg5o9Vak4",
+   "title": "Is Love Island or GTA 6 Worse For Your Relationship?",
+   "channel": "HealthyGamerGG",
+   "durationSec": 101,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "4xB3aOl_cSw",
+   "title": "Can You Masturbate While Quitting Porn? | Pornography Addiction Is There Hope ?",
+   "channel": "PornReboot",
+   "durationSec": 1090,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3U7XBjAipnE",
+   "title": "Best Therapy Advice for OCD Recovery by Psychologist Sradha Chandra",
+   "channel": "Psychology Delhi | OCD TREATMENT",
+   "durationSec": 139,
+   "tags": [
+    "masturbation",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "1l3Yg5Bt1t8",
+   "title": "Three Signs Your Mania Is Coming (The Manic Prodrome)",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 566,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "0F0A06QEY4U",
+   "title": "How to Quit Any Addiction in 5 Minutes - Andrew Huberman",
+   "channel": "Neuro Motivation",
+   "durationSec": 318,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-14",
+   "active": true,
+   "vertical": false
+  },
+  {
    "id": "n12o7dL2TAA",
    "title": "Why Psychopathy Gets Missed In Women (Lucia From GTA6)",
    "channel": "HealthyGamerGG",
@@ -1050,7 +1611,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-12-12",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -63752,7 +64313,7 @@
    "minAge": 13,
    "habit": "social",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
