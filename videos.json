@@ -2,6 +2,1218 @@
  "version": 1,
  "videos": [
   {
+   "id": "yL4yZsSF3Y4",
+   "title": "7 Science-Based Ways to Beat Phone Addiction",
+   "channel": "Simon Bernlieger",
+   "durationSec": 608,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "yFc4yhZKP5U",
+   "title": "What screens really do to your child’s brain development | BBC News",
+   "channel": "BBC News",
+   "durationSec": 418,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "xvaZudgreJs",
+   "title": "pretend to sleep or oof",
+   "channel": "CentiDent",
+   "durationSec": 950,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "xsJhofoEBXY",
+   "title": "Drinking A Lot vs. Alcohol Addiction: Where is the Line?",
+   "channel": "The Dr. John Delony Show",
+   "durationSec": 914,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "vZGp4iH3uEU",
+   "title": "What Sexual Fetishes Do To Your Brain",
+   "channel": "Psych2Go",
+   "durationSec": 473,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "v1ygivgwGfA",
+   "title": "Stress, Cravings, and How to Take Control",
+   "channel": "Abhasa - Mental Health",
+   "durationSec": 88,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "uyoER0GSRl0",
+   "title": "First Love and Neurodivergent Relationships (Q&A in Detroit, MI)",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 185,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ucggTp6E9Xs",
+   "title": "I Did a Dopamine Detox for 7 Days *the non-restrictive way*",
+   "channel": "Keltie O'Connor",
+   "durationSec": 1188,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "qin8k2ggJDM",
+   "title": "ADHD and being late: the \"one quick thing\" trap",
+   "channel": "Understood",
+   "durationSec": 61,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "poldVc6nvI0",
+   "title": "Somatic Exercises To Reduce Anxiety | 12 Minutes",
+   "channel": "sheBREATH",
+   "durationSec": 736,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "pb3ii5lq0jM",
+   "title": "Manage Your ANGER",
+   "channel": "Kati Morton",
+   "durationSec": 597,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "nUh6V0sobLI",
+   "title": "Alcohol and depression. Can alcohol causes depression?",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 111,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "mPtn9ijooLo",
+   "title": "Quitting Drinking Changed My Life: Here's What I Discovered!",
+   "channel": "The Michalaks",
+   "durationSec": 624,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mFfAs4DbGaw",
+   "title": "WHY ARE PEOPLE ADDICTED TO TIK TOK",
+   "channel": "Smosh",
+   "durationSec": 359,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "lPs6Q4slypc",
+   "title": "Three Moments When What You Know Doesn't Show Up",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 63,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "kxpiXgtFhj8",
+   "title": "How to Stop Drinking Without AA (What Actually Works)",
+   "channel": "Kevin O'Hara - Habits V2",
+   "durationSec": 408,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "jval_CxHobU",
+   "title": "5 Hills I’ll Die on as a Therapist",
+   "channel": "TherapyToThePoint",
+   "durationSec": 105,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "jYZ5C0dOv-0",
+   "title": "Can Dogs Die From Drinking Too Much Water? Learn How to Prevent It",
+   "channel": "Veterinary Secrets",
+   "durationSec": 301,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "io4o_z1xQv8",
+   "title": "Managing anger difficulties in children with Tourette Syndrome",
+   "channel": "Tourettes Action",
+   "durationSec": 464,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ifTF1ugC9tI",
+   "title": "Thy Will Be Done: The Neuroscience of Letting Go and Trusting God I Dr. Daniel Amen",
+   "channel": "AmenClinics",
+   "durationSec": 1079,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "iW1P8PczJr4",
+   "title": "A Simple Exercise to Stop Anxiety From Taking Over",
+   "channel": "Dr. Arthur Brooks",
+   "durationSec": 66,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ho9_t6qzm2U",
+   "title": "Kajol got Angry & Lost her temper on Paparazzi for Capturing her video outside Home at Media!♥️",
+   "channel": "Universal InSights",
+   "durationSec": 104,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "g_mFzOudxng",
+   "title": "Doctor Explains How to Stop a Panic Attack",
+   "channel": "DARE",
+   "durationSec": 629,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "fqrpnhQZTFk",
+   "title": "TWICE Performs 'Alcohol Free'",
+   "channel": "TheEllenShow",
+   "durationSec": 239,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "fHphbtx29fU",
+   "title": "Calming 4-2-6-2 Breathing Timer With Singing Bowls and Fireplace Ambience",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 295,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "esPRsT-lmw8",
+   "title": "The most important lesson from 83,000 brain scans | Daniel Amen | TEDxOrangeCoast",
+   "channel": "TEDx Talks",
+   "durationSec": 877,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ejHIhD69pfw",
+   "title": "How Do You Conquer Anxiety After Quitting Alcohol on Day 3? Day three without alcohol can feel (1)",
+   "channel": "Kohdi Rvyne",
+   "durationSec": 64,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "dOnkEPLpuYI",
+   "title": "STOP Drinking Kombucha… Until You Watch This! | Dr. Steven Gundry",
+   "channel": "The Dr. Gundry Podcast",
+   "durationSec": 735,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "dHD7QOUd1A0",
+   "title": "Can Ozempic Help You Stop Drinking?",
+   "channel": "Emma L Kinsey",
+   "durationSec": 879,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "cwIcl1dPTbI",
+   "title": "21 Days to change YOUR LIFE | Challenge - Dopamine Detox BOOK SUMMARY In Hindi",
+   "channel": "SeeKen",
+   "durationSec": 811,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "cTMWVmGzRv4",
+   "title": "How to DISABLE Instagram Explore Feed & Reels - Dopamine Detox | Stop IG Addiction (Android)",
+   "channel": "Pau Oliver",
+   "durationSec": 302,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "bsaOBWUqdCU",
+   "title": "Reduce stress and anxiety with these mind-quieting tips | How to stop overthinking | Anxiety relief",
+   "channel": "The Yoga Institute",
+   "durationSec": 321,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ba8INU9Cmqg",
+   "title": "How to reduce screen time for your child?",
+   "channel": "Brainify",
+   "durationSec": 108,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "apVZJPQ-kSM",
+   "title": "I Quit Social Media for 1,000 Days (Dopamine Detox) - Life Without Social Media (What I Learned)",
+   "channel": "The lost files",
+   "durationSec": 847,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "aMw9wQRCwJY",
+   "title": "The Challenge of Dating Someone with Bipolar",
+   "channel": "HealthyGamerGG",
+   "durationSec": 99,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "_bK9eWegVng",
+   "title": "Stop Wasting iPhone Data With These 8 Tips",
+   "channel": "Payette Forward",
+   "durationSec": 558,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Y9dSPIYh9Ms",
+   "title": "Sheru Bhai Game New Update | Dada Ji City ,Sleep Mod Feature | SHERU BHAI LIFE SIMULATOR New UPDATE",
+   "channel": "Shyam Antal ",
+   "durationSec": 562,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "WPIZCSHdxWY",
+   "title": "Why I Finally Quit Alcohol",
+   "channel": "Dr Alex George",
+   "durationSec": 928,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "UyJjL6c7gjM",
+   "title": "STOP drinking BAKING SODA! It can be very DANGEROUS! - DR. CARLOS",
+   "channel": "Dr. Carlos",
+   "durationSec": 570,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "TdEf2NBeMgg",
+   "title": "How to cope with ADHD rage | Experts Answer",
+   "channel": "Understood",
+   "durationSec": 70,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "T235jK9xR8Q",
+   "title": "MUSIC TO REDUCE ANGER ❯ CALM YOUR MIND INSTANTLY ❯ FEAT - SARASWATHI RAGA",
+   "channel": "Mahakatha - Meditation Mantras",
+   "durationSec": 694,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "SmLsAoxznQE",
+   "title": "ASMR games",
+   "channel": "Kaitlyn Fall Asmr 😌💤 ",
+   "durationSec": 88,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "S9QFDwRPNY4",
+   "title": "5 Min Yoga for Anger & to Help Manage Anxiety & Stress",
+   "channel": "Yoga With Bird",
+   "durationSec": 348,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "RHJEs1fZFbk",
+   "title": "I’m 32, Living With My Parents, and 12 Days Sober",
+   "channel": "Sober Sadok",
+   "durationSec": 131,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "R2PSExM-NhU",
+   "title": "Calming & De-escalation Strategies",
+   "channel": "Dartmouth Trauma Interventions Research Center",
+   "durationSec": 262,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Qk1O-ZdNMfM",
+   "title": "Combatting social media addiction in children",
+   "channel": "News4JAX The Local Station",
+   "durationSec": 117,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "QXai_BDpNrY",
+   "title": "5 Supplements Everyone Should Take | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 178,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "P_qJo7zdTxU",
+   "title": "The question that predicted their divorce",
+   "channel": "Jay Shetty Podcast",
+   "durationSec": 71,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Mx2JtZZJFHA",
+   "title": "Reactive vs. Responsive: Which One Are You?",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 432,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Mvc4sLmeK5M",
+   "title": "Dopamine Detox: What The Prophet ﷺ Already Taught Us | Islamic Discipline",
+   "channel": "Khair Alam | Deen & Discipline",
+   "durationSec": 530,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "McxKh-9Tv1w",
+   "title": "मोबाइल की लत | DOPAMINE DETOX | HOW TO TRICK YOUR BRAIN TO DO HARD THINGS | MOBILE PHONE ADDICTION",
+   "channel": "GREAT IDEAS GREAT LIFE",
+   "durationSec": 586,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "LuLGzDcFyk4",
+   "title": "30 Days of NO Social Media | Will you join?",
+   "channel": "Coffee and Bible Time",
+   "durationSec": 677,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "LbzKnnPPuBg",
+   "title": "Why we can't stop scrolling.",
+   "channel": "Jared Henderson",
+   "durationSec": 829,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "IbQtJcQD2ek",
+   "title": "20 minute guided meditation to calm anxiety | Your Path to Anxiety Relief with Chibs Okereke",
+   "channel": "Chibs Okereke Sleep Meditations",
+   "durationSec": 1196,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Hvs_49dikDQ",
+   "title": "10 Minutes of Focused Attention: A Quick Exercise to Calm an Anxious Mind",
+   "channel": "Headspace",
+   "durationSec": 703,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "FsAx47ygpLw",
+   "title": "Why Winning Arguments in Relationships Always Fails",
+   "channel": "HealthyGamerGG",
+   "durationSec": 105,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "FYLZBTDbaAY",
+   "title": "Joe Rogan JUST Quit Alcohol. Here Are 13 Reasons Why...",
+   "channel": "Sober Leon",
+   "durationSec": 533,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "DB4IfmpzACo",
+   "title": "Why TikTok is so addictive",
+   "channel": "Rob Mulder",
+   "durationSec": 60,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "D41_DdBJ69g",
+   "title": "Anger Management Techniques For Dads - 7 Ways To Control Your Temper | Dad University",
+   "channel": "Dad University",
+   "durationSec": 324,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Ce0QVGhv7FE",
+   "title": "The Sleep Company XGen PRO Gaming Chair",
+   "channel": "REVIEW SHEVIEW",
+   "durationSec": 190,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "CVvu4f9bVzQ",
+   "title": "Sleep Token x Halo | 25th Anniversary",
+   "channel": "HALO",
+   "durationSec": 78,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "COI4Ako8jog",
+   "title": "Gabapentin for Anxiety, Alcohol Addiction and Withdrawal - Dr Mendelson, Addiction Specialist",
+   "channel": "Ria Health",
+   "durationSec": 658,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "BoCRDq0I1g0",
+   "title": "Resetting Your Brain: Dopamine Detox (How to Hack Your Brain)",
+   "channel": "Mister Proton",
+   "durationSec": 540,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "9_KeFKnhGqU",
+   "title": "Don't Sleep On the WNBA!",
+   "channel": "JiDion",
+   "durationSec": 966,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8wPDur6Pk8w",
+   "title": "Why Did Tucker Carlson Quit Drinking?",
+   "channel": "Shawn Ryan Clips",
+   "durationSec": 576,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "85fBxvJxEiY",
+   "title": "I Quit Having Fun for 7 Days (Doctor Does Dopamine Detox)",
+   "channel": "Mike and Matty",
+   "durationSec": 809,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "7OxwD7KCFh0",
+   "title": "DOPAMINE DETOX Protocol | Stop Wasting Your Life",
+   "channel": "Hisham",
+   "durationSec": 1121,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "7Eocz05Ujnk",
+   "title": "नींद नहीं आती? सोने से पहले 5 Minute Mental Shutdown तकनीक | बिना दवा Deep Sleep",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 365,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "6bCCDGZyC0I",
+   "title": "Consequences for kids' of endless screen time",
+   "channel": "ABC News",
+   "durationSec": 462,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5qoZqLEvM-A",
+   "title": "I quit doomscrolling for 9 months. Here’s what happened.",
+   "channel": "Sean McRae",
+   "durationSec": 402,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "4obOTmlsTI8",
+   "title": "a video to watch when you need to calm down",
+   "channel": "Lana Blakely",
+   "durationSec": 313,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "4crHPSC-I3M",
+   "title": "DON'T SLEEP On the New ULTIMATE INQUISITOR! [War Robots]",
+   "channel": "Manni-Gaming",
+   "durationSec": 970,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "4PO2xbSQXwM",
+   "title": "8 Brutal Truths About Quitting Alcohol",
+   "channel": "Ian Callaghan ",
+   "durationSec": 342,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "2xmlIdxlpqw",
+   "title": "Relieve anxiety in less than 60 seconds with this reiki asmr.✨🧘‍♀️",
+   "channel": "Reiki Fairy",
+   "durationSec": 60,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "22Z1t4f7MFE",
+   "title": "How to Quit Drinking Alcohol on Your Own in 2026",
+   "channel": "The Lost Library",
+   "durationSec": 1012,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "1biFqV2F8Ig",
+   "title": "Save 4 Hours A Day - Stop Wasting Time & Do THIS Instead",
+   "channel": "Jay Shetty",
+   "durationSec": 412,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "0w1fjyJULwc",
+   "title": "Quit Drinking Alcohol Timeline Days 0 to 100. Here’s Exactly What To Expect….",
+   "channel": "The Lost Library",
+   "durationSec": 1100,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "-uTITjDWRFY",
+   "title": "Phone Addiction Shrinks A Child's Brain, My Guest Warns",
+   "channel": "Dr. Phil Envoy",
+   "durationSec": 88,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "-gGhJrUTs6M",
+   "title": "How I Became Free From Phone Addiction | 100 Days Social Media Detox",
+   "channel": "Pramila Dhyani",
+   "durationSec": 422,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "-bzBb2GL1CQ",
+   "title": "The best way to reduce your screen time...",
+   "channel": "MultiOut",
+   "durationSec": 75,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-15",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "zrBBvuT323k",
    "title": "Therapist Ranks 10 Small Habits for Better Mental Health",
    "channel": "TherapyToThePoint",
@@ -1611,7 +2823,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-12-12",
-   "active": false,
+   "active": true,
    "vertical": false
   },
   {
@@ -94178,7 +95390,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": false,
+   "active": true,
    "vertical": false
   },
   {
@@ -128252,7 +129464,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": false,
+   "active": true,
    "vertical": false
   },
   {
