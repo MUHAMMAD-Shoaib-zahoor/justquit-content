@@ -2,6 +2,464 @@
  "version": 1,
  "videos": [
   {
+   "id": "zlepLy4rTUs",
+   "title": "Angry Gamer Destroys PlayStation 2 and Crash Bandicoot",
+   "channel": "smashthings1",
+   "durationSec": 551,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "po2zySEPKAo",
+   "title": "What Happens to Your Body When You Quit Smoking? (48 Hours to 15 Years) | Dr. Anand Patil",
+   "channel": "Dr. Anand Patil",
+   "durationSec": 113,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "nm5sTFpAWNE",
+   "title": "Evolution Of Angry Gamers: The Origins Of The RAGE QUIT",
+   "channel": "TheGamer",
+   "durationSec": 422,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mKdoacBzNOo",
+   "title": "#32 Rage & Streamers 😡 | Best Angry Moments | World of Tanks",
+   "channel": "env1ro",
+   "durationSec": 378,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "l_TCWMoesGo",
+   "title": "Behind The Scenes: Rage Quit - Slender | Rooster Teeth",
+   "channel": "Rooster Teeth",
+   "durationSec": 239,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "jurCoOHSg_c",
+   "title": "Smoking marijuana can trigger biological changes linked to cancer, World Health Organization says",
+   "channel": "FOX 29 Philadelphia",
+   "durationSec": 376,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "jtqeD0uVE6Q",
+   "title": "8 MINUTES OF GAMER RAGE 219",
+   "channel": "47",
+   "durationSec": 506,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "hc9eDzkNug0",
+   "title": "4 Signs Someone Isn’t Attracted to You",
+   "channel": "TherapyToThePoint",
+   "durationSec": 93,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "cUcjn6c3UOU",
+   "title": "Your Friends Are Holding You Back!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 89,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "aQs0vCl9unM",
+   "title": "Managing Extreme Weed Withdrawal Symptoms (Ex Smoker)",
+   "channel": "Addiction Mindset",
+   "durationSec": 680,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "_tyJ-LGQhDc",
+   "title": "Stop Letting Negative Thinking Run Your Life",
+   "channel": "AmenClinics",
+   "durationSec": 62,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "XYdwvtnSpBw",
+   "title": "Why you think weed helps you create (it doesn't)",
+   "channel": "Addiction Mindset",
+   "durationSec": 179,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "TsMFsdS3aqU",
+   "title": "How do video games affect behavior?",
+   "channel": "Boston Children's Hospital",
+   "durationSec": 369,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "RzDJ-gRnh_o",
+   "title": "How to TOTALLY Stop Video Game Addiction | TAMIL",
+   "channel": "Brofessors",
+   "durationSec": 244,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "RDIRe48lMR8",
+   "title": "How Video Games Affect Your Brain",
+   "channel": "FOX 35 Orlando",
+   "durationSec": 161,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "QcCg56lmxn4",
+   "title": "Video game addiction: 6,000 hours spent playing EverQuest | Jeff Kaplan and Lex Fridman",
+   "channel": "Lex Clips",
+   "durationSec": 800,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "QD7JfyjAOps",
+   "title": "Tuomas Iisalo Press Conference | Grizzlies vs. Heat",
+   "channel": "Memphis Grizzlies",
+   "durationSec": 827,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Q0XNttMc4CU",
+   "title": "ADHD and emotional flooding: 2 things to help | Experts Answer",
+   "channel": "Understood",
+   "durationSec": 78,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "JzUnmNiRnpw",
+   "title": "CaseOh RAGE COMPILATION",
+   "channel": "Game Signal",
+   "durationSec": 610,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "JYApPC2JVjc",
+   "title": "Nicotine & THC Withdrawal Timeline (2025 UPDATE)",
+   "channel": "Addiction Mindset",
+   "durationSec": 689,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "I5gs-JxAAJw",
+   "title": "Stop Fight-or-Flight Naturally With 4-6 Breathing Method",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 601,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "FWTiBbjMTow",
+   "title": "How to stop masturbation | Dr Mukul Saldi",
+   "channel": "Dr Mukul Saldi ",
+   "durationSec": 160,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "EuN0lqfi_lQ",
+   "title": "THIS RACE MADE CHOP RAGE QUIT IN ANGER GTA 5",
+   "channel": "FrostbiteGaming",
+   "durationSec": 689,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "BiL8lIagkXE",
+   "title": "Why you're getting lapped in business (it's the weed)",
+   "channel": "Addiction Mindset",
+   "durationSec": 180,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "BCBUXUCBk68",
+   "title": "Doctor Explains Concerning Chest Pains",
+   "channel": "Dr Sermed Mezher",
+   "durationSec": 64,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "49eFquk8X_A",
+   "title": "5-Step Spiritual Manifestation Process!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 116,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "3OKJ0KfU71A",
+   "title": "रात 3 बजे नींद खुल जाती है? Melatonin छोड़िए, सोने से पहले पिएं यह Golden Moon Milk",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 296,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "1_HtI_cBxPs",
+   "title": "Is Masturbation a Venial or Mortal Sin? | Ask Fr. Binh",
+   "channel": "St. Timothy Catholic Church, Laguna Niguel, CA",
+   "durationSec": 205,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "1IOA_b4k2lQ",
+   "title": "Why Modern Gaming Sucks - They Won't Stop Holding My Hand!",
+   "channel": "The Critical Gamer",
+   "durationSec": 528,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "-svHVZNBh9g",
+   "title": "OCD Treatment is 100% possible by Psychologist Ayush & Sradha Chandra",
+   "channel": "Psychology Delhi | OCD TREATMENT",
+   "durationSec": 100,
+   "tags": [
+    "masturbation",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-17",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "ywhLaSrSsoU",
    "title": "Periods Se 1 Hafta Pehle Chidchidapan Aur Udaasi? Ye Jaanna Zaroori Hai",
    "channel": "Dr Praveen Tripathi Psychiatry",
@@ -8535,7 +8993,7 @@
    "minAge": 18,
    "habit": "alcohol",
    "addedAt": "2026-12-09",
-   "active": false,
+   "active": true,
    "vertical": true
   },
   {
@@ -16378,7 +16836,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-12-07",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
