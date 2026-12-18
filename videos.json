@@ -2,6 +2,836 @@
  "version": 1,
  "videos": [
   {
+   "id": "z0GtmPnqAd8",
+   "title": "15 Minute Guided Meditation | Strength & Grounding In Stressful Times",
+   "channel": "Boho Beautiful Yoga",
+   "durationSec": 929,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ytVUNwUtdwI",
+   "title": "6-6 Breathing Timer",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 601,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "y_bnrgw75oY",
+   "title": "Didn’t know my whole life was ADHD coping mechanisms",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 68,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "yVXAfOh-I3E",
+   "title": "Why time actually doesn't feel real with ADHD",
+   "channel": "Understood",
+   "durationSec": 62,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "yLh7BzArSvM",
+   "title": "\"Phone Addiction\" is only grasping at It",
+   "channel": "Jred",
+   "durationSec": 649,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "xVquTkdPlJ8",
+   "title": "Reset Your Nervous System in Under a Minute!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 149,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "xLKKdCdB33A",
+   "title": "How to Wear Your Filtering Facepiece Respirator",
+   "channel": "Centers for Disease Control and Prevention (CDC)",
+   "durationSec": 287,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "vPYT2bi623o",
+   "title": "The Psychological Power of Silence (How to Stop Over-Explaining)",
+   "channel": "Abhasa - Mental Health",
+   "durationSec": 438,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "uBAbaMa3hsY",
+   "title": "Control Your Anger - Presentation",
+   "channel": "Dr. Mark Simpson",
+   "durationSec": 540,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "skpcPmvK5nI",
+   "title": "Dopamine Detox Day 10",
+   "channel": "Jack Norman",
+   "durationSec": 139,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "pkMMvovbD9g",
+   "title": "The real reason you’re still stuck in your weed habit",
+   "channel": "Addiction Mindset",
+   "durationSec": 171,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "p-ngQQrBrlM",
+   "title": "Sober curiosity: A movement away from alcohol",
+   "channel": "Global News",
+   "durationSec": 570,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "oTG--vLX7Kw",
+   "title": "40 HOBBIES to BOOST DOPAMINE⭐️ (avoid doomscrolling & become your HIGHEST self)",
+   "channel": "Vanessa Bianca",
+   "durationSec": 972,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "o3_1nVLPOCE",
+   "title": "Grounding Meditation for Anxiety & Racing Thoughts | Come Back Down to Earth",
+   "channel": "Wendy Jones | Guided Meditations",
+   "durationSec": 831,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "kXIcJRQDE2M",
+   "title": "One-Line Hand Acupressure...Reduce Anxiety, De-Stress, Fall Asleep Quickly! Dr. Mandell",
+   "channel": "motivationaldoc",
+   "durationSec": 221,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "igPrznVL3Xo",
+   "title": "How a Girl Won the Hunger Games in Her Sleep",
+   "channel": "Arena Echoes",
+   "durationSec": 132,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "gMitdblbWlI",
+   "title": "What is going on in New Orleans?",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 84,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "dxD2hdF_26Q",
+   "title": "Why ADHD makes conflict so hard? | Experts Answer",
+   "channel": "Understood",
+   "durationSec": 71,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "dhxvWU9BcFg",
+   "title": "Melatonin Supplement से Heart Failure का खतरा? नींद के लिए अपनाएं 7 प्राकृतिक उपाय",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 403,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "dTDpstjFDOY",
+   "title": "The willpower trap: Why you can't stop smoking",
+   "channel": "Addiction Mindset",
+   "durationSec": 119,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "bhAjnH5W3BE",
+   "title": "Xbox Series S: Enable Rest Mode / Sleep Mode (Download Games and Updates when Console is Off)",
+   "channel": "WorldofTech",
+   "durationSec": 86,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ag-hmYBfbuU",
+   "title": "Weed Kills Speed (Big Problem In 2027)",
+   "channel": "Addiction Mindset",
+   "durationSec": 984,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "_c2gISL1YRU",
+   "title": "How to reduce your child's screen time",
+   "channel": "Dr. Debmita Dutta - Parenting Expert",
+   "durationSec": 74,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ZxKRlX5vRg8",
+   "title": "How social media sabotages your brain’s friendship mechanism | Arthur Brooks",
+   "channel": "Big Think",
+   "durationSec": 196,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Z2XBfDWhTFM",
+   "title": "(more) cool websites to surf the web and stop doomscrolling",
+   "channel": "Ikoxun's Corner",
+   "durationSec": 1097,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "XI13x453aNk",
+   "title": "Rating Ways to Reduce Screentime",
+   "channel": "Hybrid Calisthenics",
+   "durationSec": 62,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "VsPFjZdQA2c",
+   "title": "How Social Media Addiction Ruined My Life",
+   "channel": "byRolands",
+   "durationSec": 274,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "TJB0Q_vNOX0",
+   "title": "Six Spiritual Signs You Should Never Ignore!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 140,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "PjzdZpI09eU",
+   "title": "These books will stop you from DOOM SCROLLING!",
+   "channel": "CarolynMarieReads",
+   "durationSec": 91,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "POl39-AwosE",
+   "title": "WE CAN’T SLEEP… (Roblox Insomnia)",
+   "channel": "eXn",
+   "durationSec": 969,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "OfByHpke4yQ",
+   "title": "Eden Energy Medicine for Anxiety Relief by Engaging the Vagus Nerve | Dona Eden",
+   "channel": "Donna Eden Energy Medicine",
+   "durationSec": 91,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "O-6f5wQXSu8",
+   "title": "10-Minute Meditation For Anxiety | Goodful",
+   "channel": "Goodful",
+   "durationSec": 621,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Nify64ycKaU",
+   "title": "How to Stop a Panic Attack in 15 Minutes (Practical Tips) by Psychologist Ayush Chandra",
+   "channel": "Psychology Delhi | OCD TREATMENT",
+   "durationSec": 731,
+   "tags": [
+    "masturbation",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "NVQysu8i9ek",
+   "title": "How I Replaced 80% of My Screentime with Reading",
+   "channel": "Robin Waldun",
+   "durationSec": 1077,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "MEl2XlM8Wnw",
+   "title": "How To Limit Screen Time - iPhone & iPad Tutorial & Parental Controls",
+   "channel": "DHTV",
+   "durationSec": 727,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "M13uSTWjBgw",
+   "title": "Can One Drink Trigger Alcohol Relapse After Quitting?",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 96,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "KXJf78Xv0mo",
+   "title": "This Problem Is Older Than the Phone! | Hyper Quest",
+   "channel": "Hyper Quest",
+   "durationSec": 1123,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "K4gmE7mMdGk",
+   "title": "Stop doomscrolling, here's some good news",
+   "channel": "Sam Bentley",
+   "durationSec": 779,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "I9Ub1tI1024",
+   "title": "Do kids outgrow ADHD? What a major new review says",
+   "channel": "Understood",
+   "durationSec": 96,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Hy28Ws0p8jY",
+   "title": "This is how scrolling can cause depression",
+   "channel": "Dr Pal",
+   "durationSec": 89,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "HGWymqF_Jao",
+   "title": "Don't Wait Until You Are Ready",
+   "channel": "Anxiety Fitness",
+   "durationSec": 66,
+   "tags": [
+    "anxiety",
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "FGTXkQZDLhM",
+   "title": "How to help your kid get organized without nagging | Experts Answer",
+   "channel": "Understood",
+   "durationSec": 60,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "F4i2lzNvghE",
+   "title": "TikTok settles lawsuit ahead of landmark social media addiction case",
+   "channel": "CBS News",
+   "durationSec": 163,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "EjGsCtW2RaI",
+   "title": "QUIZ: Who are you, exactly? (Self Test)",
+   "channel": "Psych2Go",
+   "durationSec": 550,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "EEauOjtgIjg",
+   "title": "8 Grounding Techniques for Anxiety",
+   "channel": "Dr. Meredith MacKenzie",
+   "durationSec": 944,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "CAuiDGHlwZk",
+   "title": "Disgusting things I’ve done as an Alcoholic",
+   "channel": "Blackheartsober ",
+   "durationSec": 172,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "BbwnL_N-GJ8",
+   "title": "Understanding Trauma Survival Responses: Defensive Rage with Dr. Kate Truitt",
+   "channel": "Dr. Kate Truitt",
+   "durationSec": 300,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "9F7licc3UEc",
+   "title": "Neuroscience Rules to Stop Overthinking!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 67,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "7o5npDWv9rU",
+   "title": "Most Important Video for Today's Youth | How Instagram’s Algorithm is Hijacking Your Dreams",
+   "channel": "Vijender Masijeevi",
+   "durationSec": 988,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "77v0dLdBC_w",
+   "title": "How to Find Your Way Out of Depression",
+   "channel": "HealthyGamerGG",
+   "durationSec": 61,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "6yczgiAf_gM",
+   "title": "One Simple Technique for Working with Anger with Marsha Linehan, PhD",
+   "channel": "NICABM",
+   "durationSec": 186,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5JrV8F7M8dI",
+   "title": "Is Your Ego Ruining Your Decisions?",
+   "channel": "HealthyGamerGG",
+   "durationSec": 105,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "4_yEGL-LR0c",
+   "title": "Can This 4 Box Grid Fix Your ADHD Chaos",
+   "channel": "AmenClinics",
+   "durationSec": 84,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "35lS7gJVTyA",
+   "title": "Improve Your Baseline Dopamine for Motivation & Drive | Dr. Andrew Huberman",
+   "channel": "Huberman Lab Clips",
+   "durationSec": 484,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-18",
+   "active": true,
+   "vertical": false
+  },
+  {
    "id": "zlepLy4rTUs",
    "title": "Angry Gamer Destroys PlayStation 2 and Crash Bandicoot",
    "channel": "smashthings1",
@@ -17766,7 +18596,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-12-05",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -32948,7 +33778,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -55697,7 +56527,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
