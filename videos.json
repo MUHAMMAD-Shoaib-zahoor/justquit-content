@@ -2,6 +2,680 @@
  "version": 1,
  "videos": [
   {
+   "id": "yaAFG1ooO0Y",
+   "title": "The Hidden Cost Of 'Keeping It Together' (High Functioning Depression)",
+   "channel": "HealthyGamerGG",
+   "durationSec": 966,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "wCXdlN81V_Y",
+   "title": "एंग्जायटी डिसऑर्डर: कारण, लक्षण, इलाज | Manipal Hospitals India",
+   "channel": "Manipal Hospitals",
+   "durationSec": 203,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "vBQ2HsNfFs0",
+   "title": "5 Min 4-7-8 Breathing Technique",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 313,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "uVx0h0wqxBI",
+   "title": "How do you react when you feel unwanted? 💔",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 93,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "uT7eSazl2Y4",
+   "title": "बुरी आदत कैसे छोड़े | How To Quit Bad Habits In Hindi | Motivational Video |",
+   "channel": "Pranshu Ki Zubaani",
+   "durationSec": 174,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "sKt4epKgvjE",
+   "title": "Two Steps To Manage Negative Thoughts - Negative Programming Part 2",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 514,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "qRT0vnWgO9w",
+   "title": "8 Signs of Low Self Esteem",
+   "channel": "Psych2Go",
+   "durationSec": 302,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "p2u9kSW3QSk",
+   "title": "Every Woman In Her 50s Needs to Hear This | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 70,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "nizmNTdJYtM",
+   "title": "Can you make it to level 7? 🍊 Box breathing challenge",
+   "channel": "Loop Lab Satisfying",
+   "durationSec": 62,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "mrqgaLnQ5zQ",
+   "title": "Depression in older people",
+   "channel": "The Royal College of Psychiatrists",
+   "durationSec": 394,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mFM6oWwqHjM",
+   "title": "Can you make it to level 12? 🍊 Box breathing challenge",
+   "channel": "Loop Lab Satisfying",
+   "durationSec": 84,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "lu2d3v2cblY",
+   "title": "Why therapy is making your weed habit worse",
+   "channel": "Addiction Mindset",
+   "durationSec": 166,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "k5PRxE4yJpw",
+   "title": "Love Someone Who Has Depression? This is What You Need to Know.",
+   "channel": "Julia Kristina Counselling",
+   "durationSec": 650,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "jd7lJoN4-zo",
+   "title": "Awake at 3AM? Try the Sensory Drop",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 82,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "it93NhEa6Dw",
+   "title": "What's Quietly Ruining Your Decision Making?",
+   "channel": "HealthyGamerGG",
+   "durationSec": 128,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "inJ-ttYx1l0",
+   "title": "8 Signs of Low Self Esteem",
+   "channel": "Psych2Go",
+   "durationSec": 82,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ee3490I1hBo",
+   "title": "Cognitive or Emotional Empathy?",
+   "channel": "MedCircle",
+   "durationSec": 61,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ansMACWuYR8",
+   "title": "12-Minute Meditation for Managing Holiday Stress and Expectations",
+   "channel": "Headspace",
+   "durationSec": 724,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "aSB-WhNvXNM",
+   "title": "This Is Not Goodbye. It's Just the Beginning.",
+   "channel": "Psych2Go",
+   "durationSec": 177,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Z51Jh984-Y0",
+   "title": "Benny Blanco: we don't argue like that",
+   "channel": "Jay Shetty Podcast",
+   "durationSec": 78,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "XdQWExE-VLQ",
+   "title": "What’s The Best Therapy for Anxiety? A Therapist Rates 4 Options",
+   "channel": "TherapyToThePoint",
+   "durationSec": 104,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "WTaqob6MbdU",
+   "title": "Power Move to Stop Money Worry!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 93,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Uj7pNINE4kA",
+   "title": "How to Support Low Mood Naturally in Just 5 Minutes!",
+   "channel": "Austin Goh",
+   "durationSec": 339,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ThHc4OFBD4k",
+   "title": "Kya ChatGPT aapki OCD badha raha hai by Psychologist Ayush Chandra",
+   "channel": "Psychology Delhi | OCD TREATMENT",
+   "durationSec": 139,
+   "tags": [
+    "masturbation",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "OY3QH182F-c",
+   "title": "3 Lessons Healthcare Workers Can Learn From Coach Saban",
+   "channel": "JakeGoodmanMD",
+   "durationSec": 123,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "L004mlhytgs",
+   "title": "What books got you out of a reading slump?",
+   "channel": "JJ Kirwan",
+   "durationSec": 97,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "HXuFuld5RIM",
+   "title": "Can I take ADHD medication while pregnant? | ADHD and...",
+   "channel": "Understood",
+   "durationSec": 70,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "HD8acZc34so",
+   "title": "अपने गुस्से को काबू करना सीखें | How to control your anger | Motivational story",
+   "channel": "Moti Vibes Network",
+   "durationSec": 266,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "GcJLXqfG-PQ",
+   "title": "3 CBT Techniques For OCD",
+   "channel": "Mark Tyrrell",
+   "durationSec": 1140,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Ftk6pzsgx_w",
+   "title": "How to Control Your Anger Fast? - Qasim Ali Shah Lectures",
+   "channel": "Qasim Ali Shah Lectures",
+   "durationSec": 490,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "EGcgvPU97CA",
+   "title": "Getting My Life Together | How to Get Out of a Slump & Feel Like Yourself Again",
+   "channel": "Kenzie Grace",
+   "durationSec": 1091,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "EDzgnII6Yt0",
+   "title": "Why Your Mind Won’t Switch Off When You Rest | Radio Headspace",
+   "channel": "Headspace",
+   "durationSec": 310,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "CZ1_jAywNxE",
+   "title": "3 apps to fix your smartphone addiction! 📱",
+   "channel": "Digit Hindi",
+   "durationSec": 67,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "CB6riGoXmuw",
+   "title": "How do you get out of a shooting slump?🤔",
+   "channel": "Broman Academy",
+   "durationSec": 68,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "AKKHXV2pJTk",
+   "title": "HRV Breathing Exercise | 4:6 Ratio at 5.2 BPM",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 599,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "9bwct7jAmOg",
+   "title": "Neuroscience Hack When Someone Annoys You!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 95,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "9KKrnVv4ano",
+   "title": "गुस्से को कंट्रोल कैसे करे || How To Control Anger || Powerful Seminar By Mahendra Dogney",
+   "channel": "Mahendra Dogney : Life coach",
+   "durationSec": 389,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "93glGjaUsF8",
+   "title": "पागलों की तरह गुस्सा करना छोड़ दोगे | Osho Hindi speech",
+   "channel": "Buddha Inspired 86",
+   "durationSec": 1070,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "7HMBan6o27U",
+   "title": "Gussa Control Karne Ke 5 Sunnati Tareeke | Jaldi Gussa Aata Hai To Yeh Zaroor Dekhein",
+   "channel": "Deen Islam Yt",
+   "durationSec": 117,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "4oOrGfGibEw",
+   "title": "Defeat DEPRESSION by Achieving Goals & Succeeding at What You Do | Dr. Rami Nader",
+   "channel": "Dr. Rami Nader",
+   "durationSec": 1111,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "2kew2JhKq3Y",
+   "title": "ADHD and Emotional Dysregulation: What You Need to Know",
+   "channel": "How to ADHD",
+   "durationSec": 427,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "1NG7UegY1g0",
+   "title": "Getting OUT of a SLUMP✨",
+   "channel": "Macy Connolly",
+   "durationSec": 181,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "0uf4hVy0OCs",
+   "title": "Managing depression without medication",
+   "channel": "Jennie Byrne, MD, PhD",
+   "durationSec": 788,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "0Z4q_Rvq-zY",
+   "title": "Money Can't Buy Time With Your Kids",
+   "channel": "HealthyGamerGG",
+   "durationSec": 85,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-19",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "z0GtmPnqAd8",
    "title": "15 Minute Guided Meditation | Strength & Grounding In Stressful Times",
    "channel": "Boho Beautiful Yoga",
@@ -119915,7 +120589,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": false,
+   "active": true,
    "vertical": false
   },
   {
