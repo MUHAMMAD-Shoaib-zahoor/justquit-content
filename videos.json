@@ -18,6 +18,22 @@
    "vertical": false
   },
   {
+   "id": "xIaiV7uogBo",
+   "title": "How to Navigate a Midlife Crisis",
+   "channel": "HealthyGamerGG",
+   "durationSec": 112,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "wCY2lfg1LIg",
    "title": "10 Annoying Things People Do Without Realizing It",
    "channel": "TherapyToThePoint",
@@ -85,6 +101,22 @@
    "title": "Rapid heart rate & stroke..maybe it’s weed",
    "channel": "Addiction Mindset",
    "durationSec": 103,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "qFYoXeTRLuU",
+   "title": "Smoking weed only at night might be the issue…",
+   "channel": "Addiction Mindset",
+   "durationSec": 157,
    "tags": [
     "smoking",
     "depression"
@@ -279,6 +311,22 @@
    "addedAt": "2026-12-20",
    "active": true,
    "vertical": false
+  },
+  {
+   "id": "TdywnYolio0",
+   "title": "Alexithymia and ADHD: When you can’t name your feelings | Experts Answer",
+   "channel": "Understood",
+   "durationSec": 66,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
   },
   {
    "id": "SxS89VoGUc0",
@@ -582,6 +630,22 @@
    "addedAt": "2026-12-20",
    "active": true,
    "vertical": false
+  },
+  {
+   "id": "2NirjGgaIOA",
+   "title": "The 4 Words That Will Change Your Marriage | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 69,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
   },
   {
    "id": "1uwQIye2avE",
