@@ -2,6 +2,603 @@
  "version": 1,
  "videos": [
   {
+   "id": "yIIFUEuReng",
+   "title": "Why Dating Is Hard for Neurodivergent Adults (Q&A in San Diego, CA)",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 317,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "wCY2lfg1LIg",
+   "title": "10 Annoying Things People Do Without Realizing It",
+   "channel": "TherapyToThePoint",
+   "durationSec": 663,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tTCd8sc-_TQ",
+   "title": "Droplets contamination in OCD by Psychologist Ayush Chandra",
+   "channel": "Psychology Delhi | OCD TREATMENT",
+   "durationSec": 74,
+   "tags": [
+    "masturbation",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "tF9NeTVqjV8",
+   "title": "6 Things Worth Hearing!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 97,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "saF-gPKUU8Y",
+   "title": "agar gunah ho jaye to kya kare by mufti akmal | agar koi gunah ho jaye to tauba kaise kare | gunah",
+   "channel": "siraate mustaqeem",
+   "durationSec": 83,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "riZ9DDf4yco",
+   "title": "Rapid heart rate & stroke..maybe it’s weed",
+   "channel": "Addiction Mindset",
+   "durationSec": 103,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "o_iKFxP8aW4",
+   "title": "Three Common Hurdles in Sex Addiction Recovery",
+   "channel": "RecoveryTV",
+   "durationSec": 388,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "lyxDs7yHPAI",
+   "title": "NoFap For Spiritual Growth - Explained By A Tantric",
+   "channel": "BeerBiceps Uncut",
+   "durationSec": 823,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "gm6lvnvf698",
+   "title": "Psychology Trick When You're Pissed Off!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 128,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "g-kxYnVzprs",
+   "title": "ANKHON KA JHUKNA || Tuaha ibn jalil || reminder",
+   "channel": "Peaceful Life ",
+   "durationSec": 523,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ccUbdAq_poE",
+   "title": "I Was Addicted To Anxiety",
+   "channel": "Anxiety Fitness",
+   "durationSec": 487,
+   "tags": [
+    "anxiety",
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "bW0Nnkf4Rro",
+   "title": "The NoFap Truth – Benefits & Myths (Stop Believing These Lies!)",
+   "channel": "Garvit ",
+   "durationSec": 440,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ap-XWOqsPQM",
+   "title": "I don’t care if you smoke weed..but don’t get offended",
+   "channel": "Addiction Mindset",
+   "durationSec": 126,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "_triCxhHanQ",
+   "title": "Calming Parasympathetic Breathing Exercise",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 289,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "YWcyMdAK0CE",
+   "title": "Breaking Free from the Jar of Addiction - Recovery Motivation | Addiction Recovery | Recovery Dan",
+   "channel": "Recovery Dan",
+   "durationSec": 1190,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "YRwaPo1GPsU",
+   "title": "Breaking the Cycle of Sin in Islam",
+   "channel": "Mindful Bro ",
+   "durationSec": 147,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "V-HXGvwNvRM",
+   "title": "How to Talk To Your Child About Puberty | Dad University",
+   "channel": "Dad University",
+   "durationSec": 484,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Uso82MMU84k",
+   "title": "Don't \"Quit Weed\" In 2027, Eliminate The Dependency",
+   "channel": "Addiction Mindset",
+   "durationSec": 914,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "SxS89VoGUc0",
+   "title": "I DARE You To Disappear For 6 Months",
+   "channel": "Nishkarsh Sharma",
+   "durationSec": 580,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "PokYXbJGVAQ",
+   "title": "Gunahon Se Tauba Kaise Karein? 🥹💔| Jawani Ki Ibadat | Dr. Suleman Misbahi",
+   "channel": "Suleman misbahi voice",
+   "durationSec": 1117,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "PnXW5jCNGeY",
+   "title": "Tauba ka Aajib waqia तौबा कैसे करें Mufti salman azhari",
+   "channel": "Islamic video 570",
+   "durationSec": 174,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "PhPmysnP74Q",
+   "title": "घर खाली हाथ मत जाइए, ये एक चीज़ ज़रूर लेकर जाइए | Dr. Ravinder Puri",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 90,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "PTCGU8B4uw4",
+   "title": "OVERCOMING WHISPERS OF SHAYTAN - Animated Islamic Video",
+   "channel": "Practical Islam",
+   "durationSec": 328,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Np4RTudoZq8",
+   "title": "Never Lose Hope in Allah’s Mercy! The Power of Tawbah & Good Deeds Before Death",
+   "channel": "Islamic Lectures",
+   "durationSec": 99,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "MyE5w2Fll1U",
+   "title": "How to Respond to Temptation as a Christian",
+   "channel": "Impact Video Ministries",
+   "durationSec": 470,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "LoCEBn0t2Ac",
+   "title": "Jitna Bhi Bara Gunah Ho Jaye Bas Is Aayat Ko Yad Rakhna || Life Changing Bayan || Muhammad Ali",
+   "channel": "Al Iman",
+   "durationSec": 486,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "JV80wM2Mz2I",
+   "title": "DISCIPLINE - Powerful Motivational Speech Video (Featuring Elliott Hulse)",
+   "channel": "Motiversity",
+   "durationSec": 508,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "HzVc-8yM5PA",
+   "title": "Nazar ki hifazat 💯🌸 Maulana Tariq jameel latest bayan status",
+   "channel": "ISLAM INSIGHT ",
+   "durationSec": 91,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "FoWvcERi1gk",
+   "title": "The Sad Reality of People Who Can't Feel",
+   "channel": "HealthyGamerGG",
+   "durationSec": 109,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Fgzw_zX15ew",
+   "title": "Most of Grave Punishment Comes From This One Habit",
+   "channel": "DuaPath",
+   "durationSec": 104,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Eb1Ub_LZd7s",
+   "title": "Struggling With OCD-Level Waswas? You Might Be Fighting It the Wrong Way",
+   "channel": "Visual Deen",
+   "durationSec": 301,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8sSWCuHysCQ",
+   "title": "Love, Lust, Relationships - Powerful Message",
+   "channel": "MercifulServant",
+   "durationSec": 390,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8CNRwEO2cV0",
+   "title": "Ankhon ka Zina ? 🙏🏻⚠️ | Abusaad | YouthClub",
+   "channel": "YouthClub ",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "866dqeYp4yY",
+   "title": "Bachche Me Chori Ki Aadat?",
+   "channel": "Mufti Tariq Masood Short",
+   "durationSec": 95,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "6sRaYbHjYsI",
+   "title": "Are autistic women and ADHD men the perfect match?",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 97,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "6O8l-_7k6pg",
+   "title": "The Hidden Reason Behind Bad Decisions",
+   "channel": "HealthyGamerGG",
+   "durationSec": 105,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "540ZrbzeYuw",
+   "title": "🔥 Kya Murtad Ki Tauba Qabool Hoti Hai? Mufti Sahab Ne Bataya! Mufti yasir Nadeem al wajidi",
+   "channel": "Islamic Conclave Hub",
+   "durationSec": 154,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "4NTdBF0e2tU",
+   "title": "8/28: Emergence of Dajjal & Demise of Prophet Isa | The Real Shia Beliefs",
+   "channel": "Thaqlain",
+   "durationSec": 420,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "1uwQIye2avE",
+   "title": "Jawani Ke Gunah Se Tauba 🥹💔 - Very Emotional Bayan - Peer Ajmal Raza Qadri",
+   "channel": "Haqaniyat Deen",
+   "durationSec": 1011,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-20",
+   "active": true,
+   "vertical": false
+  },
+  {
    "id": "yaAFG1ooO0Y",
    "title": "The Hidden Cost Of 'Keeping It Together' (High Functioning Depression)",
    "channel": "HealthyGamerGG",
@@ -79399,7 +79996,7 @@
    "minAge": 13,
    "habit": "anger",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
