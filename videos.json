@@ -2,6 +2,795 @@
  "version": 1,
  "videos": [
   {
+   "id": "xyOKSSboJSo",
+   "title": "How I Quit Smoking | Tips On How To Quit Smoking",
+   "channel": "Sarah Elizabeth",
+   "durationSec": 917,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "x1WdtGIwnvI",
+   "title": "Stop Turning V-sync off",
+   "channel": "Techquickie",
+   "durationSec": 480,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "wMLCiLlJfuQ",
+   "title": "Stop Buying New Gaming Laptops",
+   "channel": "LADTech",
+   "durationSec": 584,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "usDWmqn-JCs",
+   "title": "How Smokers Are Using Psychedelics To Help Them Quit For Good",
+   "channel": "NBC News",
+   "durationSec": 248,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "uSVwIHviHm8",
+   "title": "OSHO: How to Quit Smoking",
+   "channel": "OSHO International",
+   "durationSec": 684,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tFx5X89qaZc",
+   "title": "When a Gamer CAN'T STOP Playing Video Games",
+   "channel": "Jinu Pop",
+   "durationSec": 416,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "swCbM-bv_4Y",
+   "title": "5 Reason Your Masturbation Habit Is Out of Control (WATCH THIS TO QUIT)",
+   "channel": "Curse",
+   "durationSec": 242,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "r_zDgL81Lxo",
+   "title": "Quit Smoking in 7 Days Without Cravings(Science-Backed Dopamine Reset)",
+   "channel": " CIA Hack Vault ",
+   "durationSec": 127,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "osVTf4Un_3c",
+   "title": "How and When to use Varenicline? (Champix, Chantix) - Medical Doctor Explains",
+   "channel": "HOW TO MEDICATE",
+   "durationSec": 318,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mTnAJqFXmiE",
+   "title": "How To Stop Throwing Games - 6 Quick Tips",
+   "channel": "Foxdrop",
+   "durationSec": 263,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mN6IbGF07PY",
+   "title": "How to Know You're on the Right Path in Life | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 144,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "m9_FHWEA2Ow",
+   "title": "STOP Copying Other Darts Players! Ian White's Advice for Beginners",
+   "channel": "Dartshopper",
+   "durationSec": 412,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "lGvz_ZMr9a0",
+   "title": "8 MINUTES OF GAMER RAGE 211",
+   "channel": "47",
+   "durationSec": 516,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "l8Ky1D0IS1c",
+   "title": "10-Minute Meditation for a More Mindful Holiday Season",
+   "channel": "Headspace",
+   "durationSec": 650,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "k6KffsLkdjA",
+   "title": "Top 10 Quit Smoking Quotes That Will Help You Succeed",
+   "channel": "CBQ Method - Health & Wellness",
+   "durationSec": 562,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "jqJsNbMpA_U",
+   "title": "Is having OCD dangerous ? by Psychologist Ayush Chandra",
+   "channel": "Psychology Delhi | OCD TREATMENT",
+   "durationSec": 171,
+   "tags": [
+    "masturbation",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "haHR9lpqrl8",
+   "title": "Masturbation RUINS Muscle Growth? (REAL TRUTH!)",
+   "channel": "Sean Nalewanyj",
+   "durationSec": 516,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "fvRxOQDvVUA",
+   "title": "5-Minute Distraction Technique to Quit Smoking | World No Tobacco Day",
+   "channel": "Narayana Health",
+   "durationSec": 65,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "fkw4zZRCluU",
+   "title": "Police Lights Behind You on a Dark Road? Don't Stop There.",
+   "channel": "Worst Case Workshop",
+   "durationSec": 85,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "fkD71DH_5Ew",
+   "title": "10 Tips To STOP GOING NEGATIVE in Rainbow Six Siege",
+   "channel": "SINOOS",
+   "durationSec": 777,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "fNoZf2srB6k",
+   "title": "STOP Wasting Resources! 30 Tips to MAX Your Account FAST! (Silver Palace Guide)",
+   "channel": "menaceFT",
+   "durationSec": 994,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ehHQVXzsNUk",
+   "title": "Breathing Exercise for Stress Relief | 4-4-8 Breathing",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 289,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "c_oQA_K8WUY",
+   "title": "10/10 tiny powerful habits that will make your 2027 much happier.",
+   "channel": "Abhasa - Mental Health",
+   "durationSec": 158,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "bLwXNfgv8mE",
+   "title": "Quitting Nicotine has Positive Side Effects",
+   "channel": "truthorange",
+   "durationSec": 266,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "astXvU4qaK8",
+   "title": "Dependence to smoking pass motion. How to overcome this? - Dr. Rajasekhar M R | Doctors' Circle",
+   "channel": "Doctors' Circle World's Largest Health Platform",
+   "durationSec": 93,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "_4rVZnQAd3Y",
+   "title": "7 Small Habits Your Future Self Will Thank You For",
+   "channel": "TherapyToThePoint",
+   "durationSec": 114,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "YrD6HB5d-yc",
+   "title": "Meth Addiction Breakthrough? The Mirtazapine Trial Explained",
+   "channel": "Dr. Rege",
+   "durationSec": 1065,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "XpvCqDYe6ww",
+   "title": "You don't have to be happy today 🖤",
+   "channel": "Psych2Go",
+   "durationSec": 147,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Xj74rBqcS-c",
+   "title": "⚠️TRIGGER WARNING FOR DRINKING & SMOKING",
+   "channel": "Addiction Mindset",
+   "durationSec": 84,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "WRXzXI0Ru50",
+   "title": "You Will Never Relapse On NoFap Again After Watching This Video",
+   "channel": "Jak Piggott",
+   "durationSec": 315,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "WIXuRTKlFzE",
+   "title": "Rage Quit - Rage | Rooster Teeth",
+   "channel": "Rooster Teeth",
+   "durationSec": 212,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "PyrjoVirvYY",
+   "title": "The Silent Causes of High Triglycerides No One Told You",
+   "channel": "Doctor Alex ",
+   "durationSec": 1108,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "PaNfL9O04IY",
+   "title": "Dr. K's Rapid Fire Questions: Gifted Kids Edition",
+   "channel": "HealthyGamerGG",
+   "durationSec": 125,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "OezqzC_GjGM",
+   "title": "Knee Pain की असली वजह Depression? जांघ की मांसपेशियां कमजोर होने के 5 कारण & 5 वैज्ञानिक उपाय",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 878,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "O3ut_gGHha0",
+   "title": "3 Spiritual Signs You Should Never Ignore!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 77,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "MJ5428P95Uc",
+   "title": "How to quit smoking...",
+   "channel": "Dr Sid Warrier",
+   "durationSec": 60,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "LykLb5xGAZ4",
+   "title": "SKYE EAT SKYE PAW PATROLL INFLATES WAY TOO BIG ! Luna Streamer Part 3",
+   "channel": "OMG Game",
+   "durationSec": 665,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "LiO6Z3Q51KQ",
+   "title": "Is Vaping Safe? Addiction Recovery Doctor Meltdown",
+   "channel": "Addiction Mindset",
+   "durationSec": 556,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "LW5NVQ_xWf8",
+   "title": "Internet Gaming Disorder (Is gaming a disorder?)",
+   "channel": "NotParadox",
+   "durationSec": 631,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Jr7q4weunAs",
+   "title": "Overcoming weed 💨🍃”triggers” when quitting.",
+   "channel": "Addiction Mindset",
+   "durationSec": 176,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Gi_S2HGpOJA",
+   "title": "RAGE QUIT!!! RAP BATTLE",
+   "channel": "Jesse Wellens",
+   "durationSec": 187,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "GLJy84Y4eNY",
+   "title": "Masturbation Myth: It Helps You Sleep",
+   "channel": "Dr. Trish Leigh",
+   "durationSec": 64,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "DxNwIRuoMaU",
+   "title": "Game of the Year 2026!",
+   "channel": "Jenna Stoeber",
+   "durationSec": 789,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "BM4YW1rQ5qk",
+   "title": "The Changes To Your Body When You Quit Smoking For 1 Day, 1 Month, and 1 Year",
+   "channel": "Body Hub",
+   "durationSec": 504,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "9wLzHHaWh-g",
+   "title": "The Ultimate Secret to Getting What You Want (Without Chasing It)",
+   "channel": "Abhasa - Mental Health",
+   "durationSec": 375,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "9guHv4WYDZQ",
+   "title": "This is so funny, I couldn't stop laughing 😂😂",
+   "channel": "dsfgserhzaew",
+   "durationSec": 61,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "5UedGUjCEbE",
+   "title": "10 MINUTES OF GAMER RAGE 214",
+   "channel": "47",
+   "durationSec": 631,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "4h1na3WbI3A",
+   "title": "Dr. K's Rapid Fire Questions: Relationship Edition",
+   "channel": "HealthyGamerGG",
+   "durationSec": 102,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "3VsqcH9hZXM",
+   "title": "8 MINUTES OF GAMER RAGE 208",
+   "channel": "47",
+   "durationSec": 501,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3KBgM1tJZ7k",
+   "title": "DO NOT Quit This Game",
+   "channel": "LaurenZside",
+   "durationSec": 693,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "1tkcU-JNjqs",
+   "title": "Is Masturbating During your Porn Reboot a Big Deal? | Porn Addiction Treatment",
+   "channel": "PornReboot",
+   "durationSec": 766,
+   "tags": [
+    "masturbation"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "-AD3z2-ll1s",
+   "title": "Rebecca Quit the Game Master Network and Instantly Regrets it",
+   "channel": "Matt Slays",
+   "durationSec": 1100,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-24",
+   "active": true,
+   "vertical": false
+  },
+  {
    "id": "zaBpz0AEuTI",
    "title": "Breathing for Sleep: Exhale twice as long as inhale (3.5 in, 7 out)",
    "channel": "Pocket Breath Coach - Luke Horton",
@@ -18499,7 +19288,7 @@
    "minAge": 13,
    "habit": "depression",
    "addedAt": "2026-12-08",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -38224,7 +39013,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -47262,7 +48051,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -53263,7 +54052,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -81795,7 +82584,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -82560,7 +83349,7 @@
    "minAge": 13,
    "habit": "masturbation",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -87693,7 +88482,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -88677,7 +89466,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -89366,7 +90155,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -96784,7 +97573,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -100218,7 +101007,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -102090,7 +102879,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -102937,7 +103726,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -103156,7 +103945,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -107115,7 +107904,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -107833,7 +108622,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -109016,7 +109805,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -109221,7 +110010,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -109676,7 +110465,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -110429,7 +111218,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -110934,7 +111723,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -112490,7 +113279,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -113681,7 +114470,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -113899,7 +114688,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -116094,7 +116883,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -119451,7 +120240,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -119671,7 +120460,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -119797,7 +120586,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -119877,7 +120666,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -120189,7 +120978,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -120830,7 +121619,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -121233,7 +122022,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -121345,7 +122134,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -123911,7 +124700,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -124505,7 +125294,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -128430,7 +129219,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -128556,7 +129345,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -128604,7 +129393,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -131404,7 +132193,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -132310,7 +133099,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -132513,7 +133302,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -135028,7 +135817,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -135577,7 +136366,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -136315,7 +137104,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -136804,7 +137593,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -139014,7 +139803,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -142015,7 +142804,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -143806,7 +144595,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -143934,7 +144723,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -144278,7 +145067,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -144326,7 +145115,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -144987,7 +145776,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -147026,7 +147815,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -147674,7 +148463,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -147974,7 +148763,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -148069,7 +148858,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -148116,7 +148905,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -150464,7 +151253,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -152047,7 +152836,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -152205,7 +152994,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -152439,7 +153228,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -153222,7 +154011,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -153910,7 +154699,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -155248,7 +156037,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -155797,7 +156586,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -156664,7 +157453,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -157197,7 +157986,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -158509,7 +159298,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -159526,7 +160315,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -160467,7 +161256,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -160545,7 +161334,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -161312,7 +162101,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -162480,7 +163269,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -162798,7 +163587,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -165113,7 +165902,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -165553,7 +166342,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -167265,7 +168054,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -167408,7 +168197,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -167581,7 +168370,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -168363,7 +169152,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -169279,7 +170068,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -170841,7 +171630,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -171546,7 +172335,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -174324,7 +175113,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -174558,7 +175347,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -179466,7 +180255,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
