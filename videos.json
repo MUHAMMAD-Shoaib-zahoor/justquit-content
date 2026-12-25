@@ -2,6 +2,775 @@
  "version": 1,
  "videos": [
   {
+   "id": "zbvJMDBDzWQ",
+   "title": "Anger management therapy turned things around",
+   "channel": "Make the Connection",
+   "durationSec": 202,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "xEwLmT2wJSc",
+   "title": "Why people with adhd can’t control their temper and have anger isssues, this is actually super",
+   "channel": "Eric B Zink",
+   "durationSec": 115,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "x9zWjQV1nYE",
+   "title": "You MUST stop doomscrolling (why creating content is worse for you than consuming content)",
+   "channel": "Dr. Gavin G. Cook",
+   "durationSec": 770,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "uaHd--m2-Ao",
+   "title": "Narcissistic Rage - What Drives it and How to Respond",
+   "channel": "Craig Malkin",
+   "durationSec": 268,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "u-JGYJA6udQ",
+   "title": "Stop Wasting Your ADHD Life.",
+   "channel": "ADHDVision",
+   "durationSec": 697,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "txEQbBqGPdQ",
+   "title": "ASMR: baby, it's time to sleep",
+   "channel": "Before Knightfalls",
+   "durationSec": 667,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tRnNX7t9bXs",
+   "title": "ASMR for Anger // calming you down (quickly!) 😡➡️😊",
+   "channel": "Ozley ASMR",
+   "durationSec": 997,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "sloNU51xn1M",
+   "title": "Why I Can't Sleep At Night...",
+   "channel": "ItsFunneh",
+   "durationSec": 620,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "sZPdqwMVCD0",
+   "title": "What the infinite scroll is doing to our brains - What in the World podcast, BBC World Service",
+   "channel": "BBC World Service",
+   "durationSec": 857,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "qCuGZfjc9Mk",
+   "title": "Dealing with ANGER and RESENTMENT - Abraham Hicks",
+   "channel": "Love The Journey Today",
+   "durationSec": 648,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ogj9MaDbNKI",
+   "title": "How to de-internet your brain",
+   "channel": "Better Ideas",
+   "durationSec": 838,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "na7pNuKVO3Q",
+   "title": "10 Mood Lifters: मूड ऑफ हो तो 10 मिनट में खुद को ठीक करें (Psychologist Dr Puri)",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 98,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "mrLpI34IP54",
+   "title": "Stop Alcohol Cravings Now - INSTANT Natural Tricks To Overcome Alcohol Cravings",
+   "channel": "Talk Sober",
+   "durationSec": 987,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "lHUAgSH7ETE",
+   "title": "Is God going to punish me ? by Psychologist Ayush Chandra",
+   "channel": "Psychology Delhi | OCD TREATMENT",
+   "durationSec": 903,
+   "tags": [
+    "masturbation",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "hjvcYiSW-p8",
+   "title": "How to limit kids’ screen time, build healthier digital habits",
+   "channel": "KCRA 3",
+   "durationSec": 195,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "gKiv2ot3-Eg",
+   "title": "How to let go of the anger in your heart | Buddhism In English",
+   "channel": "Buddhism",
+   "durationSec": 472,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "etnJSTqyIzw",
+   "title": "Could treating your ADHD cost you your relationship?!",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 174,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "du035tg-SwY",
+   "title": "How to Remain Calm With People",
+   "channel": "The School of Life",
+   "durationSec": 304,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "dh70zriObn8",
+   "title": "MINDFUL JOURNALING TECHNIQUE FOR ANGER",
+   "channel": "Pen and Journal",
+   "durationSec": 478,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "da4_UJ7pwqI",
+   "title": "i quit doomscrolling: 5 things i'm doing instead of scrolling on my phone",
+   "channel": "Macy",
+   "durationSec": 718,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "dG1ch8I1REk",
+   "title": "Effective tools for managing anxiety and alcohol",
+   "channel": "Make the Connection",
+   "durationSec": 222,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "cNe9R76ZoKU",
+   "title": "Anger management: What works and what doesn’t | Brad Bushman | TEDxOhioStateUniversity",
+   "channel": "TEDx Talks",
+   "durationSec": 821,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "c-PNcs7kieQ",
+   "title": "Sleep Over | Part 1 Full Gameplay Walkthrough (Android)",
+   "channel": "KC Gaming",
+   "durationSec": 1094,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "aAa-yydFvGI",
+   "title": "Day one of withdrawals and getting sober from alcohol & coke",
+   "channel": "Eric B Zink",
+   "durationSec": 61,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ZgPHetPG4MY",
+   "title": "10 Minute Meditation for Before You Sleep",
+   "channel": "Great Meditation",
+   "durationSec": 599,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "YQhN_4Y4qBU",
+   "title": "Why Getting What You Want Doesn't Make You Happy",
+   "channel": "HealthyGamerGG",
+   "durationSec": 98,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "X_eJmVklw3s",
+   "title": "SLEEP DEPRIVED CLOPPING",
+   "channel": "Sleep Deprived",
+   "durationSec": 873,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "XZxNBMevT1M",
+   "title": "How Long Do Protagonists Sleep in Every GTA Game?! 😴🎮",
+   "channel": "Explainer X",
+   "durationSec": 68,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "W68vnPBVKTU",
+   "title": "Why Does ALMOST Winning Make You Want to Bet Again",
+   "channel": "HealthyGamerGG",
+   "durationSec": 117,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "UgYFLwUPSYU",
+   "title": "DOPAMINE DETOX: Reset Your Mind in 1 Day",
+   "channel": "Andrew Kirby",
+   "durationSec": 673,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "UI9MmdkSzA0",
+   "title": "Don't Sleep on This",
+   "channel": "penguinz0",
+   "durationSec": 516,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "TOGyrE98jWQ",
+   "title": "Alcohol and Anxiety: The Vicious Cycle Nobody Warned Me About",
+   "channel": "Soberful with Veronica Valli",
+   "durationSec": 728,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ScH7wSNwZag",
+   "title": "Lucifer in Hazbin Hotel has only truly lost his temper three times#fyp",
+   "channel": "CartoonBinge",
+   "durationSec": 60,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "S6QLsYOqgz4",
+   "title": "How I Deal With Alcohol Cravings | 3 Early Sobriety Tips",
+   "channel": "Sober Sadok",
+   "durationSec": 143,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "RJnHMWbG1Zw",
+   "title": "Why Some People Can't Stop Drinking",
+   "channel": "Josh Zolin",
+   "durationSec": 90,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "PWT2gg0o0YE",
+   "title": "The Social Media Addiction With Dr. John Delony",
+   "channel": "Shawn Ryan Clips",
+   "durationSec": 598,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "NS5ebmPZcCw",
+   "title": "8 Insane Benefits Of Quitting Alcohol",
+   "channel": "Sober Leon",
+   "durationSec": 745,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "M2NDQOgGycg",
+   "title": "STOP wasting your LIFE (2027)",
+   "channel": "Prince Ea",
+   "durationSec": 389,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "IMyZQiqg8_8",
+   "title": "Watch this to fix your overstimulated brain [Dopamine detox]",
+   "channel": "Ruff",
+   "durationSec": 967,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "G9piWln5bvw",
+   "title": "Kelsea Ballerini & Lany@thisisLANY- I Quit Drinking (Official Audio)",
+   "channel": "Kelsea Ballerini",
+   "durationSec": 172,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "G6Gvk-wd5x8",
+   "title": "How to Sleep in Class Without Getting Caught 💀",
+   "channel": "Reality Glitch",
+   "durationSec": 65,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "FtzOvvYI-WE",
+   "title": "How to Relax Through Anxiety Chest Pain",
+   "channel": "Heather Rider Coaching",
+   "durationSec": 269,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Fpj43qwSmtg",
+   "title": "What Slot Machines Can Tell Us About Our Brains",
+   "channel": "SciShow Psych",
+   "durationSec": 465,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "FbCLfRUVZxg",
+   "title": "4-7-8 Breathing Exercise 5 Minutes",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 293,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "CAKQ7uZkJhg",
+   "title": "How to Avoid Drinking at Social Events (Therapist Explained)",
+   "channel": "Sandstone Care",
+   "durationSec": 207,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "7PGARuK3C-U",
+   "title": "Do Not Ignore Your Anger, Use It Wisely Instead! ✅ Abraham Hicks 2025",
+   "channel": "Abraham Hicks Tips",
+   "durationSec": 898,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "65EBTGeEX8c",
+   "title": "If You're Tired of Living With Anxiety, Watch This",
+   "channel": "The Anxiety Guy",
+   "durationSec": 938,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5cEUenMhMoY",
+   "title": "5-4-3-2-1 Grounding Exercise - Mindfulness for Anxiety",
+   "channel": "Billy Cross",
+   "durationSec": 439,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "28XDXM0wEn8",
+   "title": "What Happens If You Do a Dopamine Detox For 100 Hours?",
+   "channel": "Dave Asprey",
+   "durationSec": 1107,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "-AalQ8lMkwY",
+   "title": "Alcohol Use: What Does It Mean To Be Addicted To Alcohol? | Stanford",
+   "channel": "Stanford Center for Health Education",
+   "durationSec": 400,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "-6WCkTwW6xg",
+   "title": "How to Give Your Brain the Stimulation It Needs",
+   "channel": "How to ADHD",
+   "durationSec": 473,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2026-12-25",
+   "active": true,
+   "vertical": false
+  },
+  {
    "id": "xyOKSSboJSo",
    "title": "How I Quit Smoking | Tips On How To Quit Smoking",
    "channel": "Sarah Elizabeth",
@@ -1199,7 +1968,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-12-23",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
@@ -52104,7 +52873,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-29",
-   "active": false,
+   "active": true,
    "vertical": true
   },
   {
@@ -74816,7 +75585,7 @@
    "minAge": 13,
    "habit": "porn",
    "addedAt": "2026-11-29",
-   "active": true,
+   "active": false,
    "vertical": false
   },
   {
@@ -108638,7 +109407,7 @@
    "minAge": 13,
    "habit": "anxiety",
    "addedAt": "2026-11-28",
-   "active": true,
+   "active": false,
    "vertical": true
   },
   {
