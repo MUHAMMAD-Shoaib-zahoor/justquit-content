@@ -2,6 +2,536 @@
  "version": 1,
  "videos": [
   {
+   "id": "x7jHIUI1X8Y",
+   "title": "How I learned to cope with bipolar disorder | Toni Brace | TEDxNantymoel",
+   "channel": "TEDx Talks",
+   "durationSec": 1104,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tPpEoythtzg",
+   "title": "Gussa (Anger) Per Kabu Kaise Rakhe?? | Best Bayan By Maulana Tariq Jameel",
+   "channel": "Muslims Message",
+   "durationSec": 621,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "rfGffZyYmPw",
+   "title": "Weird Shortcut to Manifestation!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 170,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "qm8p4oNYpQ8",
+   "title": "हर छोटी बात पर गुस्सा क्यों आता है? |शिव जी की सीख#ShivParvati",
+   "channel": "@SanskaarSagar Hindi ",
+   "durationSec": 163,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "q1_WOkCwbbg",
+   "title": "Stand alone romances that will get you OUT of a reading slump!",
+   "channel": "ProbablyOffReading",
+   "durationSec": 148,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "mK3CDpLAaLs",
+   "title": "\"Mann Ko Kaise Control Kare? 5 नियम जो दिमाग की ट्रेनिंग बदल देंगे",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 714,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "jKNkT2fxvCM",
+   "title": "Why You Only Do Things to Feel Better",
+   "channel": "HealthyGamerGG",
+   "durationSec": 93,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "fc66G3WT_ng",
+   "title": "Calming 4-8 Breathing (5 Min)",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 301,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "dYCc5sWbEWw",
+   "title": "getting out of a slump routine: come to class w/ me, self-care, my glute workout, shopping & more!",
+   "channel": "LenaLifts",
+   "durationSec": 747,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "cWTY8sxJaV0",
+   "title": "Phone दूर होते ही बेचैनी क्यों? Dopamine Detox का पूरा सच ! Shubhankar Mishra |",
+   "channel": "NewsBook",
+   "durationSec": 390,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "cGqi9b9Ebjg",
+   "title": "😡 GUSSA CONTROL KARNE KE 5 TARIQE 🔥 - Engineer Muhammad Ali Mirza",
+   "channel": "Naik Hidayat",
+   "durationSec": 111,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "adw7yk-MiuQ",
+   "title": "बुरी आदत कैसे छोड़ें? कोई भी बुरी आदत छोड़ने का सबसे असरदार तरीका | Hindi Motivation",
+   "channel": "Simplis",
+   "durationSec": 615,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "_pUMRGzj73I",
+   "title": "बुरी आदतों से कैसे छुटकारा पाये | How to get rid of bad habit? | ° omswami °",
+   "channel": "@Mind_Relax_Short",
+   "durationSec": 594,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "_hVl1CqibxY",
+   "title": "हमेशा लगता है कुछ बुरा होने वाला है? | Anxiety & Overthinking को कंट्रोल करने के 5 तरीके",
+   "channel": "Spotlight with Pawan Kamboj",
+   "durationSec": 161,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Xjin3yfbI_4",
+   "title": "Why Many With ADHD Have Low Self Esteem and What To Do",
+   "channel": "Dr. Dan Sullivan",
+   "durationSec": 99,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Xairg06byAs",
+   "title": "*SOFT* WINTER ARC MORNING ROUTINE | how i'm getting out of a slump & into a new productive routine",
+   "channel": "Fernanda Ramirez",
+   "durationSec": 1160,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "WIjd2Rh66Rk",
+   "title": "Try this EFT Tapping meditation that has been played over 1.7 million times...",
+   "channel": "The Tapping Solution",
+   "durationSec": 60,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "VsKZf8Y6J-Y",
+   "title": "ANXIETY ATTACK || घबराहट होना धड़कन बढ़ना पसीना आने पर तुरंत आराम के लिए यह उपाय करें। || Dr Kumar",
+   "channel": "Dr Kumar Education Clinic",
+   "durationSec": 392,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "LUIFuRLvyyw",
+   "title": "Self-Compassion and Mental Health Stigma",
+   "channel": "Dr. Kristin Neff",
+   "durationSec": 168,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "KIn3EPxKBgg",
+   "title": "How To Overcome Your Depression (Marcus Aurelius' Morning Motivation)",
+   "channel": "Daily Stoic",
+   "durationSec": 510,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "If4KmLCrDqs",
+   "title": "The FASTEST Way to Calm Your Nervous System (Most People Don’t Know This)",
+   "channel": "Tanner Murtagh MSW, RSW",
+   "durationSec": 137,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "IE_1NfEwlrk",
+   "title": "Does Islam teach you to forgive every time?",
+   "channel": "Mufti Menk",
+   "durationSec": 64,
+   "tags": [
+    "faith"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "BbKc10WXfWM",
+   "title": "ADHD and mood spirals: How to calm down fast",
+   "channel": "Understood",
+   "durationSec": 657,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "BNblbrMLlWQ",
+   "title": "Can OCD expert suffer from OCD ? By Psychologist Ayush Chandra",
+   "channel": "Psychology Delhi | OCD TREATMENT",
+   "durationSec": 151,
+   "tags": [
+    "masturbation",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ARnObZdT4RA",
+   "title": "3 Ways To Reset Your Nervous System Fast",
+   "channel": "DrGregHealth",
+   "durationSec": 84,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "AM7vf5HJxaQ",
+   "title": "Bipolar Disorder vs Depression - 5 Signs You're Likely Bipolar",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 380,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "9nt67gj43ug",
+   "title": "Depression Treatment Without Medication: Natural Solutions That Work",
+   "channel": "Dr. Tracey Marks",
+   "durationSec": 466,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "9NpOq14L1Y4",
+   "title": "How to cope with holiday blues and depression",
+   "channel": "CBS New York",
+   "durationSec": 206,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "96A1VaPnpm8",
+   "title": "Supplements You Should Take (And Avoid) In 2027",
+   "channel": "Dr. Yokesh Arul",
+   "durationSec": 558,
+   "tags": [
+    "alcohol",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8ru8HZpfIKg",
+   "title": "Psychology Trick to Stop Toxic Family Drama!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 129,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "7AWrJEznv3s",
+   "title": "क्रोध को शांत करना सीखें | How to control your anger | Motivational speech | Inspirational speech",
+   "channel": "UljhaPrani",
+   "durationSec": 553,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "78cx5xYD3pQ",
+   "title": "क्या आपको भी बेवजह चिंता और घबराहट होती है? | Anxiety Disorder | ANXIETY DISORDER",
+   "channel": "The Gastro Liver Hospital Kanpur",
+   "durationSec": 503,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "5HP1HtF5qKc",
+   "title": "10 Minute Box Breathing for Morning Anxiety | Wake Up Calm & Regulate Your Nervous System",
+   "channel": "Breathe With Sandy",
+   "durationSec": 763,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3Kchvpl-aoI",
+   "title": "How to get out of a reading slump: 5 tips I swear by! 🎧📚✨",
+   "channel": "Khalilah D.",
+   "durationSec": 831,
+   "tags": [
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "-i-MKaxAmgE",
+   "title": "⚠️ Mobile Addiction Se Azaadi | Bible Teaching in Hindi",
+   "channel": "ARVIND BARAIK",
+   "durationSec": 85,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-26",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "zbvJMDBDzWQ",
    "title": "Anger management therapy turned things around",
    "channel": "Make the Connection",
@@ -68864,7 +69394,7 @@
    "minAge": 13,
    "habit": "gaming",
    "addedAt": "2026-11-29",
-   "active": false,
+   "active": true,
    "vertical": true
   },
   {
