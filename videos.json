@@ -2,6 +2,466 @@
  "version": 1,
  "videos": [
   {
+   "id": "yWH5o9XOZvA",
+   "title": "The Difference Between Opening Up and Trauma Dumping",
+   "channel": "HealthyGamerGG",
+   "durationSec": 88,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "xGKhLGafBVo",
+   "title": "लोगों के दिल में जगह बनानी है? Psychology की यह Technique अपनाएं",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 66,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "u6xy3CmoBwk",
+   "title": "10 Benefits of Lowering Your Gaze || Ustadh AbdulRahman Hassan",
+   "channel": "Ustadh AbdulRahman Hassan Clips",
+   "durationSec": 1181,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "tJZclwuA0q0",
+   "title": "Are Depressed People More Logical?",
+   "channel": "Psych2Go",
+   "durationSec": 641,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "s73AK5qlh9w",
+   "title": "ये 10 लक्षण इग्नोर न करें , Depression तो नहीं? अभी जांचें",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 78,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "r7LedrvTUKM",
+   "title": "10 Habits That Will Change Your Life in 2027 (From a Therapist)",
+   "channel": "TherapyToThePoint",
+   "durationSec": 644,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "oI20kNbN2M0",
+   "title": "The Biggest Misconception About Karma",
+   "channel": "HealthyGamerGG",
+   "durationSec": 87,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "nzkz4l7vIgg",
+   "title": "How To QUIT Any Addiction Permanently - Top Psychiatrist Explains",
+   "channel": "TRS Clips | The Ranveer Show Clips",
+   "durationSec": 485,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "nURJwF8T-SY",
+   "title": "Who Is Your God? | The Quran's Hardest Question (Al-Furqan 25:43)",
+   "channel": "Sakinah I Quran, one ayah at a time",
+   "durationSec": 170,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "mTjl_3x6g9w",
+   "title": "How to Control Urges & Quit Porn in 3 Days (Method That Works) | Gunjan Talks Clips",
+   "channel": "Gunjan Talks Clips",
+   "durationSec": 346,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "kCNwkTkgdgs",
+   "title": "Aankho Ki Hifazat Kaise Kare? | Mufti Tariq Masood | Deeni Bayanat",
+   "channel": "Deeni Bayan",
+   "durationSec": 993,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "iwOV5Jmlp7E",
+   "title": "Do This Before You Set Goals for 2027 | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 157,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "gsGClZQie44",
+   "title": "Tension khatam karne ka behtareen Tarika | Mufti Tariq Masood |",
+   "channel": "Islam Tube Urdu",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "gbAX9PQomtk",
+   "title": "Maula Meri Tauba Makafat Sahir Ali Bagga Har Pal Geo Pak All Song",
+   "channel": "Punjabi Naat",
+   "durationSec": 348,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "d3j4LUssV8Y",
+   "title": "Secret Hack to Stop Worrying About Money!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 153,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "_U_EkC4aTV4",
+   "title": "Very Emotional Kalam 2021 - Madina Yaad Aata Hai - Muhammad Azam Qadri By Abdullah Studio",
+   "channel": "Hafiz Imran Aasi",
+   "durationSec": 491,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "XLczA3sY4p4",
+   "title": "Nafs or Shaitan ! Namazi bane | नफ्स और शैतान ! नमाज़ी बनें | A M Qasmi",
+   "channel": "AMislamiczone",
+   "durationSec": 661,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "VOPTWoM_lgU",
+   "title": "Bachon Ki Nazar Utarne Ka Aasaan Wazifa | Mufti Tariq Masood | Aap Ke Masail Ka Hal",
+   "channel": "Mufti Tariq Masood Research",
+   "durationSec": 515,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "RvitNbWE6mI",
+   "title": "You guys teach me something new every day",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 80,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "RLRRCRiJhgM",
+   "title": "Did a lot of major sins, I'm remorseful now, will I ever become beloved to Allah?",
+   "channel": "assimalhakeem",
+   "durationSec": 110,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "McX21kgLP94",
+   "title": "Porn Addiction Can Ruin Your Life Sadhguru | Shemaroo Spiritual Life",
+   "channel": "Shemaroo Spiritual Life",
+   "durationSec": 396,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Jr4-iBg3kI8",
+   "title": "Life Before and After I Quit Drinking: From Gray to Technicolor",
+   "channel": "Emma L Kinsey",
+   "durationSec": 68,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "FO53Zhuomzg",
+   "title": "Nasooh Ki Tauba|| Who Was Nasooh? || Islamic History",
+   "channel": "INFO at ADIL",
+   "durationSec": 444,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "EIcf9mkVRUo",
+   "title": "The REAL Reason Why You Stop Praying | Nouman Ali Khan’s Powerful Reminder",
+   "channel": "Operation Ihsan ",
+   "durationSec": 537,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "80V91sD5iAg",
+   "title": "Master Self-Regulation: How To Control Your Emotions - Belal Assaad | Islamic Lectures",
+   "channel": "Islamic Lectures",
+   "durationSec": 163,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "0zvoq1X-Nac",
+   "title": "This ONE Habit Kept My Anxiety Symptoms Alive for Years",
+   "channel": "The Anxiety Guy",
+   "durationSec": 323,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "0tMjWd6f1dg",
+   "title": "You Are Amazing in Your 50's!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 126,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "-ZBTWsI93cM",
+   "title": "Neuroscience Hack to Stop Negative Thought Loops!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 137,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "-8FY0jMMvKw",
+   "title": "The Best Way to Find Yourself | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 117,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "-0CbuO8K5M4",
+   "title": "5-5-2 Breathing Exercise 5 Minutes",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 301,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-27",
+   "active": true,
+   "vertical": false
+  },
+  {
    "id": "x7jHIUI1X8Y",
    "title": "How I learned to cope with bipolar disorder | Toni Brace | TEDxNantymoel",
    "channel": "TEDx Talks",
