@@ -2,6 +2,435 @@
  "version": 1,
  "videos": [
   {
+   "id": "yxtv-68Undo",
+   "title": "Why You Always End Up Saying Sorry (Even When They Hurt You)",
+   "channel": "Abhasa - Mental Health",
+   "durationSec": 84,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "wmgD5Io2v-U",
+   "title": "The Toxic Truth About \"Boys Don't Cry\"!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 175,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "smNxL-R3Hks",
+   "title": "Baap Apni Sagi Beti Ke Sath Zina Karta Ho To Beti Kya Kare? Mufti Tariq Masood |",
+   "channel": "Tariq Masood Highlights ",
+   "durationSec": 584,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "puVqY7r64vM",
+   "title": "6 Signs You're Addicted to Stress!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 130,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ooCMapyJVM8",
+   "title": "I Let My Neurodivergent Audience Ask Me Anything (Q&A in San Diego, CA)",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 561,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "lXZb-YuogfA",
+   "title": "Learning to Trust Your Own Timeline | Radio Headspace",
+   "channel": "Headspace",
+   "durationSec": 373,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "kv53S24-Rz0",
+   "title": "Why Go Back to Weed After Quitting?",
+   "channel": "Addiction Mindset",
+   "durationSec": 119,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "i5Bu61yVn58",
+   "title": "रोज़ बुरे सपने आते हैं? 5 छुपे कारण + 1 असरदार तरीका (Psychologist Dr Puri)",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 715,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "eoVkQDDNa0g",
+   "title": "\"Why Can't I Stop Watching Porn?\"",
+   "channel": "HealthyGamerGG",
+   "durationSec": 631,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "e0bBVhB0FFE",
+   "title": "Repenting From The Same Sins",
+   "channel": "Shaykh Mahdi Rastani",
+   "durationSec": 86,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "dQZ-VfWqpuA",
+   "title": "Your Ghusl Is NOT Accepted If You Do This",
+   "channel": "Muhammad Anas",
+   "durationSec": 323,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "SJS8ibBpIEM",
+   "title": "He Killed 99 People, Then Allah Forgave Him",
+   "channel": "DeenDunes",
+   "durationSec": 97,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Pn-IHNlc_UI",
+   "title": "If You Think NoFap Superpowers Aren’t Real, WATCH THIS!",
+   "channel": "Improvement University",
+   "durationSec": 303,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "OUdd1CQf4ZY",
+   "title": "Why \"Good Girls\" Grow Up Exhausted!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 170,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "NrP9WHZa4zc",
+   "title": "The Mercy of Allah | Sheikh Mansour Al Salimi",
+   "channel": "Al Furqan Productions",
+   "durationSec": 311,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "IKY-zIPtFSY",
+   "title": "Why You Can't Stop Replaying How They Hurt You (& How to Finally Let Go)",
+   "channel": "Abhasa - Mental Health",
+   "durationSec": 419,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "HJ5QEdHJAFI",
+   "title": "How to overcome your inner enemy — hope in Allah and the desire to change two key steps.",
+   "channel": "Columbia SC Islamic Lectures",
+   "durationSec": 65,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "GGnfc4aiJtc",
+   "title": "Taqdeer By Dr Israr Ahmed I ALLAH Per Yaqeen I Life Changing Clip I تقدیر پر ایمان I Adam ki Aulad",
+   "channel": "Adam ki Aulad 1.1M (Al'jamiat Studio)",
+   "durationSec": 771,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "GD9f-QqJ-Nw",
+   "title": "Still Scrolling and Feeling Nothing? Here's Why",
+   "channel": "HealthyGamerGG",
+   "durationSec": 112,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "EqrYyTgLweg",
+   "title": "Gusse or Nashe mai Talaq hogi ya Nahi ? | गुस्से नशे में तलाक देना ? | A M Qasmi",
+   "channel": "AMislamiczone",
+   "durationSec": 291,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Egg6WwZUiR0",
+   "title": "Talaq Aisa Bolne Se Nahi Hoti - Talaq - Talaq in Islam by Maulana Tariq Jameel Urdu / Hindi Bayan",
+   "channel": "Complete Islamic Channel",
+   "durationSec": 248,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "CL3nrtKSfWE",
+   "title": "apne nafs ko na bejye#dil",
+   "channel": "Voice of Bukhari",
+   "durationSec": 61,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "BB0rs3KoxqI",
+   "title": "What Does P#rn Addiction Do to Your Brain? Brain Science, Relationships, Kids and How to Quit",
+   "channel": "HealthBook",
+   "durationSec": 631,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "93-gsXDsYvw",
+   "title": "When Worship Becomes OCD | Repeating Wudu & Prayer? | Scholars Say This Is NOT Piety | Waswasa",
+   "channel": "Islamic Psychology with Dr. Francesca",
+   "durationSec": 542,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "8y3uvSxAWDM",
+   "title": "How to Quit Porn Addiction? Porn Addiction को कैसे छोड़ें?",
+   "channel": "Dr. Arora's Clinic",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "8Pe-eTl5Pac",
+   "title": "Nafs Ko Kese Control Kare !🤔💫 || WhatsApp Status || Raza SaQib Mustafai || Shining Kashmir Official",
+   "channel": "Shining kashmir Official",
+   "durationSec": 60,
+   "tags": [
+    "porn"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "5_Si4tNrDOE",
+   "title": "NoFap Benefits - Motivation and Confidence",
+   "channel": "Isaac Chanakira",
+   "durationSec": 537,
+   "tags": [
+    "porn"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "porn",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "3VgWKfcjbuc",
+   "title": "How Do I Fix Anhedonia?",
+   "channel": "HealthyGamerGG",
+   "durationSec": 102,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2026-12-31",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "zUQAir8dm4Q",
    "title": "गुस्से पर काबू पाना सीख लो, जिंदगी बदल जाएगी! | स्वामी विवेकानंद की सीख 🔥",
    "channel": "The Red Diary ",
