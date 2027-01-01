@@ -2,6 +2,615 @@
  "version": 1,
  "videos": [
   {
+   "id": "wQOjPtEdZ4E",
+   "title": "How Law of Attraction Helped Me to Quit Smoking? : My Success Story | Mitesh Khatri",
+   "channel": "Mitesh Khatri",
+   "durationSec": 879,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "vrGvdhhcXjo",
+   "title": "Nobody Talks About These 10 New Year Resolutions 2027 (Psychologist Explains)",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 107,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "sXIiLwhWj-o",
+   "title": "8 Minutes Of GAMER RAGE 115",
+   "channel": "47",
+   "durationSec": 492,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "s9ATnkCfBKE",
+   "title": "Calming 3-7 Breathing Technique (5 Min)",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 298,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ruR6LEoxuio",
+   "title": "8 MINUTES OF GAMER RAGE 117",
+   "channel": "47",
+   "durationSec": 534,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "qA2kG3et9FU",
+   "title": "Your neurodivergent partner may communicate differently and that’s OK 💙",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 60,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ppvtlK1SzzY",
+   "title": "Trolling Nascar 25 Racers: Crashes, Rage & Hilarious Voice Chat 😂",
+   "channel": "Weregonnalose",
+   "durationSec": 487,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "pFS_HsBgqz4",
+   "title": "Stop Politicizing Video Games",
+   "channel": "The Act Man",
+   "durationSec": 1018,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "oxW61XMd1aU",
+   "title": "My Husband Quit Drinking After 40+ Years of Daily Drinking",
+   "channel": "Emma L Kinsey",
+   "durationSec": 1089,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ogn2i2hX4vM",
+   "title": "TKO vs Angry Gamer Girls (THEY RAGE QUIT) 😆",
+   "channel": "TheseKnivesOnly",
+   "durationSec": 822,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "oSbxkGkUhPI",
+   "title": "When You Feel Lazy And Depressed, Watch This",
+   "channel": "Psych2Go",
+   "durationSec": 306,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "lGtO-hpU7pk",
+   "title": "The goal for laundry and dishes isn’t “done” | Sorry, I Missed This",
+   "channel": "Understood",
+   "durationSec": 61,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ik2VNt_ZS7U",
+   "title": "👉 “8 Effective Ways to Quit Online Gambling Addiction | Reality of Betting Apps & Loss Recovery”",
+   "channel": "ADV REHAN ALI KHAN",
+   "durationSec": 731,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "hF7oAmdZgOg",
+   "title": "Quitting Nicotine Is Almost Impossible",
+   "channel": "Flatline",
+   "durationSec": 509,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "gQk84KYA9MM",
+   "title": "The",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 64,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "fVBNJllkJHY",
+   "title": "I took SELFIES on ANGRY PLAYERS and made them RAGE QUIT",
+   "channel": "TheseKnivesOnly",
+   "durationSec": 1106,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "fCbBSY2w5ts",
+   "title": "Rage Quit - Flappy Goat in Goat Simulator | Rooster Teeth",
+   "channel": "Rooster Teeth",
+   "durationSec": 424,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "YrW6_aV3dbI",
+   "title": "Your Anger Was Never the Problem!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 133,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "YOwA4kpYcso",
+   "title": "Every neurodivergent deserves a “nothing” day 😊",
+   "channel": "Kojo Sarfo, DNP",
+   "durationSec": 60,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Ve5dHEumVoo",
+   "title": "How Does This Inhaler Stop You From Vaping?",
+   "channel": "Vat19",
+   "durationSec": 76,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "VCtQDfkTNN4",
+   "title": "Ultimate Gamer Rage",
+   "channel": "Gaming Compilations",
+   "durationSec": 619,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "UoBTTNlpnvY",
+   "title": "The Hidden Culprit Behind Worsening ADHD",
+   "channel": "HealthyGamerGG",
+   "durationSec": 71,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "P7asHhfllaI",
+   "title": "7 Times We Rage Quit Games (And Did Really Stupid Things Afterwards)",
+   "channel": "PlayStation Access",
+   "durationSec": 773,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "LZQQHc0UjDQ",
+   "title": "Backstreet Boys - Quit Playing Games (With My Heart) (Lyrics)",
+   "channel": "7clouds",
+   "durationSec": 233,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "L7L_xvOUHv4",
+   "title": "Characters to make life feel good again",
+   "channel": "Lessons From Anime",
+   "durationSec": 1168,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "KOzpFC1KbxI",
+   "title": "Rage Quit - The Impossible Game Level Pack Level 4 | Rooster Teeth",
+   "channel": "Rooster Teeth",
+   "durationSec": 525,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "KKKPhxEeuto",
+   "title": "Fire Management - How to build and maintain a clean BBQ fire",
+   "channel": "Meat Church BBQ",
+   "durationSec": 446,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "JAVyfrMr9PE",
+   "title": "Porn Vs. Video Game Addiction: Which Affects Your Brain More?",
+   "channel": "Dr. Trish Leigh",
+   "durationSec": 1185,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "Ff2WgfAc_x8",
+   "title": "school project: stopthevape!",
+   "channel": "rapper wonhee! ★",
+   "durationSec": 128,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "F0PwzAHEuks",
+   "title": "The Hardest Thing to Treat in ADHD",
+   "channel": "HealthyGamerGG",
+   "durationSec": 95,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "EYiQzppLtuk",
+   "title": "Annoying Orange - SONIC UNFAIR (Ragequit) w/ Pear",
+   "channel": "Annoying Orange",
+   "durationSec": 486,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "At5pQ9mw9vU",
+   "title": "Gamers Destroying Their PCs!",
+   "channel": "Gamer Thrones",
+   "durationSec": 362,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "7o00lcnJBik",
+   "title": "Caught in the Web: Addicted to gaming",
+   "channel": "bbclearning",
+   "durationSec": 153,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "76E-uU5iVlg",
+   "title": "They ate leaves, but never gave up their faith",
+   "channel": "Mufti Menk",
+   "durationSec": 72,
+   "tags": [
+    "faith"
+   ],
+   "path": "islamic",
+   "minAge": 13,
+   "habit": "",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "6XUW3XVVvuE",
+   "title": "Streamers breaking their setup for 8 minutes straight...",
+   "channel": "TwitchKings",
+   "durationSec": 482,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "60JBToWci4E",
+   "title": "Is Quitting Weed a Sacrifice?",
+   "channel": "Addiction Mindset",
+   "durationSec": 124,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "5vdAXGoCJ_k",
+   "title": "JELLY BOWSER RAGE QUIT!!! | Jelly Mario Bros",
+   "channel": "Annoying Orange Gaming",
+   "durationSec": 613,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "1LTHGts1EaE",
+   "title": "YFM Episode 1 - Video Game Addiction",
+   "channel": "Emory University",
+   "durationSec": 378,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "15L_cBuqZcU",
+   "title": "How to Quit Smoking - Quit Smoking | stop smoking | How to Quit Smoking | Best Tips to Quit Urdu",
+   "channel": "Psychiatry Clinic",
+   "durationSec": 372,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "0Pwj6BuS8Ds",
+   "title": "How Smoking vs Vaping Affects Your Lungs ● You Must See This ! !",
+   "channel": "Chris Notap",
+   "durationSec": 198,
+   "tags": [
+    "smoking"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2027-01-01",
+   "active": true,
+   "vertical": false
+  },
+  {
    "id": "yxtv-68Undo",
    "title": "Why You Always End Up Saying Sorry (Even When They Hurt You)",
    "channel": "Abhasa - Mental Health",
