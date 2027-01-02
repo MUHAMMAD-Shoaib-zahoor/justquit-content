@@ -2,6 +2,556 @@
  "version": 1,
  "videos": [
   {
+   "id": "z8Bvto_DlRY",
+   "title": "What Happens After 30 Days Sober?",
+   "channel": "Sober Sadok",
+   "durationSec": 105,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "yVXUuagWO2M",
+   "title": "3 Simple Steps to Calm Angry Customers | Customer Service English with Practice!",
+   "channel": "English Etc. With Julie",
+   "durationSec": 1052,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "w3GPBKXah7o",
+   "title": "Alcohol ke side effects in hindi. Alcohol and mental health.",
+   "channel": "Dr. Mayank Agrawal",
+   "durationSec": 94,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "vg6SPemeHq8",
+   "title": "OCD बार-बार क्यों लौटता है? OCD Treatment in Hindi: 5 गलतियाँ जो OCD को बढ़ाती हैं।",
+   "channel": "Psychologist Dr Ravinder Puri",
+   "durationSec": 527,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "qJ8bIHyVa20",
+   "title": "Best Book of the Year on Fear OCD and Anxiety by Psychologist Ayush and Sradha Chandra",
+   "channel": "Psychology Delhi | OCD TREATMENT",
+   "durationSec": 97,
+   "tags": [
+    "masturbation",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "masturbation",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "p5oebtS7AeI",
+   "title": "When it comes to alcohol and being adhd",
+   "channel": "Eric B Zink",
+   "durationSec": 97,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "oQ_0MVQi4S8",
+   "title": "DOPAMINE DETOX - How to Reset Your Brain in 24 Hours.",
+   "channel": "David Boland",
+   "durationSec": 732,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "nWtjlB0G8tI",
+   "title": "Have you ever experienced 'hangxiety'? ⏲️ 6 Minute English",
+   "channel": "BBC Learning English",
+   "durationSec": 359,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "makwqvemYoU",
+   "title": "Coping With Alcohol And Drug Cravings",
+   "channel": "tiger5188",
+   "durationSec": 272,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "mLxakWlnJhY",
+   "title": "Calm Your Nervous System By Exhaling Slowly and Smoothly",
+   "channel": "Pocket Breath Coach - Luke Horton",
+   "durationSec": 601,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "lzh2CbsfkZU",
+   "title": "Power Move to Drop Limiting Beliefs!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 142,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "jdyQnkQFyTY",
+   "title": "Your phone is why you'll never achieve your dreams",
+   "channel": "Nolan Killeen",
+   "durationSec": 522,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "hrBFT9tyTjY",
+   "title": "Why Choosing A Career Feels So Scary (And How To Stop Overthinking It)",
+   "channel": "Abhasa - Mental Health",
+   "durationSec": 367,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "eCVtBHgELjA",
+   "title": "Reduce Screen Time to Help Your Child Recover from Autism | Dr. Pravin Jain",
+   "channel": "HomoeoCARE",
+   "durationSec": 60,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "d4bPE6vLUFY",
+   "title": "Digital Minimalism Summary (Animated) — Control Your Mind (Again), Focus More & Stop Phone Addiction",
+   "channel": "Four Minute Books",
+   "durationSec": 445,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "bqFfyl9oYo8",
+   "title": "When Someone Says \"I'm Not Okay,\" Say This",
+   "channel": "Psych2Go",
+   "durationSec": 572,
+   "tags": [
+    "depression",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "depression",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "alyLxlg6am4",
+   "title": "Heart Attack or Panic Attack?",
+   "channel": "Medical City Healthcare",
+   "durationSec": 129,
+   "tags": [
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "a4LdOR0UnYg",
+   "title": "I Did The Ultimate Dopamine Detox For 1 Year",
+   "channel": "pigmie",
+   "durationSec": 843,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ZjckobdP1xE",
+   "title": "I Quit My Phone for 30 Days (Life Changed) | Dopamine Detox | தமிழ் |",
+   "channel": "Hustle Path",
+   "durationSec": 421,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "ZVznO9VqC_0",
+   "title": "Where Do Pilots Sleep ✈️",
+   "channel": "Wiry",
+   "durationSec": 116,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "Z-Sx0BBqgck",
+   "title": "I’m 32, Living With My Parents, and 33 Days Sober | I Got My 30-Day Chip",
+   "channel": "Sober Sadok",
+   "durationSec": 100,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "VXIwT63zIis",
+   "title": "An effective method for anger management",
+   "channel": "Lakshmi Girish Kurup",
+   "durationSec": 177,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "VAeX3uEt6cM",
+   "title": "never sleep again!!? ft.Caseoh",
+   "channel": "Gaming Clips Nation",
+   "durationSec": 95,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "QDs2Vu-vx7w",
+   "title": "3 Questions to Make 2027 Your Best Year | Mel Robbins",
+   "channel": "Mel Robbins",
+   "durationSec": 111,
+   "tags": [
+    "anxiety",
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "OFRb-dkWLRc",
+   "title": "I’m 32, Living With My Parents, and 32 Days Sober | First Day Unemployed",
+   "channel": "Sober Sadok",
+   "durationSec": 120,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "HiVpWa5VSEM",
+   "title": "Top tips to stop drinking & quit alcohol",
+   "channel": "Allen Carr's Easyway to set yourself free",
+   "durationSec": 242,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "DVyPDsmIQps",
+   "title": "A Major Red Flag in Therapists",
+   "channel": "HealthyGamerGG",
+   "durationSec": 91,
+   "tags": [
+    "gaming",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "B5TiYg6YxYQ",
+   "title": "How to QUIT Alcohol Without Willpower",
+   "channel": "Alcohol-Free Advantage with Andy Ramage",
+   "durationSec": 104,
+   "tags": [
+    "alcohol"
+   ],
+   "path": "both",
+   "minAge": 18,
+   "habit": "alcohol",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "ADK0oGoUJQM",
+   "title": "Forensic Psychology. What Do You Say To An Angry Teenager? (4 Guidelines)",
+   "channel": "Lee carter",
+   "durationSec": 553,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "9Liz4laZ_DU",
+   "title": "Have You Tested Life Without Weed?",
+   "channel": "Addiction Mindset",
+   "durationSec": 123,
+   "tags": [
+    "smoking",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "smoking",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "6Pgk32geCwg",
+   "title": "How to Control Anger? Anger Management Tips!",
+   "channel": "Erode Diabetes Foundation",
+   "durationSec": 77,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "5RlkhVtqcqI",
+   "title": "5 Signs You're in a Good Relationship!",
+   "channel": "Michael Hunter | Neuroscience ",
+   "durationSec": 101,
+   "tags": [
+    "anger",
+    "anxiety"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "4uQcAFJ_pbU",
+   "title": "5 Stages of Going On A Social Media Detox [5TAGES]",
+   "channel": "Bustle",
+   "durationSec": 237,
+   "tags": [
+    "social"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "social",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": false
+  },
+  {
+   "id": "40YuxUpx9dU",
+   "title": "How to Buy Happiness If You’re Disgustingly Rich (Therapist Explains)",
+   "channel": "TherapyToThePoint",
+   "durationSec": 172,
+   "tags": [
+    "anxiety",
+    "depression"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anxiety",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "3gu-ji9na-Y",
+   "title": "THERAPIST SHARES ANGER MANAGEMENT TIP 😡",
+   "channel": "Dr. Avi Benmordechai",
+   "durationSec": 60,
+   "tags": [
+    "anger"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "anger",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
+   "id": "0g2GbSFWTKc",
+   "title": "How to Sleep on Hot Coals in a Freezing Forest",
+   "channel": "BrainForge",
+   "durationSec": 117,
+   "tags": [
+    "gaming"
+   ],
+   "path": "both",
+   "minAge": 13,
+   "habit": "gaming",
+   "addedAt": "2027-01-02",
+   "active": true,
+   "vertical": true
+  },
+  {
    "id": "wQOjPtEdZ4E",
    "title": "How Law of Attraction Helped Me to Quit Smoking? : My Success Story | Mitesh Khatri",
    "channel": "Mitesh Khatri",
